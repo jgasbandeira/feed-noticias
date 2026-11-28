@@ -1,5 +1,18 @@
 [
   {
+    "source": "Folha",
+    "title": "PF prende Augusto Lima, ex-sócio de Daniel Vorcaro no Banco Master",
+    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/11/pf-prende-augusto-lima-ex-socio-de-daniel-vorcaro-no-banco-master.shtml",
+    "description": "A Polícia Federal prendeu Augusto Lima, ex-sócio de Daniel Vorcaro no Banco Master. A medida foi tomada por decisão do presidente do STF (Supremo Tribunal Federal), Edson Fachin.\nLeia mais (11/28/2026 - 18h47)",
+    "published": "2026-11-28T21:47:00+00:00",
+    "themes": [
+      "Politica",
+      "XP"
+    ],
+    "summary": "A Polícia Federal prendeu Augusto Lima, ex-sócio de Daniel Vorcaro no Banco Master. A medida foi tomada por decisão do presidente do STF (Supremo Tribunal Federal), Edson Fachin.\nLeia mais (11/28/2026 - 18h47)",
+    "relevance": 5
+  },
+  {
     "source": "InfoMoney",
     "title": "GLP-1: XP atualiza projeções para farmácias com chegada de alternativas mais baratas",
     "link": "https://www.infomoney.com.br/mercados/glp-1-xp-atualiza-projecoes-para-farmacias-com-chegada-de-alternativas-mais-baratas/",
@@ -992,7 +1005,13 @@
       "Mercado Financeiro"
     ],
     "summary": "O fundo Brazil Galáxia Fundo de Investimento em Participações Multiestratégia, ligado à Mubadala Capital, anunciou ter adquirido uma participação de 9,32% na Kepler Weber e registrou junto à Comissão de Valores Mobiliários (CVM) uma oferta pública voluntária parcial para compra d",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "InfoMoney",
+        "link": "https://www.infomoney.com.br/mercados/fundo-do-mubadala-faz-oferta-para-elevar-participacao-na-kepler-weber-a-ate-45/"
+      }
+    ]
   },
   {
     "source": "InfoMoney",
@@ -3983,19 +4002,6 @@
       "Politica"
     ],
     "summary": "Alexandre Silveira seguirá no governo e Agricultura surge como possível destino do ministro",
-    "relevance": 5
-  },
-  {
-    "source": "Folha",
-    "title": "Trabuco no Lula 4 deve distensionar relação de conflito com BC, dizem aliados",
-    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/trabuco-no-lula-4-deve-distensionar-relacao-de-conflito-com-bc-dizem-aliados.shtml",
-    "description": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, deve ajudar a distensionar a relação hoje marcada por conflitos do governo Lula (PT) com o Banco Central sob a presidência de Gabriel Galípolo.\nLeia mais (11/27/2026 - 13h50)",
-    "published": "2026-11-27T16:50:00+00:00",
-    "themes": [
-      "Economia",
-      "Politica"
-    ],
-    "summary": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, deve ajudar a distensionar a relação hoje marcada por conflitos do governo Lula (PT) com o Banco Central sob a presidência de Gabriel Galípolo.\nLeia mais (11/27/2026 - 13h50)",
     "relevance": 5
   }
 ]
