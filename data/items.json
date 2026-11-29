@@ -1,5 +1,17 @@
 [
   {
+    "source": "InfoMoney",
+    "title": "Grécia resgata centenas de imigrantes nas horas “mais difíceis” ⁠do ano",
+    "link": "https://www.infomoney.com.br/mundo/grecia-resgata-centenas-de-imigrantes-nas-horas-mais-dificeis-%e2%81%a0do-ano/",
+    "description": "Na Ilha de Creta, a prefeitura está abrigando 2.000 pessoas, entre elas mulheres e crianças pequenas, disse o ministro da Migração, Thanos Plevris\nThe post Grécia resgata centenas de imigrantes nas horas &#8220;mais difíceis&#8221; ⁠do ano appeared first on InfoMoney.",
+    "published": "2026-11-29T18:43:55+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "Na Ilha de Creta, a prefeitura está abrigando 2.000 pessoas, entre elas mulheres e crianças pequenas, disse o ministro da Migração, Thanos Plevris\nThe post Grécia resgata centenas de imigrantes nas horas &#8220;mais difíceis&#8221; ⁠do ano appeared first on InfoMoney.",
+    "relevance": 5
+  },
+  {
     "source": "O Globo",
     "title": "EUA vão endurecer controles de exportação se chips avançados tiverem chegado à China, diz Hassett",
     "link": "https://oglobo.globo.com/economia/noticia/2026/11/29/eua-vao-endurecer-controles-de-exportacao-se-chips-avancados-tiverem-chegado-a-china-diz-hassett.ghtml",
@@ -81,7 +93,17 @@
       "Politica"
     ],
     "summary": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, disse que considera inadequado indicar ao presidente Luiz Inácio Lula da Silva nomes para a vaga aberta na corte após a saída de Luís Roberto Barroso. Fachin ainda afirmou que o “único papel” do Senado é avaliar os req",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "G1 - Economia",
+        "link": "https://g1.globo.com/economia/blog/ana-flor/post/2026/11/29/fachin-chama-de-inadequada-possibilidade-de-indicar-a-lula-nomes-para-compor-o-stf.ghtml"
+      },
+      {
+        "source": "Poder360",
+        "link": "https://www.poder360.com.br/poder-justica/fachin-diz-que-nao-cabe-a-ele-sugerir-nomes-para-lula-indicar-ao-stf/"
+      }
+    ]
   },
   {
     "source": "Estadão",
@@ -275,7 +297,13 @@
       "Politica"
     ],
     "summary": "O primeiro-ministro socialista da Espanha, Pedro Sánchez, pediu no domingo aos espanhóis que votem 'em massa' nas eleições gerais para contrariar as pesquisas que dão favoritismo aos conservadores para chegar ao poder com o apoio da extrema-direita pela primeira vez desde a morte",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Poder360",
+        "link": "https://www.poder360.com.br/poder-internacional/sanchez-vota-em-madri-nas-eleicoes-parlamentares-da-espanha/"
+      }
+    ]
   },
   {
     "source": "Folha",
@@ -3983,31 +4011,5 @@
     ],
     "summary": "A formulação de políticas públicas ganhou espaço na agenda das empresas e entidades setoriais em Brasília. É o que mostra a edição 2026 do Anuário Origem Latam, publicação que reúne um levantamento sobre a atuação de profissionais de Relações Institucionais e Governamentais (RIG)",
     "relevance": 5
-  },
-  {
-    "source": "Folha",
-    "title": "PGR opina contra obrigar governo Lula a avalizar empréstimo para salvar BRB",
-    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/11/pgr-opina-contra-obrigar-governo-lula-a-avalizar-emprestimo-para-salvar-brb.shtml",
-    "description": "O procurador-geral da República, Paulo Gonet, enviou ao STF (Supremo Tribunal Federal) na quinta-feira (26) um parecer contrário ao pedido do Governo do Distrito Federal para obrigar a União a dar aval a um empréstimo para socorrer o BRB (Banco de Brasília).\nLeia mais (11/27/2026 - 18h10)",
-    "published": "2026-11-27T21:10:00+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "O procurador-geral da República, Paulo Gonet, enviou ao STF (Supremo Tribunal Federal) na quinta-feira (26) um parecer contrário ao pedido do Governo do Distrito Federal para obrigar a União a dar aval a um empréstimo para socorrer o BRB (Banco de Brasília).\nLeia mais (11/27/2026",
-    "relevance": 5,
-    "related": [
-      {
-        "source": "Estadão",
-        "link": "https://www.estadao.com.br/economia/pgr-se-opoe-a-obrigacao-do-governo-federal-de-avalizar-emprestimo-ao-brb/"
-      },
-      {
-        "source": "Poder360",
-        "link": "https://www.poder360.com.br/poder-justica/pgr-e-contra-obrigar-uniao-a-aprovar-emprestimo-ao-brb/"
-      },
-      {
-        "source": "InfoMoney",
-        "link": "https://www.infomoney.com.br/brasil/pgr-se-opoe-a-obrigar-governo-federal-a-dar-aval-a-emprestimo-para-salvar-brb/"
-      }
-    ]
   }
 ]
