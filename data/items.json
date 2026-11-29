@@ -1,5 +1,17 @@
 [
   {
+    "source": "Poder360",
+    "title": "Amazonas pede ao STF que Pará intensifique combate às queimadas",
+    "link": "https://www.poder360.com.br/poder-justica/amazonas-pede-ao-stf-que-para-intensifique-combate-as-queimadas/",
+    "description": "Governo amazonense cita aumento de 281% na concentração de poluentes em Manaus e pede que Estado vizinho apresente medidas emergenciais em até 48 horas",
+    "published": "2026-11-29T00:21:05+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "Governo amazonense cita aumento de 281% na concentração de poluentes em Manaus e pede que Estado vizinho apresente medidas emergenciais em até 48 horas",
+    "relevance": 5
+  },
+  {
     "source": "O Globo",
     "title": "Vai para a França ? Sindicatos de  aeroportos de Paris convocam greve antes do Natal por melhores salários",
     "link": "https://oglobo.globo.com/economia/noticia/2026/11/28/vai-para-a-franca-sindicatos-de-aeroportos-de-paris-convocam-greve-antes-do-natal-por-melhores-salarios.ghtml",
@@ -155,6 +167,10 @@
       {
         "source": "Poder360",
         "link": "https://www.poder360.com.br/poder-economia/saiba-quem-e-augusto-lima-ex-socio-de-vorcaro-ligado-ao-pt-da-bahia/"
+      },
+      {
+        "source": "Valor Econômico",
+        "link": "https://valor.globo.com/politica/noticia/2026/11/28/fachin-enviara-ao-plenario-decisao-que-autorizou-operacao-da-pf-contra-augusto-lima-ex-socio-de-vorcaro.ghtml"
       }
     ]
   },
@@ -4014,24 +4030,5 @@
     ],
     "summary": "Empreender no Brasil exige uma combinação de conhecimento econômico, capacidade de adaptação e organização financeira. Em um ambiente marcado por oscilações nos juros, mudanças no comportamento dos consumidores e aumento dos custos operacionais, o planejamento tornou-se um instru",
     "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "Número 2 da Fazenda deve comandar transição com Trabuco, que terá autonomia para montar equipe",
-    "link": "https://oglobo.globo.com/economia/noticia/2026/11/27/numero-2-da-fazenda-deve-comandar-transicao-com-trabuco-que-tera-autonomia-para-montar-equipe.ghtml",
-    "description": "O número 2 do Ministério da Fazenda, Rogério Ceron, deve comandar o processo de transição da pasta com Luiz Trabuco, escolhido pelo presidente Luiz Inácio Lula da Silva nesta quinta-feira para liderar a equipe econômica em seu quarto mandato. Trabuco deixará o posto de presidente do Conselho de Administração do Bradesco para assumir o cargo no governo a partir de 2027.\nCeron disse ao GLOBO que já está preparando as listas de temas mais urgentes e que deve apresentá-los ao atual ministro na segunda-feira, para definir a dinâmica da transição. A expectativa é de que a processo ocorra ao longo de dezembro. \nSegundo interlocutores do Palácio do Planalto, o escolhido de Lula terá autonomia para montar a sua equipe. Ele também deve ser consultado sobre a indicação de nomes para estatais ligadas à pasta, principalmente para o Banco do Brasil e para a escolha dos diretores do Banco Central. \nA primeira conversa sobre a transição entre Trabuco e o atual ministro, Dario Durigan, deve acontecer na terça-feira, antes do almoço de fim de ano da Federação Brasileira de Bancos (Febraban), em São Paulo, para onde devem seguir juntos. Na quinta-feira à noite, Durigan ligou para o executivo, mas foi uma conversa rápida, apenas para cumprimentá-lo. \nA orientação dada por Durigan é de cooperação total para que a passagem de bastão aconteça de maneira exemplar e que não se perca tempo. O chefe de gabinete de Durigan, Fábio Terra, vai participar também da transição, cuidando da parte mais burocrática do gabinete em si. \n\nUm dos temas que devem ser tratados logo de início é o andamento da formulação da Proposta de Emenda à Constituição (PEC) para conter o crescimento de gastos obrigatórios. \nInterlocutores do Planalto também dizem que Trabuco terá participação na decisão sobre o pacote de medidas adicionais a ser enviado ao Congresso ainda este ano. O banqueiro deverá vir a Brasília para despachos diretos com Lula nas próximas semanas. Após se desligar do conselho de administração do Bradesco, ele deverá passar os próximos dias dedicado à montagem da equipe.",
-    "published": "2026-11-27T17:06:24+00:00",
-    "themes": [
-      "Economia",
-      "Politica"
-    ],
-    "summary": "O número 2 do Ministério da Fazenda, Rogério Ceron, deve comandar o processo de transição da pasta com Luiz Trabuco, escolhido pelo presidente Luiz Inácio Lula da Silva nesta quinta-feira para liderar a equipe econômica em seu quarto mandato. Trabuco deixará o posto de presidente",
-    "relevance": 5,
-    "related": [
-      {
-        "source": "Estadão",
-        "link": "https://www.estadao.com.br/economia/numero-2-da-fazenda-vai-comandar-transicao-com-trabuco-e-discutir-agenda-alem-do-ajuste-fiscal/"
-      }
-    ]
   }
 ]
