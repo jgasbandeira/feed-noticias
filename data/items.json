@@ -1,6 +1,18 @@
 [
   {
     "source": "Valor Econômico",
+    "title": "Agenda Política:  Lula vai à cúpula do Mercosul, e STF analisa Lei da Dosimetria",
+    "link": "https://valor.globo.com/politica/noticia/2026/11/29/agenda-poltica-lula-vai-cpula-do-mercosul-e-stf-analisa-lei-da-dosimetria.ghtml",
+    "description": "Os julgamentos no Supremo Tribunal Federal (STF) sobre a Lei da Dosimetria e a possibilidade de realização de um segundo turno nas eleições para o governo do Rio de Janeiro estão entre os destaques da agenda política da próxima semana.\n Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+    "published": "2026-11-29T17:50:35+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "Os julgamentos no Supremo Tribunal Federal (STF) sobre a Lei da Dosimetria e a possibilidade de realização de um segundo turno nas eleições para o governo do Rio de Janeiro estão entre os destaques da agenda política da próxima semana.\n Matéria exclusiva para assinantes. Para ter",
+    "relevance": 5
+  },
+  {
+    "source": "Valor Econômico",
     "title": "Agenda do STF: Ministros podem julgar Lei de Liberdade Econômica",
     "link": "https://valor.globo.com/legislacao/noticia/2026/11/29/agenda-do-stf-ministros-podem-julgar-lei-de-liberdade-economica.ghtml",
     "description": "O Supremo Tribunal Federal (STF) pode julgar, na próxima quarta-feira (2/11), se dispositivos da Lei de Liberdade Econômica estão em desacordo com a previsão constitucional de proteção ao meio ambiente. O processo, apresentado em 2020, é relatado pelo ministro Cristiano Zanin, que herdou o acervo de Ricardo Lewandowski. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
@@ -561,7 +573,13 @@
       "Politica"
     ],
     "summary": "O presidente Luiz Inácio Lula da Silva (PT) elogiou neste sábado, 28, o futuro ministro da Fazenda, Luiz Carlos Trabuco Cappi, afirmou que ele é de &#8220;confiança&#8221; e de &#8220;muito caráter&#8221; e disse que não convidaria o ex-ministro Joaquim Levy para o cargo. As decl",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Valor Econômico",
+        "link": "https://valor.globo.com/politica/noticia/2026/11/29/fachin-diz-que-no-cabe-a-ele-indicar-nome-para-o-stf-e-que-senado-deve-analisar-escolha-de-lula.ghtml"
+      }
+    ]
   },
   {
     "source": "G1 - Política",
@@ -3916,6 +3934,10 @@
       {
         "source": "Poder360",
         "link": "https://www.poder360.com.br/poder-justica/stf-marca-analise-de-proposta-de-gilmar-para-barrar-pautas-bomba/"
+      },
+      {
+        "source": "O Globo",
+        "link": "https://oglobo.globo.com/economia/noticia/2026/11/29/stf-marca-para-dezembro-julgamento-de-sumula-contra-pautas-bomba.ghtml"
       }
     ]
   },
@@ -3980,18 +4002,6 @@
       "Politica"
     ],
     "summary": "Brasília &#8211; Um dia após o governo anunciar Luiz Carlos Trabuco como o ministro da Fazenda, a avaliação de lideranças políticas em Brasília é que o nome do executivo do Bradesco será fundamental para garantir mais apoio no Congresso para o novo governo do presidente Luiz Inác",
-    "relevance": 5
-  },
-  {
-    "source": "InfoMoney",
-    "title": "Criptos: bitcoin recua com cautela sobre IA e perspectiva de juros mais altos nos EUA",
-    "link": "https://www.infomoney.com.br/mercados/criptos-bitcoin-recua-com-cautela-sobre-ia-e-perspectiva-de-juros-mais-altos-nos-eua/",
-    "description": "Correlação do bitcoin com os índices acionários americanos voltou a aumentar após atingir as mínimas do ano em setembro\nThe post Criptos: bitcoin recua com cautela sobre IA e perspectiva de juros mais altos nos EUA appeared first on InfoMoney.",
-    "published": "2026-11-27T21:04:06+00:00",
-    "themes": [
-      "Economia"
-    ],
-    "summary": "Correlação do bitcoin com os índices acionários americanos voltou a aumentar após atingir as mínimas do ano em setembro\nThe post Criptos: bitcoin recua com cautela sobre IA e perspectiva de juros mais altos nos EUA appeared first on InfoMoney.",
     "relevance": 5
   }
 ]
