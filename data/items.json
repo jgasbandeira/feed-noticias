@@ -1,5 +1,17 @@
 [
   {
+    "source": "O Globo",
+    "title": "PP vence eleições e, com o Vox, abre caminho para extrema direita no governo pela primeira vez desde Franco",
+    "link": "https://oglobo.globo.com/mundo/noticia/2026/11/29/pp-vence-eleicoes-e-com-o-vox-abre-caminho-para-extrema-direita-no-governo-pela-primeira-vez-desde-franco.ghtml",
+    "description": "Depois de oito anos como bastião da esquerda na Europa, a extrema direita chega ao poder na Espanha pela primeira vez desde o fim da ditadura franquista, após uma eleição com a maior participação popular da História. Com quase todas as urnas apuradas, a aliança entre o Partido Popular (PP), de direita, com o Vox, de ultradireita, ultrapassa os 176 assentos necessários para formar governo, conquistando 186 cadeiras. \nO PP, principal partido conservador, liderado por Alberto Núñez Feijóo, declarou vitória quando tinha mais de 70% dos votos apurados e mantinha uma vantagem confortável. \"Alberto Núñez Feijóo será o próximo primeiro-ministro da Espanha\", afirmou o partido nas redes sociais.\nEmbora o PP tenha sido o partido mais votado, a vitória não é um mérito seu – que perdeu 3 cadeiras em comparação ao último pleito – mas do Vox, que aumentou a sua bancada de 33 para 50 deputados. Com 80% dos votos apurados, a participação chegou a 79,6%, a maior desde a redemocratização, segundo a emissora pública RTVE. O voto não é obrigatório na Espanha.\nPara analistas ouvidos pelo GLOBO, o resultado é fruto de uma normalização do Vox e de um entendimento por parte do PP e dos seus eleitores de que a prioridade maior é tirar o primeiro-ministro Pedro Sánchez, do Partido Socialista (PSOE), do poder. \n– O que aconteceu na Espanha nos últimos anos é que as alianças estão muito mais claras, e o PP que ou governa com o Vox ou não governa – analisa o cientista político Ignacio Jurado, do Conselho Superior de Pesquisa Científica da Espanha (CSIC). – Para os eleitores do Partido Popular, a prioridade é que Sánchez saia.\nNa avaliação da cientista política Luísa Faustini, professora da Universidade Autônoma de Barcelona, o crescimento do Vox é o sintoma de uma recomposição da direita espanhola. Segundo ela, o Vox foi bem-sucedido ao canalizar o descontentamento com as instituições políticas após a Espanha passar por uma série de crises sob o governo do PSOE, incluindo escândalos de corrupção envolvendo figuras próximas a Sánchez, dois acidentes ferroviários em um espaço de um ano, migrações em massa em Ceuta e nas ilhas Canárias, além da crise de moradia – estopim para a antecipação das eleições.  \n– O crescimento da extrema direita não deve ser interpretado exclusivamente como uma expansão dos valores conservadores, mas também como uma disputa pela canalização do descontinuamento social, pelo anti-sanchismo e pelo próprio significado do que significa ser rebelde hoje em dia – explica Faustini, em referência ao avanço do Vox sob o eleitorado jovem, sobretudo masculino.\nPara o funcionário público Julio Alonso, eleitor do Vox de 56 anos, os altos custos de habitação e a imigração “descontrolada” são os principais problemas da Espanha hoje. \n– Creio que é o partido que mais pode fazer pela Espanha neste momento. Hoje não há um governo realmente, só um primeiro-ministro que quer se manter no poder a qualquer custo sem se preocupar realmente com as necessidades dos espanhóis. \nDurante a campanha, Santiago Abascal, líder do partido, atribuiu aos imigrantes a crise de moradia, prometendo priorizar os espanhóis nos programas de habitação e implementar um programa de remigração para expulsar imigrantes do país.",
+    "published": "2026-11-29T21:42:37+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "Depois de oito anos como bastião da esquerda na Europa, a extrema direita chega ao poder na Espanha pela primeira vez desde o fim da ditadura franquista, após uma eleição com a maior participação popular da História. Com quase todas as urnas apuradas, a aliança entre o Partido Po",
+    "relevance": 5
+  },
+  {
     "source": "InfoMoney",
     "title": "Mercado pode dar a Lula o “direito da dúvida”, diz Rogério Xavier, da SPX",
     "link": "https://www.infomoney.com.br/onde-investir/mercado-pode-dar-a-lula-o-direito-da-duvida-diz-rogerio-xavier-da-spx/",
@@ -337,6 +349,10 @@
       {
         "source": "Poder360",
         "link": "https://www.poder360.com.br/poder-justica/fachin-diz-que-nao-cabe-a-ele-sugerir-nomes-para-lula-indicar-ao-stf/"
+      },
+      {
+        "source": "InfoMoney",
+        "link": "https://www.infomoney.com.br/mercados/fachin-diz-ser-inadequado-que-presidente-do-stf-indique-nomes-para-a-corte-a-lula/"
       }
     ]
   },
@@ -398,7 +414,13 @@
       "Politica"
     ],
     "summary": "Sánchez convocou eleições ‌antecipadas depois que o ​Parlamento rejeitou propostas para lidar com uma crise imobiliária\nThe post Eleição na Espanha tem grande participação, com extrema direita perto do poder appeared first on InfoMoney.",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Poder360",
+        "link": "https://www.poder360.com.br/poder-internacional/direita-vence-eleicao-na-espanha-e-tera-maioria-parlamentar/"
+      }
+    ]
   },
   {
     "source": "InfoMoney",
@@ -434,7 +456,13 @@
       "Politica"
     ],
     "summary": "O Ministério do Interior da Espanha informou que a taxa de comparecimento às eleições neste domingo (29) era de 45,7% às 13h no país, após quatro horas de urnas abertas.\nO número parcial sobre a presença nas urnas foi até agora maior do que o do último pleito, em 2023, quando no ",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "InfoMoney",
+        "link": "https://www.infomoney.com.br/mundo/espanha-eleicoes-direita-conquista-maioria-no-pais-e-encerra-era-sanchez/"
+      }
+    ]
   },
   {
     "source": "O Globo",
@@ -551,7 +579,13 @@
       "Politica"
     ],
     "summary": "O Serpro, empresa pública que opera sistemas digitais do governo federal, vai construir dois novos data centers até 2028 para atender ao processamento de informações da reforma tributária, que deve registrar 110 bilhões de transações ao ano ?volume maior do que o do Pix. Entidade",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Poder360",
+        "link": "https://www.poder360.com.br/poder-tech/serpro-fara-2-data-centers-de-r-3-bi-para-suportar-a-reforma-tributaria/"
+      }
+    ]
   },
   {
     "source": "Poder360",
@@ -2997,6 +3031,18 @@
     "relevance": 5
   },
   {
+    "source": "Folha",
+    "title": "Herdeiros da Armani avaliam comprar participação na grife em operação de venda de ações, diz agência",
+    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/11/herdeiros-da-armani-avaliam-comprar-participacao-na-grife-em-operacao-de-venda-de-acoes-diz-agencia.shtml",
+    "description": "Os herdeiros do estilista Giorgio Armani, que morreu em setembro de 2025 aos 91 anos, estão considerando comprar uma fatia da empresa que leva seu sobrenome, disseram fontes à agência Reuters. Uma participação de 15% da empresa está à venda conforme Armani pediu em seu testamento.\nLeia mais (11/28/2026 - 08h00)",
+    "published": "2026-11-28T11:00:00+00:00",
+    "themes": [
+      "Mercado Financeiro"
+    ],
+    "summary": "Os herdeiros do estilista Giorgio Armani, que morreu em setembro de 2025 aos 91 anos, estão considerando comprar uma fatia da empresa que leva seu sobrenome, disseram fontes à agência Reuters. Uma participação de 15% da empresa está à venda conforme Armani pediu em seu testamento",
+    "relevance": 5
+  },
+  {
     "source": "O Globo",
     "title": "MPRJ vai à Justiça contra retorno de 159 agentes de segurança expulsos; veja histórias de policiais que conseguiram voltar às corporações",
     "link": "https://oglobo.globo.com/rio/noticia/2026/11/28/mprj-vai-a-justica-contra-retorno-de-159-agentes-de-seguranca-expulsos-veja-historias-de-policiais-que-conseguiram-voltar-as-corporacoes.ghtml",
@@ -3924,37 +3970,6 @@
       "Politica"
     ],
     "summary": "A bancada do PT na Câmara dos Deputados divulgou nota nesta sexta-feira (27) em que defende a exclusão dos investimentos públicos dos limites do arcabouço fiscal, a redução das taxas de juros e a ampliação da tributação sobre os considerados &#8220;super-ricos&#8221;. O comunicad",
-    "relevance": 5
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "Aneel mantém bandeira verde e contas de luz seguem sem cobrança adicional em dezembro",
-    "link": "https://valor.globo.com/brasil/noticia/2026/11/27/aneel-mantm-bandeira-verde-e-contas-de-luz-seguem-sem-cobrana-adicional-em-dezembro.ghtml",
-    "description": "As contas de luz seguirão sem cobrança adicional em dezembro. A Agência Nacional de Energia Elétrica (Aneel) informou nesta sexta-feira (27) que manterá a bandeira verde no próximo mês. O patamar indica condições mais favoráveis para a geração de energia elétrica no país, com custos mais baixos.\n\n\"Com o período chuvoso, os níveis dos reservatórios melhoraram, assim como as condições de geração das usinas hidrelétricas. Dessa forma, o acionamento de usinas termelétricas, que possuem energia mais cara, torna-se menos necessário.\", afirmou a agência, em nota.\n\nA bandeira verde está em vigor desde o início de outubro. A mudança representou uma economia para os consumidores, que, entre maio e setembro, pagaram uma taxa adicional correspondente à bandeira amarela, de R$ 1,885 a cada 100 quilowatts-hora (kWh) consumidos.\n\nCriado em 2015, o sistema de bandeiras tarifárias sinaliza a variação dos custos de geração de energia, considerando fatores como a disponibilidade de recursos hídricos, a participação das fontes renováveis e a necessidade de acionamento de usinas mais caras, como as termelétricas.\n\nAs bandeiras verde, amarela e vermelha, nos patamares 1 e 2, indicam se haverá cobrança adicional nas contas de luz. A bandeira verde não prevê acréscimos, enquanto as bandeiras amarela e vermelha sinalizam custos mais elevados de geração, associados, por exemplo, à necessidade de acionamento de usinas termelétricas.\n\n\nTânia Rêgo/Agência Brasil",
-    "published": "2026-11-27T23:00:39+00:00",
-    "themes": [
-      "Economia"
-    ],
-    "summary": "As contas de luz seguirão sem cobrança adicional em dezembro. A Agência Nacional de Energia Elétrica (Aneel) informou nesta sexta-feira (27) que manterá a bandeira verde no próximo mês. O patamar indica condições mais favoráveis para a geração de energia elétrica no país, com cus",
-    "relevance": 5,
-    "related": [
-      {
-        "source": "O Globo",
-        "link": "https://oglobo.globo.com/economia/noticia/2026/11/27/conta-de-luz-aneel-mantem-bandeira-verde-em-dezembro.ghtml"
-      }
-    ]
-  },
-  {
-    "source": "Folha",
-    "title": "Conferência ESG Racial com Emicida reunirá mil CEOs, C-Levels e gestores do mercado financeiro",
-    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/11/conferencia-esg-racial-com-emicida-reunira-mil-ceos-c-levels-e-gestores-do-mercado-financeiro.shtml",
-    "description": "Cerca de mil executivos, CEOs, conselheiros de administração, C-Levels, conselheiros e gestores do mercado financeiro irão se reunir na próxima terça-feira (1°) para debater a integração entre equidade racial, governança corporativa e desenvolvimento econômico do Brasil na 5ª Conferência ESG Racial.\nLeia mais (11/27/2026 - 19h40)",
-    "published": "2026-11-27T22:40:00+00:00",
-    "themes": [
-      "Economia",
-      "Mercado Financeiro"
-    ],
-    "summary": "Cerca de mil executivos, CEOs, conselheiros de administração, C-Levels, conselheiros e gestores do mercado financeiro irão se reunir na próxima terça-feira (1°) para debater a integração entre equidade racial, governança corporativa e desenvolvimento econômico do Brasil na 5ª Con",
     "relevance": 5
   }
 ]
