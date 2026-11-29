@@ -1,5 +1,66 @@
 [
   {
+    "source": "Valor Econômico",
+    "title": "Rússia diz ter atacado fábrica de tabaco da Philip Morris em Kharkiv",
+    "link": "https://valor.globo.com/mundo/noticia/2026/11/29/rssia-diz-ter-atacado-fbrica-de-tabaco-da-philip-morris-em-kharkiv.ghtml",
+    "description": "O Ministério da Defesa da Rússia disse neste domingo que tropas russas atacaram instalações da fábrica de tabaco da Philip Morris em Kharkiv, na Ucrânia, informou a agência de notícias russa Interfax.\nSegundo o ministério, as instalações da fábrica estavam sendo usadas para produzir munição para o Exército ucraniano.",
+    "published": "2026-11-29T14:45:27+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "O Ministério da Defesa da Rússia disse neste domingo que tropas russas atacaram instalações da fábrica de tabaco da Philip Morris em Kharkiv, na Ucrânia, informou a agência de notícias russa Interfax.\nSegundo o ministério, as instalações da fábrica estavam sendo usadas para produ",
+    "relevance": 5
+  },
+  {
+    "source": "Money Times",
+    "title": "PIB do Brasil e payroll dos EUA mexem com o mercado na semana; confira a agenda econômica",
+    "link": "https://www.moneytimes.com.br/pib-do-brasil-e-payroll-dos-eua-mexem-com-o-mercado-na-semana-confira-a-agenda-economica-jcav/",
+    "description": "A primeira semana de dezembro será marcada pela divulgação de importantes indicadores de atividade econômica e do mercado de trabalho no Brasil e nos Estados Unidos, que devem ajudar a calibrar as expectativas dos investidores para a trajetória dos juros nos dois países. No Brasil, o destaque fica para o Produto Interno Bruto (PIB) do [&#8230;]",
+    "published": "2026-11-29T14:45:00+00:00",
+    "themes": [
+      "Economia",
+      "Mercado Financeiro"
+    ],
+    "summary": "A primeira semana de dezembro será marcada pela divulgação de importantes indicadores de atividade econômica e do mercado de trabalho no Brasil e nos Estados Unidos, que devem ajudar a calibrar as expectativas dos investidores para a trajetória dos juros nos dois países. No Brasi",
+    "relevance": 5
+  },
+  {
+    "source": "InfoMoney",
+    "title": "Padilha sobre seguir no Ministério da Saúde: ‘Quem decide é o presidente’",
+    "link": "https://www.infomoney.com.br/politica/padilha-sobre-seguir-no-ministerio-da-saude-quem-decide-e-o-presidente/",
+    "description": "Homem da confiança de Lula, o ministro comandava antes a Secretaria de Relações Institucionais (SRI), que faz a articulação política do Palácio do Planalto com o Congresso\nThe post Padilha sobre seguir no Ministério da Saúde: &#8216;Quem decide é o presidente&#8217; appeared first on InfoMoney.",
+    "published": "2026-11-29T14:40:00+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "Homem da confiança de Lula, o ministro comandava antes a Secretaria de Relações Institucionais (SRI), que faz a articulação política do Palácio do Planalto com o Congresso\nThe post Padilha sobre seguir no Ministério da Saúde: &#8216;Quem decide é o presidente&#8217; appeared firs",
+    "relevance": 5
+  },
+  {
+    "source": "Money Times",
+    "title": "Dividendos: Ágora aposta em elétrica e mais 4 ações para lucrar agora",
+    "link": "https://www.moneytimes.com.br/dividendos-agora-aposta-em-eletrica-com-retornos-generosos-e-mais-4-acoes-para-lucrar-agora/",
+    "description": "A Ágora Investimentos manteve sua Carteira Dividendos inalterada para dezembro. O portfólio segue composto por cinco ações com perfil mais defensivo e foco na previsibilidade da geração de caixa e da distribuição de proventos. Segundo a corretora, a carteira tem expectativa de retorno médio via dividendos de 8,6% nos próximos 12 meses e beta de [&#8230;]",
+    "published": "2026-11-29T14:33:56+00:00",
+    "themes": [
+      "Mercado Financeiro"
+    ],
+    "summary": "A Ágora Investimentos manteve sua Carteira Dividendos inalterada para dezembro. O portfólio segue composto por cinco ações com perfil mais defensivo e foco na previsibilidade da geração de caixa e da distribuição de proventos. Segundo a corretora, a carteira tem expectativa de re",
+    "relevance": 5
+  },
+  {
+    "source": "Poder360",
+    "title": "Após aceno de Valdemar a Lula, PT diz que não aceita negociar anistia",
+    "link": "https://www.poder360.com.br/poder-governo/apos-aceno-de-valdemar-a-lula-pt-diz-que-nao-aceita-negociar-anistia/",
+    "description": "Edinho Silva diz estar aberto ao diálogo com partidos; presidente da República e dirigente do PL se reunirão na 3ª feira (1º.dez) para tratar do tema",
+    "published": "2026-11-29T14:08:59+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "Edinho Silva diz estar aberto ao diálogo com partidos; presidente da República e dirigente do PL se reunirão na 3ª feira (1º.dez) para tratar do tema",
+    "relevance": 5
+  },
+  {
     "source": "O Globo",
     "title": "Sánchez pede votação 'em massa' para reverter pesquisas que indicam sua derrota nas eleições da Espanha",
     "link": "https://oglobo.globo.com/mundo/noticia/2026/11/29/sanchez-pede-votacao-em-massa-para-reverter-pesquisas-que-indicam-sua-derrota-nas-eleicoes-da-espanha.ghtml",
@@ -89,7 +150,13 @@
       "Politica"
     ],
     "summary": "O presidente do PL, Valdemar Costa Neto, disse ter consultado o ex-presidente Jair Bolsonaro (PL) sobre a visita que marcou com o atual presidente da República Luiz Inácio Lula da Silva (PT). Valdemar e Lula devem se reunir nesta terça-feira, e o intuito é discutir um acordo para",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "InfoMoney",
+        "link": "https://www.infomoney.com.br/politica/valdemar-disse-que-bolsonaro-esta-ciente-e-deu-aval-para-encontro-com-lula/"
+      }
+    ]
   },
   {
     "source": "Valor Econômico",
@@ -3928,77 +3995,5 @@
     ],
     "summary": "A atual equipe econômica trabalha para deixar prontas as propostas de ajuste fiscal e caberá ao presidente Luiz Inácio Lula da Silva (PT) decidir quando enviá-las ao Congresso. Uma ala da base governista no Legislativo vê espaço para encaminhamento ainda neste ano, enquanto auxil",
     "relevance": 5
-  },
-  {
-    "source": "InfoMoney",
-    "title": "Efeito Trabuco: vale vender títulos do Tesouro com lucro ou ainda é hora de comprar?",
-    "link": "https://www.infomoney.com.br/onde-investir/efeito-trabuco-vale-vender-titulos-do-tesouro-com-lucro-ou-ainda-e-hora-de-comprar/",
-    "description": "Especialistas veem poucos casos em que vale vender títulos com ágio, apontam IPCA+ e prefixados intermediários como oportunidade e se dividem sobre a volta ao crédito privado\nThe post Efeito Trabuco: vale vender títulos do Tesouro com lucro ou ainda é hora de comprar? appeared first on InfoMoney.",
-    "published": "2026-11-27T20:14:07+00:00",
-    "themes": [
-      "Economia",
-      "XP"
-    ],
-    "summary": "Especialistas veem poucos casos em que vale vender títulos com ágio, apontam IPCA+ e prefixados intermediários como oportunidade e se dividem sobre a volta ao crédito privado\nThe post Efeito Trabuco: vale vender títulos do Tesouro com lucro ou ainda é hora de comprar? appeared fi",
-    "relevance": 5
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "JuriAcess mira assinaturas em mercado de 1,5 milhão de advogados e busca escala",
-    "link": "https://valor.globo.com/patrocinado/pulse-brand/noticia/2026/11/27/juriacess-mira-assinaturas-em-mercado-de-15-milhao-de-advogados-e-busca-escala-1.ghtml",
-    "description": "Transformar serviços tradicionais em negócios de receita recorrente tornou-se uma das principais estratégias das empresas brasileiras de tecnologia. Segundo o Sebrae Startups Report Brasil 2025, divulgado em março de 2026, o modelo de software como serviço (SaaS) já representa 39,1% dos modelos de receita das startups mapeadas no país. A inteligência artificial também avança no ambiente corporativo: dados da pesquisa TIC Empresas, do Cetic.br, divulgados em junho de 2026, mostram que a adoção da tecnologia entre as empresas pesquisadas passou de 13% em 2024 para 17% em 2025. A combinação dessas duas tendências começa a abrir novas oportunidades em mercados tradicionais, entre eles o jurídico.\nCom mais de uma década de experiência em marketing, inteligência comercial e aquisição de clientes, o empresário Bruno Pereira identificou uma oportunidade de negócio em um setor que reúne mais de 1,5 milhão de advogados registrados no Brasil. Fundador do JuriAcess, o empreendedor estruturou uma plataforma que combina inteligência artificial, receita recorrente e investimento compartilhado em distribuição digital. O modelo opera em duas frentes: oferece acesso gratuito à população que procura assistência jurídica e cobra uma assinatura mensal dos profissionais interessados em integrar sua rede. Segundo a companhia, aproximadamente 60% da receita de assinaturas deverá ser reinvestida em aquisição de demanda e expansão da operação, estratégia que busca ampliar a escala do negócio à medida que a base de usuários cresce.\nCom mensalidade padrão de R$ 89,90, a legaltech estabeleceu como meta alcançar o equivalente a 5% da base nacional de advogados em dois anos, o que representaria aproximadamente 75,8 mil assinantes. Se atingido, esse patamar corresponderia a uma receita recorrente mensal bruta de R$ 6,81 milhões, ou cerca de R$ 81,76 milhões em receita anualizada, considerando o preço atual. A projeção, que não representa o faturamento realizado pela empresa, depende de fatores como custo de aquisição, retenção, inadimplência e capacidade de expansão. A operação de marketing começou de forma estruturada em Goiás, escolhido como mercado inicial para avaliar o equilíbrio entre oferta de profissionais e demanda por assistência jurídica.\nPereira, que afirma ter investido centenas de milhares de reais de capital próprio no desenvolvimento da plataforma, relata já ter recebido abordagens de potenciais investidores, mas prefere consolidar o negócio antes de negociar participações societárias. Sua estratégia passa pela construção de um ativo tecnológico com receita previsível, governança e menor dependência da imagem pessoal do fundador. Os Estados Unidos figuram entre os mercados considerados para uma futura internacionalização. Antes disso, o empresário pretende demonstrar que a combinação entre tecnologia, inteligência de mercado e aquisição digital pode sustentar uma operação competitiva em um dos setores profissionais mais tradicionais da economia brasileira.",
-    "published": "2026-11-27T20:06:34+00:00",
-    "themes": [
-      "Economia",
-      "Mercado Financeiro"
-    ],
-    "summary": "Transformar serviços tradicionais em negócios de receita recorrente tornou-se uma das principais estratégias das empresas brasileiras de tecnologia. Segundo o Sebrae Startups Report Brasil 2025, divulgado em março de 2026, o modelo de software como serviço (SaaS) já representa 39",
-    "relevance": 5
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "Fictor deu R$ 4,1 bilhões em cotas de fundos à Orbitall como garantia; Reag administrava dois deles",
-    "link": "https://valor.globo.com/financas/noticia/2026/11/27/fictor-deu-r-41-bilhes-em-cotas-de-fundos-orbitall-como-garantia-reag-administrava-dois-deles.ghtml",
-    "description": "A Orbitall, responsável pelo processamento de cartões da FictorPay, recebeu garantias de R$ 4,127 bilhões do Grupo Fictor por meio de cessões fiduciárias de cotas de fundos de investimento. Os negócios foram firmados em dezembro de 2025, mas registrados apenas em abril de 2026, depois do deferimento do pedido de recuperação judicial do grupo. \nLeia mais: Fictor teria inflado capital social da holding de R$ 4,2 milhões para quase R$ 1 bilhão\n\nA informação consta em decisão do Tribunal de Justiça de São Paulo (TJSP), obtida pelo Valor, que autorizou as medidas da Operação Dinheiro Fictício, deflagrada na quinta-feira (26) pela Polícia Civil de São Paulo. A investigação apura suspeitas de que o Grupo Fictor, que ficou conhecido pela frustrada tentativa de compra do Banco Master, teria captado R$ 4,3 bilhões de investidores por meio de operações sem lastro entre 2024 e 2025.\n\nDe acordo com o Ministério Público de São Paulo (MPSP), as garantias foram constituídas para assegurar dívidas operacionais da Fictor com a Orbitall, mas os valores envolvidos seriam muito superiores aos débitos. O documento não detalha os débitos, mas, na petição inicial da recuperação judicial, a Fictor havia registrado a Amex como principal credora, com R$ 893 milhões. A Amex, que era a bandeira dos cartões da FictorPay, à época negou ser credora do Grupo Fictor.\n\nEntre os fundos envolvidos está o Fundo de Investimento em Participações (FIP) Multiestratégia Murren 41, cujas cotas foram avaliadas em R$ 1,16 bilhão e cedidas fiduciariamente à Orbitall em 19 de dezembro de 2025. O fundo era administrado pela Reag, que foi alvo de busca e apreensão na Operação Carbono Oculto e liquidada pelo Banco Central (BC) em janeiro deste ano por supostas relações com o Banco Master. O inquérito de liquidação, no entanto, acabou arquivado em setembro. \n\nNa quinta-feira, em coletiva de imprensa, o delegado Luciano Tuma Giaretta afirmou que a Fictor havia usado fundos ligados a “operadores” listados na Operação Carbono Oculto como garantia, sem citar nomes. \n“Quando já estava naquela fase pré-falimentar, que eles precisavam manter algumas estruturas funcionando, sob pena de ficar evidente a prática ilícita, fundos envolvidos a operadores que foram arrolados na Carbono Oculto foram dados como garantia”, disse. \n\n“Nós estamos apurando a que título, por que esses fundos foram apresentados em garantia de uma operação da Fictor e qual é a relação com a Carbono Oculto, mas esse cenário ainda é muito inicial na investigação”, acrescentou. \n\nOutro veículo é o Fundo de Direitos Creditórios (FIDC) Krispy, cujas cotas foram avaliadas em R$ 1,42 bilhão e representavam 51% da garantia da operação. Segundo a decisão, sua carteira era composta por um único precatório de 1989 contra o Instituto do Açúcar e do Álcool, autarquia extinta em 1990. Havia uma cláusula prevendo a reavaliação das cotas a zero caso o processo deixasse a carteira do fundo.\n\nEsse mesmo fundo constava no plano da Fictor para pagar credores. Na principal proposta, que a Fictor havia apresentado na semana passada, seria constituído um Fundo Credores, e os créditos dos credores seriam convertidos em cotas seniores desse fundo, sem deságio, até o limite de R$ 15 milhões. Direitos creditórios do Krispy estariam nesse fundo. \n\nTambém foram mencionados o FIDC FCT Consignado II, com cotas de R$ 117,3 milhões, e o FIDC Consignado, com R$ 76,1 milhões. Neste último, a carteira teria sido integralmente esvaziada por uma dação em pagamento realizada em janeiro de 2026, antes da conclusão do registro da garantia. A decisão ainda cita o Fundo de Investimento Financeiro (FIF) Multimercado Crédito Privado Maia 95, também administrado pela Reag, que atuou como terceiro garantidor de uma dívida da Fictor com a Orbitall. \n\nA decisão aponta ainda que a Orbitall recebeu mais de R$ 860 milhões em transferências da FictorPay, dos quais mais de R$ 304 milhões teriam sido repassados durante a recuperação judicial.\n\nA Orbitall consta na relação de pessoas jurídicas incluídas na decisão da Justiça que determinou o sequestro de bens e valores e o bloqueio de contas bancárias de até R$ 4,3 bilhões. Para a Orbitall, a decisão indica o valor de até R$ 4,127 bilhões.\n\nProcurada pelo Valor, a Orbitall disse em nota que prestou serviços de processamento das transações de cartões emitidos pela FictorPay e que, em dezembro de 2025, a Fictor deixou de pagar valores expressivos relativos a essas operações. Diante disso, as transações foram suspensas e foram adotadas medidas para proteger os participantes do arranjo de pagamento da Amex, afirmou. Ainda em dezembro, a Fictor ofereceu novas garantias, mas continuou sem honrá-las, afirma a Orbitall, que diz ter ingressado em juízo poucos dias depois, com pedido de arresto de recursos e medidas para fazer valer as garantias ofertadas em dezembro de 2025, mas sem sucesso. \"A empresa continuará a adotar todas as medidas ao seu alcance para cobrar a Fictor e os demais responsáveis, inclusive pelo descumprimento das obrigações relativas às garantias oferecidas\", diz a nota.\nJá a Fictor afirmou na quinta-feira, em nota, que “tomou ciência” da Operação Dinheiro Fictício, e que sua equipe jurídica está “acompanhando os desdobramentos do caso”. “A companhia permanece à disposição das autoridades competentes para prestar os esclarecimentos necessários e reafirma seu compromisso com a transparência e a condução responsável do processo de recuperação judicial. O grupo segue empenhado na preservação de suas atividades e na defesa dos interesses de seus credores.”\n\n\nReprodução",
-    "published": "2026-11-27T20:03:20+00:00",
-    "themes": [
-      "Economia",
-      "Politica",
-      "Mercado Financeiro",
-      "XP"
-    ],
-    "summary": "A Orbitall, responsável pelo processamento de cartões da FictorPay, recebeu garantias de R$ 4,127 bilhões do Grupo Fictor por meio de cessões fiduciárias de cotas de fundos de investimento. Os negócios foram firmados em dezembro de 2025, mas registrados apenas em abril de 2026, d",
-    "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "Às vésperas da eleição na Espanha, premier tenta reverter pesquisas que apontam vitória da direita",
-    "link": "https://oglobo.globo.com/mundo/noticia/2026/11/27/as-vesperas-de-eleicao-na-espanha-premier-tenta-reverter-pesquisas-que-apontam-vitoria-da-direita.ghtml",
-    "description": "O premier socialista Pedro Sánchez está aproveitando as últimas horas de sua campanha nesta sexta-feira, antes das eleições de domingo na Espanha, na esperança de reverter as pesquisas que favorecem a direita, que pode chegar ao poder com o apoio da extrema direita. Caso a extrema direita chegue ao poder nessas eleições legislativas antecipadas, inicialmente previstas para meados de 2027, será a primeira vez que isso acontece na Espanha desde a morte do ditador Francisco Franco, em 1975.\nContexto: Primeiro-ministro fala em 'retrocesso' na Espanha caso extrema direita chegue ao poder\nO GLOBO no Mundo: Receba as notícias internacionais no seu WhatsApp\nJá pensou em viver na Espanha? Saiba como funciona a imigração no país que oferece cidadania em dois anos para brasileiros\nA votação na quarta maior economia da zona do euro será acompanhada de perto, dada a proximidade de outras eleições em países europeus importantes, como França, Itália e Polônia.\n— Vamos conseguir! — declarou Sánchez durante um evento ao meio-dia de sexta-feira na Extremadura, no sudoeste do país. — Temos algumas horas, alguns dias até esse grande encontro que temos com a história.\nA maioria das sondagens previa a vitória do Partido Popular (PP, de direita) nas eleições, de Alberto Núñez Feijóo, mas sem obter maioria absoluta. No entanto, a diferença para os socialistas diminuiu ao longo da campanha.\nHoras decisivas \nFeijóo, por sua vez, mostrou-se igualmente otimista e apelou aos espanhóis para que votassem em massa pela \"mudança\", para pôr fim aos oito anos de governo de esquerda, durante o seu primeiro evento deste último dia de campanha na Catalunha.\n— Desta vez vamos conseguir — declarou ele em meio aos aplausos de seus apoiadores.\nVídeo: Lula se reúne com Pedro Sánchez em Madri a duas semanas de eleições na Espanha\nNo início da noite, Sánchez encerrará sua campanha em Madri, enquanto Feijóo fará o mesmo em um comício em Sevilha, na Andaluzia. O candidato do partido de extrema direita Vox, Santiago Abascal, fará sua última aparição na praça de touros de Valência, no leste do país.\nSegundo as sondagens, o PP venceria as eleições, mas não conseguiria obter maioria absoluta no Congresso, o que poderia levá-lo a buscar o apoio da extrema direita, já a terceira força, que poderia quase duplicar o número de assentos.\nO PP e o Vox governam juntos em diversas regiões.\nPara Paloma Román, cientista política da Universidade Complutense de Madrid, as horas finais da campanha serão decisivas para o líder socialista, que busca \"mobilizar os abstencionistas\", que tendem a ser de esquerda, contra uma direita que se concentrou no slogan de \"derrubar Sánchez\".\nInitial plugin text\nEscândalos e crises\nApós mais de oito anos à frente do governo, o líder socialista enfrenta a eleição mais difícil até o momento, tendo se consolidado como uma figura internacional de destaque da esquerda após seus embates com Donald Trump e Benjamin Netanyahu. Contudo, na Espanha, sua popularidade foi severamente abalada por uma série de escândalos de corrupção envolvendo antigos aliados e membros de sua família.\n'O tempo dos políticos acabou': Espanha tem primeira greve geral em 14 anos, a poucas semanas das eleições\nSánchez, de 54 anos, que se vangloria do dinamismo da economia espanhola apesar das persistentes desigualdades, tenta capitalizar o descontentamento causado pela crise imobiliária. De fato, ele convocou eleições antecipadas quando o Congresso rejeitou um pacote de medidas para lidar com a situação.\nA oposição, no entanto, critica-o por não ter conseguido conter o aumento dos preços da habitação e do custo de vida em geral, e por não ter previsto a crise migratória em Ceuta neste verão (Hemisfério Norte), quando dezenas de milhares de migrantes entraram neste enclave espanhol do Norte de África vindos de Marrocos.\nEle também o acusa de falta de investimento, lembrando-o dos dois acidentes com trens de alta velocidade ocorridos este ano, que causaram a morte de 115 pessoas.\nFeijóo, de 65 anos, defende seu histórico à frente da região noroeste da Galiza durante 13 anos e garante que deixará para trás a era Sánchez com \"verdade, decência e gestão\".\nA imigração, que o Vox defende a imposição de limites, tornou-se um tema central na campanha eleitoral, num país onde milhares de estrangeiros, principalmente latino-americanos, ainda aguardam a resolução dos seus pedidos de regularização no âmbito de um processo extraordinário promovido pelo governo socialista.",
-    "published": "2026-11-27T20:01:33+00:00",
-    "themes": [
-      "Economia",
-      "Politica"
-    ],
-    "summary": "O premier socialista Pedro Sánchez está aproveitando as últimas horas de sua campanha nesta sexta-feira, antes das eleições de domingo na Espanha, na esperança de reverter as pesquisas que favorecem a direita, que pode chegar ao poder com o apoio da extrema direita. Caso a extrem",
-    "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "'Não sei se é um ministério, mas alguma coisa quero fazer', diz Lula uma semana depois de anunciar pasta para idosos",
-    "link": "https://oglobo.globo.com/politica/noticia/2026/11/27/nao-sei-se-e-um-ministerio-mas-alguma-coisa-quero-fazer-diz-lula-uma-semana-depois-de-anunciar-pasta-para-idosos.ghtml",
-    "description": "Uma semana após anunciar a criação de um ministério para a pessoa idosa, o presidente Luiz Inácio Lula da Silva (PT) voltou atrás e afirmou que ainda não sabe qual será o formato para a política que deseja criar para essa população. Nesta sexta-feira, ele visitou o Hospifal Hospital Universitário Gaffrée e Guinle (HUGG), da Universidade Federal do Estado do Rio (Unirio), que tem pesquisas sobre envelhecimento saudável. \nGoverno: Lula escolhe Camilo Santana para comandar a Casa Civil, dizem aliados\nLula na UFF, em Niterói: 'Agradecimento à lição que vocês deram ao Brasil'; vídeo\n — Há muito tempo sonho em criar uma política que não é asilo, quero lugar que a pessoa idosa possa nadar, cantar, brincar, descansar, ir no médico. Vim aqui para aprender, para saber o que vou fazer. Não sei se é criar um ministério, mas alguma coisa quero fazer — afirmou Lula, se dirigindo especialmente ao coral de idosos do Programa Renascer, vinculado ao HUGG.\nNa quinta-feira da semana passada, no entanto, Lula afirmou que criaria o \"ministério das pessoas idosas\". Segundo ele, o nome não seria esse — nos bastidores, a informação é de que seria o Ministério da Longevidade —, mas que criaria a pasta para dar \"respeitabilidade à vida aos idosos\". \nAgradecimentos\nNo mesmo dia, Lula se encontrou com dois públicos fundamentais para sua vitória nas eleições: os estudantes e os idosos, ambos no Rio. Pela manhã, ele foi à Universidade Federal Fluminense (UFF), onde começaram os atos de rua no segundo turno. À tarde, ele visitou o programa de envelhecimento saudável da Unirio e prometeu políticas públicas especiais.\n— O gesto que pessoas idosas, a juventude e as mulheres fizeram me fez ter uma preocupação. Nós precisamos melhorar nossa política da juventude, criar espaço político para que essa meninada possa extravasar as suas energias.E (também) para a terceira idade — afirmou. \nEm diferentes momentos, o presidente agradeceu ao público da terceira idade pela mobilização no segundo turno que levou à queda de abstenção e, assim, tornou-se um dos principais fatores para a sua virada contra Flávio Bolsonaro.\n— Vim agradecer vocês porque tivemos problema no primeiro turno que era a quantidade de abstenções. Então tivemos que fazer campanha pedindo que pessoas com mais 60 anos votassem. Se não tivesse mais vontade de votar por ela, tinha que votar pelo seu filho, seu neto, bisneto, pelo Brasil — disse Lula, que novamente frisou sua emoção com o movimento. — Poucas vezes na vida eu chorei o tempo que chorei vendo o filme das pessoas idosas com muita dificuldade de mobilidade, pessoas que não podiam andar, foram às urnas de macas, carregadas por filhos.\nLula ainda comentou uma visita recente que fez ao ex-presidente Fernando Henrique Cardoso. Ele lamentou a condição de seu antigo adversário, que, aos 95 anos, sofre de demência. O petista usou esse exemplo como forma de incentivar o público presente a seguir cuidando de sua saúde. \nSe dizendo em uma condição física hoje melhor do que quando assumiu a presidência pela primeira vez, aos 57 anos, Lula afirmou que quer fazer de seu quarto mandato o melhor de sua vida.\nO presidente esteve acompanhado de Camilo Santana, que deve ser confirmado na Casa Civil, do prefeito do Rio, Eduardo Cavaliere (PSD), e dos ministros da Saúde, Alexandre Padilha, da Educação, Leonardo Barchini, e da Gestão e da Inovação, Esther Dweck. Deputado federal mais votado do Rio, Dr. Luizinho (PP), que apoiou a candidatura de Flávio Bolsonaro, também esteve presente.",
-    "published": "2026-11-27T20:00:47+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "Uma semana após anunciar a criação de um ministério para a pessoa idosa, o presidente Luiz Inácio Lula da Silva (PT) voltou atrás e afirmou que ainda não sabe qual será o formato para a política que deseja criar para essa população. Nesta sexta-feira, ele visitou o Hospifal Hospi",
-    "relevance": 5,
-    "related": [
-      {
-        "source": "InfoMoney",
-        "link": "https://www.infomoney.com.br/politica/nao-sei-se-e-ministerio-mas-quero-fazer-algo-diz-lula-sobre-pasta-para-idosos/"
-      }
-    ]
   }
 ]
