@@ -1,5 +1,41 @@
 [
   {
+    "source": "Folha",
+    "title": "Premiê britânico alerta que IA pode superar capacidade humana de controlá-la e pede ação global",
+    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/premie-britanico-alerta-que-ia-pode-superar-capacidade-humana-de-controla-la-e-pede-acao-global.shtml",
+    "description": "O primeiro-ministro britânico, Andy Burnham, alertou nesta segunda-feira (30) que as capacidades da inteligência artificial podem avançar mais rápido do que a habilidade humana de controlá-las.\nLeia mais (11/30/2026 - 20h05)",
+    "published": "2026-11-30T23:05:00+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "O primeiro-ministro britânico, Andy Burnham, alertou nesta segunda-feira (30) que as capacidades da inteligência artificial podem avançar mais rápido do que a habilidade humana de controlá-las.\nLeia mais (11/30/2026 - 20h05)",
+    "relevance": 5
+  },
+  {
+    "source": "Estadão",
+    "title": "Leila não é Maria: O que uma mulher realmente precisa para o STF?",
+    "link": "https://www.estadao.com.br/economia/pedro-fernando-nery/leila-nao-e-maria-o-que-uma-mulher-realmente-precisa-para-o-stf/",
+    "description": "",
+    "published": "2026-11-30T23:00:16+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "Leila não é Maria: O que uma mulher realmente precisa para o STF?",
+    "relevance": 5
+  },
+  {
+    "source": "Valor Econômico",
+    "title": "Por que a Anthropic fechou o pregão em alta de 16% na Nasdaq",
+    "link": "https://valor.globo.com/publicacoes/especiais/inteligencia-artificial/noticia/2026/11/30/por-que-a-anthropic-fechou-o-pregao-em-alta-de-16percent-na-nasdaq.ghtml",
+    "description": "A ameaça que a inteligência artificial representa para o setor de software tornou-se ainda mais real. O CEO da Anthropic, Dario Amodei, publicou um artigo em um blog na manhã desta segunda-feira, intitulado \"Precisamos dosar o ritmo na fronteira tecnológica, parte 2\". Ele anunciou que está desacelerando o lançamento de alguns modelos de IA, alegando um cuidado maior com a segurança, e que a empresa está substituindo softwares de terceiros  por outros desenvolvidos internamente. Os papéis fecharam em alta de 15,86% na Nasdaq. \n Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+    "published": "2026-11-30T22:53:35+00:00",
+    "themes": [
+      "Mercado Financeiro"
+    ],
+    "summary": "A ameaça que a inteligência artificial representa para o setor de software tornou-se ainda mais real. O CEO da Anthropic, Dario Amodei, publicou um artigo em um blog na manhã desta segunda-feira, intitulado \"Precisamos dosar o ritmo na fronteira tecnológica, parte 2\". Ele anuncio",
+    "relevance": 5
+  },
+  {
     "source": "O Globo",
     "title": "J&F, dos Batista, obtém registro de companhia aberta na CVM",
     "link": "https://oglobo.globo.com/blogs/capital/post/2026/11/jandf-dos-batista-obtem-registro-de-companhia-aberta-na-cvm.ghtml",
@@ -46,7 +82,13 @@
       "Politica"
     ],
     "summary": "A Oncoclínicas (ONCO3) obteve uma decisão favorável no processo de recuperação extrajudicial em tramitação na 3ª Vara de Falências e Recuperações Judiciais de São Paulo. Segundo a companhia, o juiz responsável pelo caso rejeitou os pedidos de extinção do processo apresentados por",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Valor Econômico",
+        "link": "https://valor.globo.com/empresas/noticia/2026/11/30/vara-de-falencias-nega-pedido-do-mpsp-para-cancelar-recuperacao-extrajudicial-da-oncoclinicas.ghtml"
+      }
+    ]
   },
   {
     "source": "Poder360",
@@ -252,6 +294,10 @@
       {
         "source": "Poder360",
         "link": "https://www.poder360.com.br/poder-justica/fachin-diz-que-plenario-definira-relatoria-do-caso-master-ate-fim-do-ano/"
+      },
+      {
+        "source": "Valor Econômico",
+        "link": "https://valor.globo.com/politica/noticia/2026/11/30/plenario-do-stf-pode-decidir-ainda-em-2026-se-caso-master-ficara-com-mendonca-diz-fachin.ghtml"
       }
     ]
   },
@@ -2184,6 +2230,18 @@
     "relevance": 5
   },
   {
+    "source": "Folha",
+    "title": "SpaceX e Tesla estão perto de alcançar acordo de fusão, diz jornal",
+    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/11/spacex-e-tesla-estao-perto-de-alcancar-acordo-de-fusao-diz-jornal.shtml",
+    "description": "A SpaceX e a Tesla estão próximas de fechar um acordo para uma fusão, segundo o WSJ (Wall Street Journal). Se o acordo for concretizado, Elon Musk, que comanda as duas empresas, poderá efetuar a maior operação desse tipo de todos os tempos.\nLeia mais (11/30/2026 - 13h49)",
+    "published": "2026-11-30T16:49:00+00:00",
+    "themes": [
+      "Mercado Financeiro"
+    ],
+    "summary": "A SpaceX e a Tesla estão próximas de fechar um acordo para uma fusão, segundo o WSJ (Wall Street Journal). Se o acordo for concretizado, Elon Musk, que comanda as duas empresas, poderá efetuar a maior operação desse tipo de todos os tempos.\nLeia mais (11/30/2026 - 13h49)",
+    "relevance": 5
+  },
+  {
     "source": "Poder360",
     "title": "Religião não pode justificar abusos contra mulheres, diz Damares",
     "link": "https://www.poder360.com.br/poder-congresso/religiao-nao-pode-justificar-abusos-contra-mulheres-diz-damares/",
@@ -4005,61 +4063,5 @@
     ],
     "summary": "No exterior, as atenções se voltam para a Nvidia e para indicadores econômicos dos Estados Unidos\nThe post Ibovespa Futuro sobe ainda sob &#8220;efeito Trabuco&#8221; e expectativa pelo PIB do Brasil appeared first on InfoMoney.",
     "relevance": 5
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "Vitória conservadora e avanço do Vox na Espanha impulsionam extrema direita na Europa",
-    "link": "https://valor.globo.com/mundo/noticia/2026/11/30/vitria-conservadora-e-avano-do-vox-na-espanha-impulsionam-extrema-direita-na-europa.ghtml",
-    "description": "A vitória do Partido Popular (PP), de centro-direita, nas eleições legislativas da Espanha no domingo e a perspectiva de formação de um governo de coalizão com o Vox repercutiram em toda a Europa, dando novo impulso às forças de extrema direita no continente às vésperas de um ciclo eleitoral que poderá redesenhar o mapa político europeu.\n\nLeia também:\nSánchez renuncia à liderança do Partido Socialista da Espanha após derrota eleitoral\nEspanha vira para a direita após 8 anos de governo socialista\nComparecimento de eleitores na Espanha chega a 45,5% até agora, acima da eleição de 2023\nUm acordo entre o PP e o Vox poderia levar a extrema direita a integrar o governo espanhol pela primeira vez desde a ditadura de Francisco Franco, no século 20. As negociações serão acompanhadas de perto na França e na Itália, que deverão realizar eleições no próximo ano.\n\nEmbora se espere que as negociações entre o PP e o Vox sobre a distribuição de cargos no governo sejam difíceis, os dois partidos já têm experiência de trabalho conjunto em coalizões que governam quatro regiões espanholas.\n\nO líder do PP, Alberto Núñez Feijóo, afirmou em uma publicação no X que em breve formaria “um governo para todos” os espanhóis.\n\n“Não prometerei milagres; prometo trabalho duro, prometo seriedade e prometo boa gestão”, disse Feijóo anteriormente a apoiadores do lado de fora da sede do PP, em Madri, sem dizer se buscaria uma aliança com o Vox.\n\nAs eleições espanholas põem fim a oito anos no poder do primeiro-ministro socialista Pedro Sánchez e devem enfraquecer a influência da centro-esquerda na política europeia.\n\nNesta segunda-feira (30), Sánchez anunciou sua renúncia ao cargo de secretário-geral do Partido Socialista Operário Espanhol (PSOE) e ao mandato parlamentar. Em pronunciamento televisionado, afirmou que sua decisão busca permitir que a legenda se restabeleça e inicie uma nova etapa. “A partir de agora, sou apenas mais um militante do partido”, disse. \n\nLíderes de partidos de direita europeus, entre eles a primeira-ministra da Itália, Giorgia Meloni, rapidamente parabenizaram Feijóo e o líder do Vox, Santiago Abascal.\n\n“Transmito meus melhores votos de um início bem-sucedido à equipe do Partido Popular e do Vox, na expectativa de trabalharmos juntos em benefício de nossas nações”, afirmou Meloni no X.\n\n“Esta eleição confirma que uma onda patriótica está varrendo a Europa”, escreveu no domingo, no X, a líder da extrema direita francesa, Marine Le Pen, que aparece nas pesquisas como favorita a vencer as eleições presidenciais francesas. “Cada vitória de nossos aliados aproxima o momento em que este projeto terá maioria no próprio coração das instituições europeias.”\n\nEmbora não haja um prazo formal para as negociações de coalizão antes da primeira votação de investidura, se nenhum candidato conquistar a confiança do Parlamento no prazo de dois meses a partir dessa tentativa, novas eleições serão convocadas automaticamente. O Vox também poderá optar por apoiar o Partido Popular sem integrar o governo.\n\n“As negociações de coalizão não podem se arrastar. Nem os eleitores do PP nem os do Vox permitirão isso. Eles estão cansados dessa situação”, afirmou nesta segunda-feira Narciso Michavila, presidente do instituto de pesquisas GAD3.\n\nO Vox deverá conceder uma entrevista coletiva após o meio-dia (8h de Brasília).\n\nA nova Câmara baixa do Parlamento espanhol se reunirá em 23 de dezembro e elegerá seu presidente. O rei Felipe indicará então um candidato ao cargo de primeiro-ministro, geralmente o líder do partido mais votado.\n\nCom 99,94% dos votos apurados, o PP conquistou 132 cadeiras, e o Vox, 52. Juntas, as duas legendas somam 184 deputados, oito a mais do que os 176 necessários para assegurar a maioria absoluta no Parlamento, de 350 membros.\n\nO Partido Socialista, atualmente no poder, conquistou 116 cadeiras, mantendo-se como a segunda maior força política do país. A participação eleitoral, de 79,5%, foi a mais alta desde 1982.\n\nSánchez convocou eleições antecipadas depois que o Parlamento rejeitou decretos que ele havia proposto para enfrentar o agravamento da crise habitacional. Sánchez afirmou ter telefonado para Feijóo para parabenizá-lo.\n\nFeijóo, por sua vez, felicitou Abascal por ter registrado o maior aumento no número de cadeiras em relação às eleições anteriores. Abascal afirmou que seu partido trabalharia sob a bandeira da “prioridade nacional”.\n\nA imagem de Sánchez foi desgastada por uma série de escândalos de corrupção e pela forma como lidou com crises, incluindo dois acidentes ferroviários fatais, um aumento do fluxo de migrantes no enclave de Ceuta, no norte da África, e um apagão de alcance nacional.\nO candidato do Partido Popular (PP), Alberto Núñez Feijóo, comemora a vitória de sua legenda nas eleições gerais da Espanha, em Madri\nBernat Armangue/AP\n\n\nLinha mais dura sobre a imigração\nO PP afirma que proibirá anistias em massa para migrantes, permitirá o retorno de migrantes a outros países e introduzirá um sistema de pontuação para imigrantes legais. O Vox quer deportar estrangeiros condenados pela Justiça e dar prioridade aos espanhóis no acesso à moradia.\n\nA legenda de extrema direita também defende a redução de impostos e se opõe a políticas climáticas. É contrário ao casamento entre pessoas do mesmo sexo e propôs revogar medidas de combate à discriminação relacionada à orientação sexual e à identidade de gênero.\n\nO presidente americano, Donald Trump, que entrou em atrito com Sánchez por questões relacionadas aos gastos com defesa da Organização do Tratado do Atlântico Norte (Otan) e à imigração, celebrou a derrota do líder socialista.\n\n“A Espanha tem a chance de voltar a ser grande. A ‘liderança’ liberal sob Sánchez, um DESASTRE, foi contundentemente derrotada”, escreveu Trump na Truth Social.\n\nA democracia foi restaurada na Espanha em 1978, três anos após a morte de Franco, que governou o país por quase quatro décadas depois de uma brutal guerra civil entre 1936 e 1939.",
-    "published": "2026-11-30T12:10:58+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "A vitória do Partido Popular (PP), de centro-direita, nas eleições legislativas da Espanha no domingo e a perspectiva de formação de um governo de coalizão com o Vox repercutiram em toda a Europa, dando novo impulso às forças de extrema direita no continente às vésperas de um cic",
-    "relevance": 5
-  },
-  {
-    "source": "G1 - Política",
-    "title": "Reação da base bolsonarista e pressão dos dois lados implodem, por ora, reunião entre Valdemar e Lula",
-    "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/30/relacao-pl-pt-governo-lula.ghtml",
-    "description": "Reunião entre Valdemar Costa Neto, presidente do PL, e Lula, presidente da República, foi cancelada após pressões das bases bolsonarista e petista.\nMontagem/g1\nA reação da base bolsonarista e a pressão dos dois lados, tanto do PL quanto do PT, implodiram, por ora, a reunião entre o presidente do PL, Valdemar Costa Neto, e o presidente Lula (PT), prevista para esta terça-feira (1º).\nComo o blog revelou em primeira mão no fim de semana, o encontro foi articulado pelo presidente do PT, Edinho Silva. Segundo Valdemar, a reunião serviria para discutir a anistia aos golpistas do 8 de janeiro (leia mais).\nÉ muito pragmatismo vindo do partido do principal adversário político de Lula. Mas seria estranho esperar algo diferente de Valdemar Costa Neto, um político pragmático.\nNum primeiro momento, muita gente achou que a notícia da reunião irritaria o ex-presidente Jair Bolsonaro. Valdemar, no entanto, disse que havia sondado Bolsonaro e que o ex-presidente tinha dado o aval para o encontro.\nAgora no g1\nA informação irritou ainda mais a base bolsonarista, que não quer saber de negociação política.\nSó que Valdemar tem uma turma dentro do PL que quer fazer composição política. São parlamentares que têm suas realidades locais, suas bases eleitorais e que querem negociar com quem tem a máquina do governo federal. Precisam de recursos e de cargos.\nPor mais que neguem, a discussão passa, sim, por isso.\nDo outro lado, a base petista também reagiu à possibilidade de o governo discutir a anistia aos golpistas do 8 de janeiro.\nAo blog, Edinho Silva afirmou que o presidente Lula está aberto ao diálogo com todos os partidos, mas negou que a negociação da anistia estivesse em discussão.\nNa sequência, o jornal O Globo recuperou uma declaração de Edinho, dada em entrevista, sobre a expectativa de contar com parte do PL na base do governo.\nA pressão sobre Valdemar aumentou e, neste domingo (29), o presidente do PL voltou a procurar o blog para informar que a reunião estava cancelada.\nMas, para além do vai e vem desse encontro e de uma eventual nova reunião entre Valdemar e Lula, o que chama a atenção nesse episódio é que uma parte do PL quer, sim, integrar a base do governo Lula e quer distância do radicalismo da família Bolsonaro.\nE foi justamente esse movimento de Valdemar que o bolsonarismo de raiz percebeu: o de escantear, de isolar a ala mais radical do partido, que não quer saber de composição política, nesse novo tabuleiro que está se montando a partir de 2027.",
-    "published": "2026-11-30T12:09:54+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "Reunião entre Valdemar Costa Neto, presidente do PL, e Lula, presidente da República, foi cancelada após pressões das bases bolsonarista e petista.\nMontagem/g1\nA reação da base bolsonarista e a pressão dos dois lados, tanto do PL quanto do PT, implodiram, por ora, a reunião entre",
-    "relevance": 5
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "Dólar sobe no exterior se aproxima de máxima em 20 meses com IA e Fed no radar",
-    "link": "https://valor.globo.com/financas/noticia/2026/11/30/dlar-sobe-no-exterior-se-aproxima-de-mxima-em-20-meses-com-ia-e-fed-no-radar.ghtml",
-    "description": "O dólar no exterior opera em alta e aproxima-se de sua máxima em 20 meses nesta segunda-feira, diante de uma nova onda de alta nas ações, estimulada pelo setor de inteligência artificial (IA) e de apostas em uma política monetária mais restritiva por parte do Federal Reserve (Fed, banco central americano).\n\nPor volta das 8h40, o índice DXY – que mede a relação entre o dólar e uma cesta de moedas de países desenvolvidos – avançava 0,27%, a 104,29 pontos, o que o coloca a caminho de um ganho de 2,2% no mês. Nesse contexto, o euro recuava 0,29%, a US$ 1,09004; a libra caía 0,28%, a US$ 1,30589; e o dólar subia 0,08% ante a moeda japonesa, negociado a 159,71 ienes.\n\nNa Europa, o índice Stoxx avançava 0,26%, enquanto os contratos futuros de ações nos Estados Unidos subiam cerca de 1%. O movimento seguiu a forte valorização do índice Kospi, da Coreia do Sul, e do Taiex, de Taiwan, dando continuidade aos ganhos liderados pelo setor de semicondutores observados na sessão de sexta-feira em Wall Street, que foi encurtada devido a um feriado. \n\nA retomada da alta nas ações ligadas à IA tem sustentado o dólar, ao atrair capital para ativos americanos e reforçar o receio de que um crescimento robusto possa manter as pressões inflacionárias elevadas. \n\nSegundo a ferramenta FedWatch, do CME Group, o mercado considera quase certa uma elevação de 0,25 ponto percentual na taxa de juros pelo Fed em 9 de dezembro, uma probabilidade que subiu em relação aos 89% registrados uma semana antes. \n\nContudo, alguns participantes do mercado mantêm a cautela quanto às perspectivas para os juros nos Estados Unidos. \n\n“Observamos paralelos entre a política monetária atual e o ciclo de 2018, quando o Fed adotou uma postura mais ‘dovish’ (inclinada a juros mais baixos) em resposta à queda das ações e ao aperto nas condições financeiras”, afirmou Mohit Kumar, economista do Jefferies. Ele lembrou que, à época, tal movimento impulsionou uma valorização dos títulos de renda fixa, reduzindo seus rendimentos, e dos ativos de maior risco. \n\nAntes da reunião de política monetária do Fed em dezembro, os investidores estarão atentos a uma série de indicadores do mercado de trabalho americano, culminando na divulgação do relatório de empregos conhecido como “payroll” na sexta-feira. \n\n“Esperamos que o conjunto de relatórios sobre o mercado de trabalho dos Estados Unidos a serem divulgados esta semana — Jolts, ISM, ADP e o ‘payroll’ — demonstre a força da economia americana”, escreveram estrategistas do Commonwealth Bank of Australia em uma nota a clientes. \n\n“Somada a um crescimento econômico robusto e a uma inflação elevada, a economia dos Estados Unidos destaca-se entre seus pares\", acrescentaram. “Essa força, aliada ao “boom’ da inteligência artificial, atrai capital estrangeiro, o que dá suporte ao dólar.” \n\nO euro tinha queda leve, praticamente indiferente ao resultado das eleições na Espanha. Os títulos do governo espanhol tiveram um desempenho ligeiramente superior ao de seus pares na zona do euro, com investidores apostando que o resultado eleitoral poderia reduzir a incerteza política e melhorar a disciplina fiscal, enquanto as ações subiram. \n\nCom relação ao iene, o dólar avançou e manteve-se abaixo da marca de 160, nível que, na visão dos investidores, poderia desencadear uma intervenção oficial do Japão. O presidente do Banco do Japão (BoJ), Kazuo Ueda, adotou um tom mais rígido em comentários feitos na segunda-feira, reforçando as expectativas de um aumento das taxas de juros em dezembro. \n\n“Considerando que o comportamento das empresas tem se voltado mais para o aumento de salários e preços... e diante de vários fatores que podem elevar os preços, a perspectiva de estabilizar a inflação subjacente em torno de 2% torna-se cada vez mais importante”, afirmou Ueda em um discurso para líderes empresariais em Nagoya, no centro do Japão. \n\n“O BoJ analisará minuciosamente a evolução da atividade econômica e dos preços, bem como as condições financeiras, e tomará as decisões de política monetária que considerar adequadas em cada reunião, incluindo a próxima”, disse. \n\nO dólar australiano, que havia sido impulsionado por uma melhora no sentimento de risco na sexta-feira, recuou 0,2%, para 0,6633. O dólar neozelandês caiu 0,3%, para 0,5450. \n\nPixabay",
-    "published": "2026-11-30T12:08:29+00:00",
-    "themes": [
-      "Economia",
-      "Politica",
-      "Mercado Financeiro"
-    ],
-    "summary": "O dólar no exterior opera em alta e aproxima-se de sua máxima em 20 meses nesta segunda-feira, diante de uma nova onda de alta nas ações, estimulada pelo setor de inteligência artificial (IA) e de apostas em uma política monetária mais restritiva por parte do Federal Reserve (Fed",
-    "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "Dólar abre em alta, a R$ 5,55, após forte queda na semana passada",
-    "link": "https://oglobo.globo.com/economia/financas/ao-vivo/ibovespa-hoje-acompanhe-bolsa-e-dolar.ghtml",
-    "description": "Dólar abre em alta, a R$ 5,55, após forte queda na semana passada",
-    "published": "2026-11-30T12:04:59+00:00",
-    "themes": [
-      "Economia"
-    ],
-    "summary": "Dólar abre em alta, a R$ 5,55, após forte queda na semana passada",
-    "relevance": 5,
-    "related": [
-      {
-        "source": "Poder360",
-        "link": "https://www.poder360.com.br/poder-economia/dolar-abre-a-r-555-depois-de-queda-na-ultima-semana/"
-      }
-    ]
   }
 ]
