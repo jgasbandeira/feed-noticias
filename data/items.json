@@ -1,5 +1,53 @@
 [
   {
+    "source": "Brazil Journal",
+    "title": "OPINIÃO. Nasdaq-100 a 19x lucro; consumo básico a 24x. O que a história mostra",
+    "link": "https://braziljournal.com/opiniao-nasdaq-100-a-19x-lucro-consumo-basico-a-24x-o-que-a-historia-mostra",
+    "description": "As ações de tecnologia estão sofrendo uma enorme desconfiança: desde os softwares corporativos – que podem ser replicados por código gerado por AI ou perder assentos – até plataformas de comércio digital cuja distribuição pode ser desintermediada por agentes, e mesmo os hyperscalers e as neoclouds, cujo retorno sobre o capital investido é questionado. O ceticismo chegou até o segmento de semicondutores, de designers a fabricantes de chips e equipamentos, e a outros elos da cadeia de infraestrutura de data centers, como energia e refrigeração.",
+    "published": "2026-11-30T09:50:00+00:00",
+    "themes": [
+      "Mercado Financeiro"
+    ],
+    "summary": "As ações de tecnologia estão sofrendo uma enorme desconfiança: desde os softwares corporativos – que podem ser replicados por código gerado por AI ou perder assentos – até plataformas de comércio digital cuja distribuição pode ser desintermediada por agentes, e mesmo os hyperscal",
+    "relevance": 5
+  },
+  {
+    "source": "Brazil Journal",
+    "title": "OPINIÃO. A escolha de Trabuco e a autonomia de Lula",
+    "link": "https://braziljournal.com/opiniao-a-escolha-de-trabuco-e-a-autonomia-de-lula",
+    "description": "Governar não é agir sem depender de ninguém. É saber de quem se depende e escolher bem. Quem critica a nomeação de Luiz Carlos Trabuco para o Ministério da Fazenda como uma rendição de Lula ao mercado está usando um conceito de autonomia que a própria filosofia já deixou para trás.",
+    "published": "2026-11-30T09:50:00+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "Governar não é agir sem depender de ninguém. É saber de quem se depende e escolher bem. Quem critica a nomeação de Luiz Carlos Trabuco para o Ministério da Fazenda como uma rendição de Lula ao mercado está usando um conceito de autonomia que a própria filosofia já deixou para trá",
+    "relevance": 5
+  },
+  {
+    "source": "Valor Econômico",
+    "title": "Presidente do BC do Japão sinaliza possível alta dos juros em dezembro",
+    "link": "https://valor.globo.com/financas/noticia/2026/11/30/presidente-do-bc-do-japo-sinaliza-possvel-alta-dos-juros-em-dezembro.ghtml",
+    "description": "presidente do Banco do Japão (BoJ), Kazuo Ueda, sinalizou a possibilidade de um aumento da taxa de juros na reunião de dezembro, repetindo uma formulação que já havia utilizado antes de decisões anteriores de aperto monetário.\n Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+    "published": "2026-11-30T03:55:17+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "presidente do Banco do Japão (BoJ), Kazuo Ueda, sinalizou a possibilidade de um aumento da taxa de juros na reunião de dezembro, repetindo uma formulação que já havia utilizado antes de decisões anteriores de aperto monetário.\n Matéria exclusiva para assinantes. Para ter acesso c",
+    "relevance": 5
+  },
+  {
+    "source": "O Globo",
+    "title": "Líder norte-coreano, Kim Jong-un visitará a China",
+    "link": "https://oglobo.globo.com/mundo/noticia/2026/11/30/lider-norte-coreano-kim-jong-un-visitara-a-china.ghtml",
+    "description": "O líder norte-coreano Kim Jong-Un fará uma visita de Estado à China, informaram nesta segunda-feira meios de comunicação estatais de ambos os países, sem indicar uma data para o encontro entre eles.\nEntenda: Agência de espionagem da Coreia do Sul diz que está 'monitorando' suposta visita secreta de Kim Jong-un a Xi Jinping\nLeia também: Coreia do Norte expulsa chefe do escritório diplomático da Suíça no país\nKim \"visitará em breve a República Popular da China, a convite do camarada Xi Jinping\", informou a agência de notícias oficial de Pyongyang, a KCNA. A agência chinesa Xinhua também confirmou a visita.\nO serviço de inteligência sul-coreano havia indicado, neste sábado, que \"acompanha de perto os diferentes acontecimentos\" relacionados a uma possível visita de Kim Jong-Un à China, após relatos na imprensa que mencionavam essa possibilidade.\nA China é o principal parceiro comercial da Coreia do Norte e uma fonte de apoio diplomático, econômico e político para Pyongyang.\nEm outubro, Kim fez uma breve visita à cidade chinesa de Dandong, na fronteira, ao cruzar uma ponte que liga os dois países — ponte esta considerada um símbolo do aprofundamento de suas relações econômicas.",
+    "published": "2026-11-30T03:43:47+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "O líder norte-coreano Kim Jong-Un fará uma visita de Estado à China, informaram nesta segunda-feira meios de comunicação estatais de ambos os países, sem indicar uma data para o encontro entre eles.\nEntenda: Agência de espionagem da Coreia do Sul diz que está 'monitorando' supost",
+    "relevance": 5
+  },
+  {
     "source": "G1 - Economia",
     "title": "Luiz Carlos Trabuco: o que pensa o escolhido de Lula para comandar a economia - O Assunto #1855",
     "link": "https://g1.globo.com/podcast/o-assunto/noticia/2026/11/30/luiz-carlos-trabuco-o-que-pensa-o-escolhido-de-lula-para-comandar-a-economia-o-assunto-1855.ghtml",
@@ -3942,54 +3990,6 @@
       "Politica"
     ],
     "summary": "Presa em uma colônia penal na Rússia, a campeã brasileira de futebol de areia Letícia Villar enfrenta uma rotina de trabalho que pode chegar a 16 horas por dia, segundo um abaixo-assinado organizado por familiares e amigos. O caso também está envolvido em uma possível troca de de",
-    "relevance": 5
-  },
-  {
-    "source": "Folha",
-    "title": "Data centers usam recursos brasileiros sem contribuir para desenvolvimento do país, diz Nina da Hora",
-    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/data-centers-usam-recursos-brasileiros-sem-contribuir-para-desenvolvimento-do-pais-diz-nina-da-hora.shtml",
-    "description": "A política de atração de data centers para o Brasil corre o risco de aprofundar a dependência tecnológica do país ao oferecer às multinacionais água, energia e território sem garantir o desenvolvimento de tecnologias nacionais, afirma a cientista da computação Nina da Hora.\nLeia mais (11/28/2026 - 04h00)",
-    "published": "2026-11-28T07:00:00+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "A política de atração de data centers para o Brasil corre o risco de aprofundar a dependência tecnológica do país ao oferecer às multinacionais água, energia e território sem garantir o desenvolvimento de tecnologias nacionais, afirma a cientista da computação Nina da Hora.\nLeia ",
-    "relevance": 5
-  },
-  {
-    "source": "Folha",
-    "title": "Entenda as limitações impostas pelo BC para reduzir endividamento com crédito",
-    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/11/entenda-as-limitacoes-impostas-pelo-bc-para-reduzir-endividamento-com-credito.shtml",
-    "description": "O Banco Central anunciou na quarta-feira (25) medidas para, segundo a instituição, reduzir o endividamento. Parte dass novas regras entra em vigor em 1º de julho de 2027; a outra parte, em 1º de novembro.\nLeia mais (11/28/2026 - 04h00)",
-    "published": "2026-11-28T07:00:00+00:00",
-    "themes": [
-      "Economia"
-    ],
-    "summary": "O Banco Central anunciou na quarta-feira (25) medidas para, segundo a instituição, reduzir o endividamento. Parte dass novas regras entra em vigor em 1º de julho de 2027; a outra parte, em 1º de novembro.\nLeia mais (11/28/2026 - 04h00)",
-    "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "'As condições de Letícia só pioraram', diz mãe de campeã de futebol de areia presa na Rússia",
-    "link": "https://oglobo.globo.com/mundo/noticia/2026/11/28/as-condicoes-de-leticia-so-pioraram-diz-mae-de-campea-de-futebol-de-areia-presa-na-russia.ghtml",
-    "description": "A mãe da campeã brasileira de futebol de areia Letícia Villar teme que a filha não suporte as condições da prisão na Rússia, onde está detida desde 23 de julho de 2025. Em entrevista ao GLOBO, Joelma Villar relatou que a atleta trabalha durante longas jornadas, treina de madrugada e enfrenta dificuldades para realizar atividades básicas. A família mantém a esperança de que Letícia seja incluída em uma possível troca de presos, negociação que, segundo o advogado Rodrigo Sardenberg, envolve a extradição de um cidadão russo detido no Brasil.\nEntenda: Presa na Rússia, brasileira campeã de futebol de areia vive impasse diplomático para ser extraditada\nLeia na íntegra: Campeã de futebol de areia presa na Rússia envia carta a Lula: 'Somos escravas disfarçadas de presidiárias'\nAs informações sobre a rotina de Letícia foram divulgadas pela Folha de S.Paulo e confirmadas pelo GLOBO. Segundo Joelma, a possibilidade de troca foi mencionada pelos advogados e, depois, representantes russos procuraram a defesa para confirmar o interesse na negociação.\n— Soube, por meio dos nossos advogados, que havia um espião russo preso no Brasil e que poderia haver uma troca. Depois, meu advogado foi procurado pelas autoridades russas, que confirmaram o interesse na negociação. Desde então, mantenho a esperança de que isso aconteça, mas, infelizmente, o governo brasileiro ainda não se movimentou, e as condições de Letícia só pioraram — disse ao GLOBO.\nLetícia \"Lelê\" Villar.\nReprodução\nMãe relata dificuldades para comer e tomar banho\nSegundo Joelma, a filha enfrenta dificuldades para conciliar as necessidades básicas depois da jornada de trabalho. As instalações para banho fecham às 22h, afirmou a mãe, e Letícia precisa escolher entre comer e tomar banho. A atleta também treina por volta das 4h, em um banheiro que, segundo Joelma, tem mau cheiro.\nDe acordo com Sardenberg, Letícia trabalha das 6h às 21h, principalmente ao ar livre. No inverno, as temperaturas na região podem chegar a 40 graus Celsius negativos. A defesa afirma que a atleta recebeu autorização para acordar às 4h e treinar, mas precisa fazer os exercícios no banheiro para não despertar as outras detentas.\nA comunicação com os familiares também é limitada. Segundo o advogado, a correspondência só é permitida em russo, idioma que Letícia e seus parentes não dominam. Por isso, ela consegue trocar cartas apenas durante as visitas mensais do advogado local. A defesa informou que uma visita consular era esperada em breve.\nCarta a Lula pede ajuda para voltar ao Brasil\nEm carta enviada ao presidente Luiz Inácio Lula da Silva, datada de 5 de novembro de 2026 e obtida pelo GLOBO, Letícia pediu ajuda para voltar ao Brasil. “Somos escravas disfarçadas de presidiárias”, escreveu. Em outro trecho, afirmou: “Aqui nem mesmo escrever para minha família eu posso”.\nA atleta também disse sonhar em voltar a vestir a camisa da seleção brasileira e pediu que Lula a ajudasse a deixar a Rússia “o mais rápido possível, uma expulsão ou a extradição”.\nFamiliares e amigos organizaram um abaixo-assinado dirigido ao governo federal, ao Itamaraty e ao Ministério da Justiça. O documento pede que o caso seja tratado como prioridade humanitária e diplomática, além de solicitar assistência consular e jurídica, proteção à atleta e seu retorno seguro ao Brasil. As alegações de jornada de até 16 horas, frio extremo, isolamento e episódios de discriminação e violência são apresentadas no abaixo-assinado e atribuídas aos familiares e apoiadores.\nPossível troca depende de impasse sobre extradição\nA possível transferência de Letícia e de outros dois brasileiros está ligada ao caso de Sergei Tcherkasov, cidadão russo preso no Brasil desde 2023. Segundo Sardenberg, autoridades russas manifestaram expectativa de que o governo brasileiro extradite Tcherkasov para viabilizar a transferência dos brasileiros.\nO advogado confirmou ao GLOBO que um alto representante da diplomacia russa esteve no Ministério da Justiça, em Brasília, em maio de 2026, e expressou essa expectativa. Sardenberg afirmou também que o Ministério da Justiça e o Itamaraty receberam um documento oficial da Rússia sobre o assunto, mas disse que não teve acesso ao conteúdo. Segundo ele, sua confirmação se baseia em mensagens trocadas com um diplomata russo, cujo conteúdo prefere manter em sigilo.\nTcherkasov é apontado pela Polícia Federal como suspeito de atuar como agente de inteligência da Rússia. Ele cumpre pena de cinco anos e dois meses por falsidade ideológica, após usar a identidade de Victor Muller Ferreira. Em 2023, os Estados Unidos solicitaram sua extradição, sob acusações relacionadas a atividades de agente estrangeiro e fraudes migratórias e bancárias. Uma eventual extradição para a Rússia pode gerar tensão com os americanos.\nItamaraty diz prestar assistência consular\nProcurado pelo GLOBO, o Ministério das Relações Exteriores afirmou que a Embaixada do Brasil em Moscou acompanha o caso “desde o princípio” e presta assistência consular à brasileira e à família. O ministério declarou que “segue empenhado em favor dos pleitos da defesa da nacional junto às autoridades daquele país”.\nSegundo a pasta, o atendimento consular é feito a partir do contato do cidadão interessado ou, a depender do caso, de seus familiares. O Itamaraty acrescentou que a atuação consular brasileira “pauta-se pela legislação internacional e nacional”.",
-    "published": "2026-11-28T06:30:00+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "A mãe da campeã brasileira de futebol de areia Letícia Villar teme que a filha não suporte as condições da prisão na Rússia, onde está detida desde 23 de julho de 2025. Em entrevista ao GLOBO, Joelma Villar relatou que a atleta trabalha durante longas jornadas, treina de madrugad",
-    "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "Mudança para o Rio para jogar no Vasco teria influenciado ida de David do PCC para CV, diz polícia",
-    "link": "https://oglobo.globo.com/esportes/futebol/vasco/noticia/2026/11/28/mudanca-para-o-rio-para-jogar-no-vasco-teria-influenciado-ida-de-david-do-pcc-para-cv-diz-policia.ghtml",
-    "description": "A Polícia Civil do estado do Espírito Santo explicou novos pontos da investigação que ocasionou a prisão do jogador David, do Vasco. Em entrevista com diversos delegados que participam em conjunto da operação \"A Tropa\", nesta sexta-feira, 27, em Vitória, informaram que o jogador tinha indícios robustos de ligação com facções criminosas. Primeiro, com o Primeiro Comando da Capital (PCC) e, posteriormente, quando se mudou para o Rio para atuar no Vasco, teria formado um vínculo com o Comando Vermelho (CV).\nDe acordo com o delegado Tarsis Gondim, da Superintendência de Inteligência e Ações Estratégicas (SIAE), o jogador que era do Internacional, mas atuava por empréstimo no São Paulo, e seu assessor, Edson Junior, apontado pela investigação como um dos líderes do tráfico na região de Serra Dourada, se desvencilharam da organização criminosa por necessidade geográfica.         \n— Devido a ida do David ao Rio, junto de Edson (Júnior), através de contatos locais, eles se desvincularam do PCC e passaram a se vincular ao Comando Vermelho. Até por necessidade local, porque o PCC não tem entrada no Rio de Janeiro — disse.\nEssa mudança teria sido um dos fatores que fizeram com que a dupla se distanciasse de outra liderança e antiga amizade de infância, Raphael Marin, o Said, que recebia R$ 10 mil para ser o procurador de David, segundo os investigadores. Outro ponto de rusga na relação teria ocorrido quando o jogador acusou Said de ter lhe causado um prejuízo de cerca de R$ 700 mil. Segundo o documento, as procurações foram revogadas em 20 de julho de 2023. \nOs investigadores afirmam que David e Edson teriam elaborado um plano para matar Raphael. Em conversas com o jogador, Edson afirmava já dispor de homens e armas para cometer o crime. Segundo ele, faltava apenas conseguir um veículo. Edson e seu braço direito, Ruan de Freitas, foram presos em 20 de agosto de 2024, antes que o suposto plano fosse concretizado.\nA Polícia Civil também pontuou que o grupo financiado pelo jogador \"mostrava total desprezo pela vida humana\".\n— A gente tem que registrar é que era uma organização criminosa que mostrava total desprezo pela vida humana. As tratativas, os áudios envolvendo os membros da organização falavam em matar testemunhas do processo — disse o Delegado Augusto Giorno, do Centro de Inteligência e Análise Telemática (Ciat).  \nTanto David quanto Hayner Cordeiro, jogador do Vila Nova, foram presos de forma preventiva por, supostamente, terem tentado obstruir a investigação oferecendo quantia em dinheiro para testemunhas da uma tentativa de homicídio, que ocasionou a prisão de Edson. Ele orquestou a morte de Wesley de Almeida, que sobreviveu ao ataque ocorrido em março de 2024. \n— O papel do David, inicialmente, era de fornecer recursos financeiros para essa organização. Posteriormente, vimos uma ligação mais estreita. Inclusive, com alguns vídeos dele portando arma de fogo em atividade com a organização criminosa, com outros integrantes, sobretudo o amigo e agente pessoal, Edson, que era uma das lideranças do tráfico de Serra e tinha também um vínculo com o Comando Vermelho, do Rio de Janeiro — disse o delegado Augusto Giorno, do Centro de Inteligência e Análise Telemática (Ciat), em entrevista coletiva ontem, em Vitória (ES). \nJá o delegado Anderson Pimentel, do Centro de Inteligência e Análise Telemática (Ciat) pontou que a relação de Hayner com o grupo se intensificou a medida das necessidades de se proteger Edson. \n— Em depoimento, na verdade, ele (Hayner) declarou ser apenas consumidor. Só que com o surgimento de novos elementos, foi demonstrado que ele ultrapassa esse limite de consumidor e de somente amizade com o grupo criminoso. Foi constatado, apareceu novos elementos dele mandando mensagem e tratando com o David sobre manipulação do processo, corrupção de testemunha e de oitivas.\nComo foi a prisão\nDavid foi preso em operação conjunta das policias do Rio de Janeiro e do Espirito Santo, durante o treinamento no CT Moacyr Barbosa, em Jacarepagua, na Zona Norte do Rio de Janeiro. Ele estava dentro de campo, na sessão de treino e foi retirado ainda com o uniforme do clube. Trocou de camisa antes de entrar na viatura policial.  \nO atleta permanecerá no presídio de Benfica até a audiência, que ainda não teve data e horário marcados. Após o julgamento, se mantida a prisão, ele deve ser conduzido pela Polícia Civil ao Espírito Santo.\nDavid já era investigado por associação com esta organização e teve o celular apreendido no dia 31 de agosto. A prisão preventiva foi determinada após investigadores encontrarem conversas no Iphone 17 Pro Max entre os jogadores, admitindo a tentativa de pagamento, segundo o documento. \nA defesa do atleta discordou da decisão, considerando-a descabida e informou ter entrado com um recurso e informando que as conversas foram tiradas de contexto. \n— Essas mensagens estão completamente fora de contexto. São mensagens isoladas, são mensagens de terceiros que estão sendo atribuídas a eles, mas não são deles — ressaltou o advogado Silmar Correa Junior. — A gente, enquanto defesa, está recorrendo com um habeas corpus. Confiamos que a gente vai conseguir reverter essa prisão preventiva. Sobre as demais questões, ele (David) vai seguir o trâmite agora administrativo, está à disposição da Justiça. E a gente, enquanto defesa, vai trabalhar nesse habeas corpus para que a gente possa rapidamente reverter essa situação.",
-    "published": "2026-11-28T06:30:00+00:00",
-    "themes": [
-      "Mercado Financeiro"
-    ],
-    "summary": "A Polícia Civil do estado do Espírito Santo explicou novos pontos da investigação que ocasionou a prisão do jogador David, do Vasco. Em entrevista com diversos delegados que participam em conjunto da operação \"A Tropa\", nesta sexta-feira, 27, em Vitória, informaram que o jogador ",
     "relevance": 5
   }
 ]
