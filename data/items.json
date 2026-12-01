@@ -1,5 +1,31 @@
 [
   {
+    "source": "Valor Econômico",
+    "title": "Coreia do Sul se torna o quarto país a superar US$ 1 trilhão em exportações de janeiro a novembro",
+    "link": "https://valor.globo.com/mundo/noticia/2026/11/30/coreia-do-sul-se-torna-o-quarto-pas-a-superar-us-1-trilho-em-exportaes-de-janeiro-a-novembro.ghtml",
+    "description": "As exportações da Coreia do Sul ultrapassaram US$ 1 trilhão pela primeira vez no acumulado de janeiro a novembro deste ano, à medida que a demanda por chips usados em inteligência artificial impulsionou um novo salto nos embarques em novembro.\n\nNos primeiros 11 meses do ano, as exportações totalizaram US$ 1,052 trilhão, tornando a Coreia do Sul o quarto país a superar a marca de US$ 1 trilhão em exportações anuais, juntando-se aos Estados Unidos, Alemanha e China, informou o Ministério do Comércio nesta terça-feira.\n\nAs exportações da quarta maior economia da Ásia dobraram em novembro em comparação com o mesmo período do ano anterior, atingindo US$ 121,60 bilhões, uma aceleração em relação ao aumento revisado de 93,9% registrado em outubro, segundo dados do ministério.\n\nO crescimento superou a previsão mediana de 98,3% obtida em uma pesquisa do “The Wall Street Journal” com 13 economistas. \n\nJá as importações subiram 42,4% em relação ao ano anterior, alcançando US$ 73,00 bilhões, o que resultou em um superávit comercial de US$ 48,60 bilhões em novembro. \n\nOs semicondutores continuaram sendo o principal motor do crescimento das exportações. Os embarques de chips mais do que triplicaram em relação ao ano anterior, atingindo o recorde de US$ 62,98 bilhões em novembro.",
+    "published": "2026-12-01T01:22:26+00:00",
+    "themes": [
+      "Economia",
+      "Politica",
+      "Mercado Financeiro"
+    ],
+    "summary": "As exportações da Coreia do Sul ultrapassaram US$ 1 trilhão pela primeira vez no acumulado de janeiro a novembro deste ano, à medida que a demanda por chips usados em inteligência artificial impulsionou um novo salto nos embarques em novembro.\n\nNos primeiros 11 meses do ano, as e",
+    "relevance": 5
+  },
+  {
+    "source": "Financial Times",
+    "title": "AI hacking is pushing up costs for companies, warns Bain Capital boss",
+    "link": "https://www.ft.com/content/b7d51eaa-f297-4199-a68c-03ac1b1d112e?syn-25a6b1a6=1",
+    "description": "Managing partner David Gross says technology has helped expand potential buyout targets for private equity firms",
+    "published": "2026-12-01T01:19:41+00:00",
+    "themes": [
+      "Asset"
+    ],
+    "summary": "Managing partner David Gross says technology has helped expand potential buyout targets for private equity firms",
+    "relevance": 5
+  },
+  {
     "source": "Financial Times",
     "title": "North Korea’s Kim Jong Un in China for talks with Xi Jinping",
     "link": "https://www.ft.com/content/f8c9d39f-16be-40b3-bcea-dacb1d17d706",
@@ -4011,30 +4037,6 @@
       "Politica"
     ],
     "summary": "O presidente Luiz Inácio Lula da Silva nomeou a primeira-dama Rosângela Lula da Silva como coordenadora da posse presidencial de 2027. A nomeação foi publicada no Diário Oficial da União (DOU) desta segunda-feira (30).\n\nComo em 2023, a posse terá a cerimônia oficial, conforme o r",
-    "relevance": 5
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "Juros futuros iniciam sessão em queda em ajuste de risco e atenção no exterior",
-    "link": "https://valor.globo.com/financas/noticia/2026/11/30/juros-futuros-iniciam-sessao-em-queda-em-ajuste-de-risco-e-atencao-no-exterior.ghtml",
-    "description": "Os juros futuros abrem o pregão desta segunda-feira em queda, em toda a estrutura a termo. As taxas podem estar passando por um ajuste adicional no prêmio de risco, segundo avaliam operadores. Ao longo do dia, a pauta econômica do governo Luiz Inácio Lula da Silva (PT) estará no foco dos agentes, assim como o cenário externo.\n\nPerto das 9h40, a taxa de Depósito Interfinanceiro (DI) com vencimento para janeiro de 2028 recuava de 13,67% do ajuste anterior para 13,63%, enquanto a taxa DI para janeiro de 2029 caía de 13,68% para 13,60%. Já a taxa DI para vencimento em janeiro de 2031 recuava de 13,89% para 13,80%, enquanto a taxa DI com vencimento em janeiro de 2037 saía de 14,135% para 14,06%.",
-    "published": "2026-11-30T12:51:35+00:00",
-    "themes": [
-      "Economia"
-    ],
-    "summary": "Os juros futuros abrem o pregão desta segunda-feira em queda, em toda a estrutura a termo. As taxas podem estar passando por um ajuste adicional no prêmio de risco, segundo avaliam operadores. Ao longo do dia, a pauta econômica do governo Luiz Inácio Lula da Silva (PT) estará no ",
-    "relevance": 5
-  },
-  {
-    "source": "InfoMoney",
-    "title": "Morgan Stanley prevê fim do “fundo do poço” para ações chinesas após apoio de Pequim",
-    "link": "https://www.infomoney.com.br/mercados/morgan-stanley-preve-fim-do-fundo-do-poco-para-acoes-chinesas-apos-apoio-de-pequim/",
-    "description": "“A mensagem de estabilização do mercado na sexta-feira é inédita em termos de senioridade da liderança e urgência do momento”, escreveram os estrategistas da empresa\nThe post Morgan Stanley prevê fim do &#8220;fundo do poço&#8221; para ações chinesas após apoio de Pequim appeared first on InfoMoney.",
-    "published": "2026-11-30T12:46:22+00:00",
-    "themes": [
-      "Mercado Financeiro"
-    ],
-    "summary": "“A mensagem de estabilização do mercado na sexta-feira é inédita em termos de senioridade da liderança e urgência do momento”, escreveram os estrategistas da empresa\nThe post Morgan Stanley prevê fim do &#8220;fundo do poço&#8221; para ações chinesas após apoio de Pequim appeared",
     "relevance": 5
   }
 ]
