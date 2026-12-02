@@ -1,5 +1,29 @@
 [
   {
+    "source": "Valor Econômico",
+    "title": "Austrália: PIB cresce 1,9% ao ano no 3º trimestre, abaixo das expectativas",
+    "link": "https://valor.globo.com/mundo/noticia/2026/12/01/austrlia-pib-cresce-19-pontos-percentuais-ao-ano-no-3-trimestre-abaixo-das-expectativas.ghtml",
+    "description": "O crescimento econômico da Austrália foi mais fraco do que o esperado no terceiro trimestre, uma vez que o impacto dos aumentos agressivos das taxas de juros ao longo do ano e o crescimento das importações relacionadas ao setor de tecnologia pesaram sobre a atividade econômica.\n Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+    "published": "2026-12-02T01:56:20+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "O crescimento econômico da Austrália foi mais fraco do que o esperado no terceiro trimestre, uma vez que o impacto dos aumentos agressivos das taxas de juros ao longo do ano e o crescimento das importações relacionadas ao setor de tecnologia pesaram sobre a atividade econômica.\n ",
+    "relevance": 5
+  },
+  {
+    "source": "Financial Times",
+    "title": "Asian stocks pick up as AI demand resumes",
+    "link": "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410",
+    "description": "South Korea’s Kospi rises for a fifth day, driven by gains for Samsung and SK Hynix",
+    "published": "2026-12-02T01:18:39+00:00",
+    "themes": [
+      "Mercado Financeiro"
+    ],
+    "summary": "South Korea’s Kospi rises for a fifth day, driven by gains for Samsung and SK Hynix",
+    "relevance": 5
+  },
+  {
     "source": "O Globo",
     "title": "Brasil tem recorde do índice de esclarecimento de homicídios, mas ainda deixa metade sem resposta",
     "link": "https://oglobo.globo.com/brasil/noticia/2026/12/01/brasil-tem-recorde-do-indice-de-esclarecimento-de-homicidios-mas-ainda-deixa-metade-sem-resposta.ghtml",
@@ -22,6 +46,18 @@
       "XP"
     ],
     "summary": "XP aposta na previdência para ampliar e manter clientes dentro de casa",
+    "relevance": 5
+  },
+  {
+    "source": "Financial Times",
+    "title": "Huang says he did not give sensitive information to suspected Chinese spy",
+    "link": "https://www.ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7?syn-25a6b1a6=1",
+    "description": "Nvidia chief to tell US Congress he did not believe the woman he had an affair with was an intelligence asset",
+    "published": "2026-12-02T00:40:11+00:00",
+    "themes": [
+      "Asset"
+    ],
+    "summary": "Nvidia chief to tell US Congress he did not believe the woman he had an affair with was an intelligence asset",
     "relevance": 5
   },
   {
@@ -193,7 +229,13 @@
       "Mercado Financeiro"
     ],
     "summary": "O investidor americano Warren Buffett, morto nesta terça-feira (1º) aos 96, foi referenciado por Greg Abel,  CEO da Berkshire Hathaway, como o maior investidor de todos os tempos em carta homenageando o empresário.\nLeia mais (12/01/2026 - 20h28)",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "InfoMoney",
+        "link": "https://www.infomoney.com.br/business/global/como-investir-como-warren-buffett-5-licoes-do-maior-investidor-de-todos-os-tempos/"
+      }
+    ]
   },
   {
     "source": "Valor Econômico",
@@ -4060,53 +4102,5 @@
     ],
     "summary": "Os ETFs que acompanham o S&#38;P 500 já concentram 16% dos investidores do mercado brasileiro de fundos de índice, segundo levantamento da Anbima. É o dobro da participação dos ETFs atrelados ao Ibovespa, que respondem por 8% dos cotistas. Quando a análise passa do número de inve",
     "relevance": 5
-  },
-  {
-    "source": "Money Times",
-    "title": "Banco do Brasil (BBAS3) sobe mais de 3% com possível volta de Paulo Caffarelli ao comando",
-    "link": "https://www.moneytimes.com.br/banco-do-brasil-bbas3-sobe-mais-de-2-em-meio-a-rumores-sobre-a-volta-de-caffarelli-ao-comando-do-banco-miql/",
-    "description": "As ações do Banco do Brasil (BBAS3) lideram as altas do Ibovespa nesta terça-feira (1º), em meio a rumores de que o governo avalia levar Paulo Caffarelli de volta ao comando da instituição. Por volta das 10h30, os papéis do BB subiam 3,36% e lideravam as altas do Ibovespa, cotados a R$ 17,24. A possibilidade [&#8230;]",
-    "published": "2026-12-01T13:47:42+00:00",
-    "themes": [
-      "Mercado Financeiro"
-    ],
-    "summary": "As ações do Banco do Brasil (BBAS3) lideram as altas do Ibovespa nesta terça-feira (1º), em meio a rumores de que o governo avalia levar Paulo Caffarelli de volta ao comando da instituição. Por volta das 10h30, os papéis do BB subiam 3,36% e lideravam as altas do Ibovespa, cotado",
-    "relevance": 5,
-    "related": [
-      {
-        "source": "InfoMoney",
-        "link": "https://www.infomoney.com.br/mercados/bbas3-acoes-do-banco-do-brasil-saltam-4-com-especulacoes-sobre-nomes-para-ceo/"
-      }
-    ]
-  },
-  {
-    "source": "G1 - Política",
-    "title": "Lula, parlamentares e ministros participam de velório de Eunício no Congresso Nacional",
-    "link": "https://g1.globo.com/politica/noticia/2026/12/01/lula-parlamentares-e-ministros-participam-de-velorio-de-eunicio-no-congresso-nacional.ghtml",
-    "description": "O presidente Luiz Inácio Lula da Silva (PT), parlamentares, ministros do Supremo Tribunal Federal (STF) e outras autoridades participaram nesta terça-feira (1º) do velório de Eunício Oliveira (MDB-CE), deputado e ex-presidente do Senado.\nEunício morreu no último domingo (29), aos 74 anos, em Brasília. Segundo a assessoria, o emedebista  estava em tratamento contra leucemia e mielodisplasia nos últimos meses.\nO velório de Eunício ocorre no Salão Negro do Congresso Nacional.",
-    "published": "2026-12-01T13:46:58+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "O presidente Luiz Inácio Lula da Silva (PT), parlamentares, ministros do Supremo Tribunal Federal (STF) e outras autoridades participaram nesta terça-feira (1º) do velório de Eunício Oliveira (MDB-CE), deputado e ex-presidente do Senado.\nEunício morreu no último domingo (29), aos",
-    "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "Inadimplência recorde: como proteger suas vendas a prazo",
-    "link": "https://oglobo.globo.com/patrocinado/dino/noticia/2026/12/01/inadimplencia-recorde-como-proteger-suas-vendas-a-prazo-1.ghtml",
-    "description": "O Brasil chegou a 9,5 milhões de empresas inadimplentes em outubro de 2026, segundo o Indicador de Inadimplência das Empresas, da Serasa Experian. É o maior número da série histórica, com alta de 12% em um ano, e as dívidas negativadas somam R$ 254,2 bilhões. Para fornecedores, distribuidores, indústrias e instituições financeiras, isso significa uma chance maior de ter clientes empresariais com pagamentos negativados.\nDe acordo com o indicador, o ritmo anual desacelerou em relação a dezembro de 2025, quando a alta era de 28,7%, mas os recordes se repetiram ao longo do ano. Nos últimos três meses, entre agosto e outubro, o número de empresas negativadas cresceu 2,9% em relação aos três meses imediatamente anterior, e o valor das dívidas avançou 6,4%, o que indica dívidas maiores por empresa.\nMicro e pequenas empresas representam 95,2% dos CNPJs inadimplentes, segundo a Serasa Experian. São 9 milhões de negócios, com R$ 220,3 bilhões em pendências, ou 86,7% do valor total, e uma média de sete dívidas negativadas por empresa.\nQuem está mais exposto à inadimplência de empresas\nSegundo o Indicador de Inadimplência das Empresas, da Serasa Experian, prestadores de serviços estão na origem de 31,5% das dívidas negativadas, à frente de bancos e cartões (19,4%), cooperativas (8,8%), utilities (6,7%) e telefonia (6,1%). Entre as devedoras, o setor de serviços concentra 56,2% das empresas inadimplentes, seguido pelo comércio (31,8%) e pela indústria (8,0%).\nNa avaliação da Serasa Experian, as dificuldades de pagamento alcançam também compromissos ligados à própria operação das empresas, além do crédito bancário. Para indústrias, atacadistas e varejistas que vendem a prazo a outras empresas, o risco está também nas contas a receber. Geograficamente, São Paulo reúne 3,2 milhões de empresas inadimplentes, e as maiores altas em um ano ocorreram em Tocantins (27,8%), Santa Catarina (22,7%) e Minas Gerais (21,3%).\nComo proteger a carteira de clientes PJ\nAlgumas práticas ajudam a reduzir a exposição a clientes empresariais com dificuldade de pagamento:\nConsultar antes de vender a prazo: além do score, avaliar as restrições, o histórico de pagamentos, as tendências de comportamento e o contexto relacional do CNPJ antes de aprovar um limite ou prazo.\nDefinir limites pela capacidade real: considerar faturamento e nível de despesas da empresa, e não apenas o valor do pedido.\nAcompanhar a carteira continuamente: monitorar os clientes depois da venda, e não só no cadastro.\nAgir ao primeiro sinal: revisar prazos, limites ou garantias quando o risco de um cliente aumenta.\nSegmentar a carteira: dar atenção específica a setores mais pressionados e a carteiras concentradas em micro e pequenas empresas.\nComo funciona o monitoramento contínuo de CNPJ\nO monitoramento contínuo acompanha os clientes empresariais depois da concessão do crédito e emite alertas quando há mudanças que podem alterar o risco, como novas dívidas negativadas, piora na pontualidade de pagamento, variações estimadas de faturamento e despesas ou alterações cadastrais. Diferentemente de uma consulta pontual, ele permite revisar condições antes que o atraso se concretize.\nEsse acompanhamento costuma ser oferecido por bureaus de crédito e empresas de dados. Entre elas está a própria Serasa Experian, maior datatech do Brasil, responsável pelo indicador, que inclui o monitoramento de carteiras de clientes PJ entre suas soluções de análise de crédito.\nQuais dados ajudam a avaliar o risco de crédito de empresas?\nA análise de crédito empresarial combina dados de bureau, como restrições e histórico de pagamento, com informações sobre faturamento, nível de despesas, características operacionais e relacionamento com o mercado. Dados comportamentais e transacionais complementam essa leitura. Ao escolher uma solução de monitoramento de risco PJ, vale observar a cobertura da base de CNPJs, inclusive de micro e pequenas empresas, a frequência de atualização, a integração com os sistemas da empresa e a aderência à LGPD.\nNa Serasa Experian, essa leitura combina dados tradicionais e exclusivos, como estimativas de faturamento e gastos dos CNPJs, com atributos sobre suas características operacionais, financeiras e de relacionamento com o mercado. Essas informações são trabalhadas pela inteligência analítica proprietária da empresa e pela inteligência artificial aplicada — combinação chamada de IA² — em modelos e motores de decisão de crédito. Essa abordagem ajuda a identificar tendências e a compreender melhor o contexto de cada negócio, apoiando decisões com mais confiança.\nO que esperar para os próximos meses\nNa avaliação da Serasa Experian, o crédito segue restrito e caro, e as empresas têm menos espaço para renegociar dívidas acumuladas nos últimos anos. Os cortes de juros recentes ainda não foram suficientes para uma recuperação mais ampla, especialmente entre micro e pequenos negócios, que dependem de capital de giro. Para credores, isso torna recomendável revisar limites e condições da carteira com mais frequência. Os dados completos estão no Indicador de Inadimplência das Empresas.",
-    "published": "2026-12-01T13:46:35+00:00",
-    "themes": [
-      "Economia"
-    ],
-    "summary": "O Brasil chegou a 9,5 milhões de empresas inadimplentes em outubro de 2026, segundo o Indicador de Inadimplência das Empresas, da Serasa Experian. É o maior número da série histórica, com alta de 12% em um ano, e as dívidas negativadas somam R$ 254,2 bilhões. Para fornecedores, d",
-    "relevance": 5,
-    "related": [
-      {
-        "source": "Valor Econômico",
-        "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/01/inadimplencia-recorde-como-proteger-suas-vendas-a-prazo-1.ghtml"
-      }
-    ]
   }
 ]
