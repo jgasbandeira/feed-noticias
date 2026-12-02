@@ -256,6 +256,10 @@
       {
         "source": "Poder360",
         "link": "https://www.poder360.com.br/poder-gente/investidor-bilionario-warren-buffett-morre-aos-96-anos/"
+      },
+      {
+        "source": "Brazil Journal",
+        "link": "https://braziljournal.com/memoria-warren-buffett-o-investidor-moral"
       }
     ]
   },
@@ -932,6 +936,18 @@
     "source": "Folha",
     "title": "TJ-BA derruba liminar e libera venda de ações de estatal de gás da Bahia",
     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/tj-ba-derruba-liminar-e-libera-venda-de-acoes-de-estatal-de-gas-da-bahia.shtml",
+    "description": "O Tribunal de Justiça da Bahia suspendeu a liminar que impedia o governo estadual de concluir a venda de ações da Bahiagás para a Mitsui Gás e Energia do Brasil, em operação estimada em R$ 1,33 bilhão.\nLeia mais (12/01/2026 - 18h03)",
+    "published": "2026-12-01T21:03:00+00:00",
+    "themes": [
+      "Mercado Financeiro"
+    ],
+    "summary": "O Tribunal de Justiça da Bahia suspendeu a liminar que impedia o governo estadual de concluir a venda de ações da Bahiagás para a Mitsui Gás e Energia do Brasil, em operação estimada em R$ 1,33 bilhão.\nLeia mais (12/01/2026 - 18h03)",
+    "relevance": 5
+  },
+  {
+    "source": "Folha",
+    "title": "TJ-BA derruba liminar e libera venda de ações de estatal de gás da Bahia",
+    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/tj-ba-derruba-liminar-e-libera-venda-de-acoes-de-estatal-de-gas-da-bahia.shtml",
     "description": "O Tribunal de Justiça da Bahia suspendeu a liminar que impedia o governo estadual de concluir a venda de ações da Bahiagás para a Mitsui Gás e Energia do Brasil, em operação estimada em R$ 1,33 bilhão.\nLeia mais (12/01/2026 - 18h03)",
     "published": "2026-12-01T21:03:00+00:00",
     "themes": [
@@ -4089,18 +4105,5 @@
         "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/01/dados-e-contexto-tornam-a-decisao-de-credito-mais-precisa-1.ghtml"
       }
     ]
-  },
-  {
-    "source": "Money Times",
-    "title": "ETFs do S&P 500 atraem mais investidores que os do Ibovespa, mas recebem menos dinheiro",
-    "link": "https://www.moneytimes.com.br/etfs-do-sp-500-atraem-mais-investidores-que-os-do-ibovespa-mas-recebem-menos-dinheiro-mlim/",
-    "description": "Os ETFs que acompanham o S&#38;P 500 já concentram 16% dos investidores do mercado brasileiro de fundos de índice, segundo levantamento da Anbima. É o dobro da participação dos ETFs atrelados ao Ibovespa, que respondem por 8% dos cotistas. Quando a análise passa do número de investidores para o volume de recursos, porém, a liderança [&#8230;]",
-    "published": "2026-12-01T13:51:58+00:00",
-    "themes": [
-      "Mercado Financeiro",
-      "XP"
-    ],
-    "summary": "Os ETFs que acompanham o S&#38;P 500 já concentram 16% dos investidores do mercado brasileiro de fundos de índice, segundo levantamento da Anbima. É o dobro da participação dos ETFs atrelados ao Ibovespa, que respondem por 8% dos cotistas. Quando a análise passa do número de inve",
-    "relevance": 5
   }
 ]
