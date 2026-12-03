@@ -1,5 +1,66 @@
 [
   {
+    "source": "Poder360",
+    "title": "Israel anuncia 1º teste de voo de sistema antimíssil Arrow 4",
+    "link": "https://www.poder360.com.br/poder-internacional/israel-anuncia-1o-teste-de-voo-de-sistema-antimissil-arrow-4/",
+    "description": "Registros orçamentários norte-americanos indicam que a produção do equipamento tem previsão de começar no ano fiscal de 2027",
+    "published": "2026-12-03T02:23:10+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "Registros orçamentários norte-americanos indicam que a produção do equipamento tem previsão de começar no ano fiscal de 2027",
+    "relevance": 5
+  },
+  {
+    "source": "G1 - Política",
+    "title": "Motta anuncia esforço concentrado na Câmara até recesso: 'ritmo forte para entregar resultados'",
+    "link": "https://g1.globo.com/politica/noticia/2026/12/02/motta-anuncia-esforco-concentrado-na-camara-ate-recesso-ritmo-forte-para-entregar-resultados.ghtml",
+    "description": "Pronunciamento do presidente da Câmara dos Deputados. Presidente da Câmara dos Deputados, Hugo Motta\nMarina Ramos / Câmara dos Deputados\nO presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), anunciou nesta quarta-feira (2) que os deputados farão um esforço concentrado nas próximas três semanas até o recesso parlamentar, que acontece em 22 de dezembro.\nA intenção é acelerar a votação de propostas que estão pendentes e de projetos considerados prioritários.\nPelas redes sociais, Motta afirmou que a decisão aconteceu após reunião com os líderes parlamentares e reforçou que a votação do Orçamento do ano que vem está entre as prioridades.\n\"Vamos trabalhar para votar as matérias que ainda estão pendentes e os temas importantes para o país. O trabalho já começou, com votações nesta semana até sexta. A Câmara segue em ritmo forte para entregar resultados a quem mais importa, o povo brasileiro\", disse.\nInitial plugin text\nAgora no g1",
+    "published": "2026-12-03T02:18:28+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "Pronunciamento do presidente da Câmara dos Deputados. Presidente da Câmara dos Deputados, Hugo Motta\nMarina Ramos / Câmara dos Deputados\nO presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), anunciou nesta quarta-feira (2) que os deputados farão um esforço concentra",
+    "relevance": 5
+  },
+  {
+    "source": "Poder360",
+    "title": "Vorcaro diz à PF que ordem para “dar um sacode” não era literal",
+    "link": "https://www.poder360.com.br/poder-justica/vorcaro-diz-a-pf-que-ordem-para-dar-um-sacode-nao-era-literal/",
+    "description": "Em depoimento, fundador do Master afirmou que expressão usada em mensagens sobre ex-funcionários tinha “sentido figurado”",
+    "published": "2026-12-03T02:10:51+00:00",
+    "themes": [
+      "XP"
+    ],
+    "summary": "Em depoimento, fundador do Master afirmou que expressão usada em mensagens sobre ex-funcionários tinha “sentido figurado”",
+    "relevance": 5
+  },
+  {
+    "source": "Folha",
+    "title": "Um terço dos projetos no Congresso traz risco para contas públicas ou pode ser bomba fiscal, mostra levantamento",
+    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/um-terco-dos-projetos-no-congresso-traz-risco-para-contas-publicas-ou-pode-ser-bomba-fiscal-mostra-levantamento.shtml",
+    "description": "O Congresso Nacional apresentou 6.303 propostas legislativas neste ano, até o dia 28 de novembro. Desse total, 2.084 (33%) foram classificadas como portadoras de risco fiscal, segundo levantamento do Insper. Em 467 casos (7,4%), o potencial de impacto nas contas públicas foi considerado elevado.\nLeia mais (12/02/2026 - 23h00)",
+    "published": "2026-12-03T02:00:00+00:00",
+    "themes": [
+      "Economia",
+      "Politica"
+    ],
+    "summary": "O Congresso Nacional apresentou 6.303 propostas legislativas neste ano, até o dia 28 de novembro. Desse total, 2.084 (33%) foram classificadas como portadoras de risco fiscal, segundo levantamento do Insper. Em 467 casos (7,4%), o potencial de impacto nas contas públicas foi cons",
+    "relevance": 5
+  },
+  {
+    "source": "Folha",
+    "title": "Trabuco cogita nomes do Bradesco para Fazenda, mas quer limitar peso da Faria Lima no ministério",
+    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/trabuco-cogita-nomes-do-bradesco-para-fazenda-mas-quer-limitar-peso-da-faria-lima-no-ministerio.shtml",
+    "description": "Na montagem da equipe econômica, o futuro ministro da Fazenda, Luiz Carlos Trabuco, vai tomar cuidado para não trazer só nomes ligados ao setor bancário, especialmente do Bradesco.\nLeia mais (12/02/2026 - 23h00)",
+    "published": "2026-12-03T02:00:00+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "Na montagem da equipe econômica, o futuro ministro da Fazenda, Luiz Carlos Trabuco, vai tomar cuidado para não trazer só nomes ligados ao setor bancário, especialmente do Bradesco.\nLeia mais (12/02/2026 - 23h00)",
+    "relevance": 5
+  },
+  {
     "source": "O Globo",
     "title": "Diretor jurídico da Nvidia contradisse CEO e afirmou em depoimento que suposta espiã chinesa pediu emprego na Nvidia, dizem parlamentares",
     "link": "https://oglobo.globo.com/economia/tecnologia/noticia/2026/12/02/diretor-juridico-da-nvidia-contradisse-ceo-e-afirmou-em-depoimento-que-suposta-espia-chinesa-pediu-emprego-na-nvidia-dizem-parlamentares.ghtml",
@@ -933,7 +994,13 @@
       "Economia"
     ],
     "summary": "Reforma tributária desafia imobiliárias e exige revisão de processos e custos",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Folha",
+        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/reforma-tributaria-mobiliza-orgaos-contra-repasses-abusivos-de-precos.shtml"
+      }
+    ]
   },
   {
     "source": "Valor Econômico",
@@ -3571,18 +3638,6 @@
     "relevance": 5
   },
   {
-    "source": "Valor Econômico",
-    "title": "PIB do Brasil despenca no ranking e tem quinto pior desempenho global no 3º trimestre",
-    "link": "https://valor.globo.com/brasil/noticia/2026/12/02/pib-do-brasil-despenca-no-ranking-e-tem-quinto-pior-desempenho-global-no-3-trimestre.ghtml",
-    "description": "Em um período marcado pelo mau desempenho de economias sul-americanas, o Produto Interno Bruto (PIB) brasileiro teve o quinto pior resultado entre 55 países que já divulgaram seu resultado do terceiro trimestre.\n\nA queda de 0,4% na comparação com o segundo trimestre só não foi pior que as de Islândia (3,5%), Chile (1,8%), Colômbia e Lituânia (ambas com retração de 0,8%), além de ter ficado empatada com a de Angola.\n\nO resultado marca a segunda baixa consecutiva do Brasil no ranking do desempenho trimestral global. Após ter ficado em décimo lugar nos primeiros três meses deste ano, o PIB brasileiro recuou para a 27ª posição na comparação com 50 países. Agora, em uma lista de 55 economias, ficou no 50º lugar.\n\nO topo da lista é comandado por países que vêm recuperando perdas sofridas no começo do ano ou até mesmo no fim de 2025. São os casos da líder Nigéria, que cresce 12%, mas tem um PIB ainda inferior ao do último trimestre do ano passado, e da Irlanda, que cresceu 5,5% e finalmente recuperou as perdas do quarto trimestre de 2025 e dos primeiros três meses deste ano, quando acumulou queda de 10,8% – no segundo trimestre, a economia irlandesa havia crescido 10,2%.\n\nO terceiro trimestre também foi marcado pela continuidade do bom desempenho de economias alavancadas pela inteligência artificial. O terceiro melhor desempenho do período foi de Taiwan, com alta de 2,9%, a quarta seguida superior a 2%, puxadas pelo aumento das exportações, especialmente de bens relacionados à inteligência artificial.\n\nO cenário de Taiwan é muito similar ao de Hong Kong, que com alta de 1,9% ficou em quinto lugar no ranking do terceiro trimestre, empatado com Israel e atrás da Romênia (2,1%). Tanto Taiwan como Hong Kong apostam que a demanda global por produtos relacionados à inteligência artificial seguirá forte em 2027, sustentando o ritmo de crescimento das duas economias asiáticas.\n\nA demanda por inteligência artificial também ajudou no bom desempenho de Cingapura (1,5%), China (1,2%) e Coreia do Sul (1%).\n\nPexels",
-    "published": "2026-12-02T14:57:08+00:00",
-    "themes": [
-      "Economia"
-    ],
-    "summary": "Em um período marcado pelo mau desempenho de economias sul-americanas, o Produto Interno Bruto (PIB) brasileiro teve o quinto pior resultado entre 55 países que já divulgaram seu resultado do terceiro trimestre.\n\nA queda de 0,4% na comparação com o segundo trimestre só não foi pi",
-    "relevance": 5
-  },
-  {
     "source": "Folha",
     "title": "Relator aumenta restrições em PL dos mercados digitais, e texto sobre big techs deve ser votado hoje",
     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/relator-aumenta-restricoes-em-pl-dos-mercados-digitais-e-texto-sobre-big-techs-deve-ser-votado-hoje.shtml",
@@ -3968,67 +4023,6 @@
       "Mercado Financeiro"
     ],
     "summary": "Após divórcio selado entre Alexandre Birman e Roberto Jatahy, início do processo de redivisão do Azzas 2154 recebe aval do conselho de administração da companhia. Trata-se do pontapé para a reorganização interna que, adiante, vai permitir a criação de Arezzo&amp;Co, Soma e Socied",
-    "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "Alcolumbre diz a líderes que Senado votará redução da maioridade penal no dia seguinte à aprovação na Câmara",
-    "link": "https://oglobo.globo.com/politica/noticia/2026/12/02/alcolumbre-diz-a-lideres-que-senado-votara-reducao-da-maioridade-penal-no-dia-seguinte-a-aprovacao-na-camara.ghtml",
-    "description": "O presidente do Senado, Davi Alcolumbre (União Brasil-AP), indicou a líderes partidários que pretende pautar a proposta de emenda à Constituição (PEC) que reduz a maioridade penal no dia seguinte à eventual aprovação do texto pela Câmara. A iniciativa faz parte de um acordo firmado com o presidente da Câmara, Hugo Motta (Republicanos-PB), para acelerar a tramitação da medida nas duas Casas antes do recesso parlamentar.\nO relator da proposta na Câmara, deputado Mendonça Filho (PL-PE), apresentará seu parecer nesta quarta-feira na comissão especial responsável pela análise do tema. Ao GLOBO, o parlamentar afirmou que acertou com Motta que o texto só será levado à reunião de líderes da próxima semana, diante da expectativa de pedidos de vista no colegiado. A inclusão da PEC na pauta do plenário dependerá da receptividade dos líderes partidários.\n— Vou apresentar hoje na comissão especial, mas combinei com Hugo que só levarei à reunião de líderes na semana que vem porque hoje certamente terá pedidos de vista após a minha leitura (do relatório). O texto vai nesta linha, sim, de redução de 16 anos, mas ainda estou fechando — afirmou Mendonça.\nO parecer deve prever a responsabilização criminal a partir dos 16 anos para todos os tipos de crime, sem contemplar a restrição da medida aos crimes hediondos, defendida pelo presidente Luiz Inácio Lula da Silva (PT), nem a redução da idade para 14 anos em determinados casos, pleiteada por integrantes da oposição.\nO entendimento entre Motta e Alcolumbre remonta às negociações para a aprovação da PEC da Segurança Pública no Senado, em novembro. Na ocasião, os senadores decidiram tratar a redução da maioridade penal separadamente, e Alcolumbre assumiu publicamente o compromisso de agilizar a análise do texto.\n— Um dia depois que a Câmara votar, a PEC estará no plenário para senadores e senadoras decidirem se vão reduzir ou não a maioridade penal no Brasil — afirmou Alcolumbre, em sessão plenária no dia 3 de novembro.\nApesar da mobilização de senadores pela adoção de um calendário especial para votar a redução da maioridade penal diretamente no plenário do Senado, Alcolumbre atendeu a um pedido de Motta para aguardar a conclusão dos trabalhos na Câmara. À época, a expectativa era de que os deputados deliberassem sobre o tema ainda em novembro.\nNa semana passada, o presidente da comissão especial, deputado Aluisio Mendes (Republicanos-MA), havia anunciado um acordo com Motta para concluir a votação na primeira semana de dezembro. O cronograma sofreu alterações após a morte do deputado federal e ex-presidente do Senado Eunício Oliveira (MDB-CE), que levou ao adiamento da apresentação do parecer, inicialmente prevista para terça-feira.\nA redução da maioridade penal chegou a ser discutida em março, durante a tramitação da PEC da Segurança Pública na Câmara, também relatada por Mendonça. Na ocasião, Motta articulou a retirada do tema da proposta diante da resistência de integrantes da base governista, de modo a viabilizar a aprovação do texto.\nO debate voltou a mobilizar governo e oposição durante a campanha do segundo turno da eleição presidencial. O líder da oposição no Senado, Rogério Marinho (PL-RN), apresentou uma emenda para reduzir a maioridade penal para 14 anos em casos de crimes graves e para 16 nos demais. Já o então líder do PT na Casa, Camilo Santana (CE), apresentou uma proposta de redução para 16 anos exclusivamente para crimes hediondos, em meio a divergências dentro do próprio partido.\nMendonça tem defendido que adolescentes de 16 e 17 anos condenados criminalmente cumpram pena em estabelecimentos distintos dos destinados aos adultos. Atualmente, a Constituição estabelece que menores de 18 anos são penalmente inimputáveis e estão sujeitos às medidas previstas no Estatuto da Criança e do Adolescente (ECA), cujo tempo máximo de internação é de três anos.\nPara ser aprovada, a PEC precisa de pelo menos 308 votos na Câmara e 49 no Senado, em dois turnos de votação em cada Casa. Eventuais alterações feitas pelos senadores terão de ser submetidas novamente à análise dos deputados.",
-    "published": "2026-12-02T14:10:57+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "O presidente do Senado, Davi Alcolumbre (União Brasil-AP), indicou a líderes partidários que pretende pautar a proposta de emenda à Constituição (PEC) que reduz a maioridade penal no dia seguinte à eventual aprovação do texto pela Câmara. A iniciativa faz parte de um acordo firma",
-    "relevance": 5,
-    "related": [
-      {
-        "source": "Valor Econômico",
-        "link": "https://valor.globo.com/politica/noticia/2026/12/02/pedido-de-vista-coletivo-adia-votao-da-pec-que-prev-reduo-da-maioridade-penal.ghtml"
-      }
-    ]
-  },
-  {
-    "source": "Estadão",
-    "title": "Brasil despenca em ranking do PIB e encerra 3º trimestre em 47º entre 52 países; consulte lista",
-    "link": "https://www.estadao.com.br/economia/brasil-ranking-pib-terceiro-trimestre-2026-consulte-lista/",
-    "description": "",
-    "published": "2026-12-02T14:09:35+00:00",
-    "themes": [
-      "Economia"
-    ],
-    "summary": "Brasil despenca em ranking do PIB e encerra 3º trimestre em 47º entre 52 países; consulte lista",
-    "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "Primeiro leilão de baterias do país é suspenso temporariamente por problemas de acesso de participantes",
-    "link": "https://oglobo.globo.com/economia/noticia/2026/12/02/primeiro-leilao-de-baterias-do-pais-e-suspenso-temporariamente-por-problemas-de-acesso-de-participantes.ghtml",
-    "description": "O leilão de armazenamento de energia em baterias foi temporariamente suspenso nesta quarta-feira, segundo informações da Agência Nacional de Energia Elétrica (Aneel) e da Câmara de Comercialização de Energia Elétrica (CCEE). O leilão foi iniciado por volta de 10 horas, mas acabou sendo suspenso minutos após por solicitação de participantes que estavam com dificuldade de acesso ao sistema. \nO leilão é feito via internet. Segundo informações da Aneel e da CCEE, o problema está sendo analisado e a expectativa é que o certame seja retomado em breve.\nCom o leilão já iniciado e suspenso, o ministro das Minas e Energia, Alexandre Silveira, disse que a chegada das baterias à matriz elétrica nacional é um momento histórico para o setor e para o país. Segundo o ministro, o certame abre a possibilidade real de incluir oficialmente a tecnologia de armazenamento em grande escala na matriz energética nacional. O mercado aguardava o primeiro leilão desse tipo há pelo menos três, mas ele foi adiado sucessivamente.\n— Nós vamos poder, literalmente, estocar o vento, porque vamos poder guardar a energia das nossas eólicas, e gerar energia solar à noite — afirmou o ministro, que explicou que com os sistemas de armazenamento, o país passará a \"gerar energia solar à noite\", uma vez que a energia acumulada durante o dia pelas usinas solares poderá ser despachada para a rede elétrica até por volta das 22 horas. Os sistemas BESS podem armazenar eletricidade e entregá-la à rede quando necessário, contribuindo para a continuidade do fornecimento\nEssa capacidade de armazenamento é apontada pelo ministro como a solução definitiva para o 'curtailment' — o problema dos cortes compulsórios de geração renovável enfrentado pelos produtores, sobretudo na região Nordeste. \n— Após a implementação de uma portaria emergencial com 95% de adesão dos agentes do setor, o leilão de baterias surge como a resposta estrutural para evitar o desperdício de energia limpa e proteger o consumidor final de custos desnecessários — afirmou Silveira.\nNeste primeiro leilão, poderão concorrer projetos que utilizem baterias nacionais. Um segundo leilão está marcado para próxima sexta-feira contemplando tanto fornecedores que atendam às exigências de conteúdo local quanto empresas que utilizem equipamentos importados, ampliando a concorrência entre investidores interessados nesse mercado. Em ambos os leilões, os contratos terão duração de 15 anos, com início do fornecimento previsto para agosto de 2028.\nA instalação dos empreendimentos, no entanto, não poderá ocorrer em qualquer ponto do país. Estudos realizados pela Empresa de Pesquisa Energética (EPE) e pelo ONS identificaram locais da rede elétrica com condições técnicas para receber os novos sistemas de armazenamento sem comprometer a operação. Segundo fontes, Minas Gerais, Rio de Janeiro, São Paulo e Bahia estão entre os estados com maior potencial para concentrar projetos.\nBalanço de quatro anos\nNum balanço dos quatro anos à frente da pasta, o ministro destacou que mais de R$ 150 bilhões serão investidos após a realização de leilões de linhas de transmissão de energia nos últimos anos. Entre os empreendimentos citados estão obras de grande porte, como a linha de transmissão em Goiás e no Maranhão. Outro pilar de investimentos é o processo de renovação das concessões de distribuição de energia elétrica no país, que projeta aportes da ordem de R$ 150 bilhões. \nDurante o pronunciamento, Alexandre Silveira relatou encontro com o presidente da Iberdrola, Ignacio Galán, confirmando um plano de R$ 70 bilhões de investimentos do grupo espanhol em suas quatro concessionárias no Brasil nos próximos quatro anos. Desse total, o estado da Bahia surge como o maior beneficiário regional com direcionamento de R$ 30 bilhões nos próximos quatro anos.\nAlém do armazenamento e da transmissão, o ministro destacou a reativação da indústria de Pequenas Centrais Hidrelétricas (PCHs), que estava há 14 anos sem leilões específicos no país. Segundo Silveira, foram viabilizados 61 projetos de PCHs espalhados pelo território nacional. Ele disse que essa retomada impulsiona a cadeia industrial instalada na Região Sul, com destaque para os estados do Paraná e Santa Catarina, onde concentram-se os principais fornecedores de equipamentos. Além disso, o ministro ressaltou o impacto socioeconômico em 61 municípios brasileiros, que passarão a contar com arrecadação de royalties e fortalecimento das finanças locais.\n De acordo com Bela Megale, colunista do GLOBO, Lula trata o Ministério de Minas e Energia como cota pessoal, e o atual ministro  Alexandre Silveira disputa o comando da pasta com o ex-ministro da Casa Civil e senador eleito Rui Costa (PT-BA).",
-    "published": "2026-12-02T14:09:18+00:00",
-    "themes": [
-      "Politica",
-      "Mercado Financeiro"
-    ],
-    "summary": "O leilão de armazenamento de energia em baterias foi temporariamente suspenso nesta quarta-feira, segundo informações da Agência Nacional de Energia Elétrica (Aneel) e da Câmara de Comercialização de Energia Elétrica (CCEE). O leilão foi iniciado por volta de 10 horas, mas acabou",
-    "relevance": 5,
-    "related": [
-      {
-        "source": "Valor Econômico",
-        "link": "https://valor.globo.com/empresas/noticia/2026/12/02/leilo-de-baterias-est-temporariamente-suspenso-por-dificuldade-de-acesso-de-participantes.ghtml"
-      }
-    ]
-  },
-  {
-    "source": "O Globo",
-    "title": "A defesa de Salomão no 'bombardeio' por uma vaga no STF",
-    "link": "https://oglobo.globo.com/blogs/bernardo-mello-franco/post/2026/12/a-defesa-de-salomao-no-bombardeio-por-uma-vaga-no-stf.ghtml",
-    "description": "Ao despontar na corrida pela cadeira vaga no STF, o presidente do Superior Tribunal de Justiça, Luiz Felipe Salomão, entrou na mira de desafetos e rivais. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-    "published": "2026-12-02T14:08:15+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "Ao despontar na corrida pela cadeira vaga no STF, o presidente do Superior Tribunal de Justiça, Luiz Felipe Salomão, entrou na mira de desafetos e rivais. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
     "relevance": 5
   }
 ]
