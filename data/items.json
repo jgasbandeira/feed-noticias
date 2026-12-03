@@ -1,5 +1,55 @@
 [
   {
+    "source": "Poder360",
+    "title": "Gestão de Alckmin em SP foi criticada por ações policiais violentas",
+    "link": "https://www.poder360.com.br/?p=2657336",
+    "description": "Vice-presidente diz que, durante seus governos, tomou medidas para combater a violência ilegal praticada por agentes do Estado",
+    "published": "2026-12-03T09:00:28+00:00",
+    "themes": [
+      "Mercado Financeiro"
+    ],
+    "summary": "Vice-presidente diz que, durante seus governos, tomou medidas para combater a violência ilegal praticada por agentes do Estado",
+    "relevance": 5
+  },
+  {
+    "source": "InfoMoney",
+    "title": "XP reduz preço-alvo do S&P 500 após balanços do 3º tri, mas vê alta de quase 18%",
+    "link": "https://www.infomoney.com.br/mercados/xp-reduz-preco-alvo-para-sp-500-apos-resultados-do-3o-tri-mas-ve-alta-de-18/",
+    "description": "Para a XP, lucros resilientes e desconto na cadeia de IA tornam a queda recente do índice uma oportunidade de compra\nThe post XP reduz preço-alvo do S&amp;P 500 após balanços do 3º tri, mas vê alta de quase 18% appeared first on InfoMoney.",
+    "published": "2026-12-03T09:00:00+00:00",
+    "themes": [
+      "Mercado Financeiro",
+      "XP"
+    ],
+    "summary": "Para a XP, lucros resilientes e desconto na cadeia de IA tornam a queda recente do índice uma oportunidade de compra\nThe post XP reduz preço-alvo do S&amp;P 500 após balanços do 3º tri, mas vê alta de quase 18% appeared first on InfoMoney.",
+    "relevance": 5
+  },
+  {
+    "source": "InfoMoney",
+    "title": "Dow Jones Futuro recua às vésperas do relatório de emprego nos EUA; Bitcoin cai 6%",
+    "link": "https://www.infomoney.com.br/mercados/dow-jones-futuro-recua-as-vesperas-do-relatorio-de-emprego-nos-eua-bitcoin-cai-6/",
+    "description": "A força do emprego, combinada à persistência da inflação, reforçou as apostas em um novo aumento de 0,25 ponto percentual nos juros pelo Fed\nThe post Dow Jones Futuro recua às vésperas do relatório de emprego nos EUA; Bitcoin cai 6% appeared first on InfoMoney.",
+    "published": "2026-12-03T08:54:40+00:00",
+    "themes": [
+      "Economia",
+      "Mercado Financeiro"
+    ],
+    "summary": "A força do emprego, combinada à persistência da inflação, reforçou as apostas em um novo aumento de 0,25 ponto percentual nos juros pelo Fed\nThe post Dow Jones Futuro recua às vésperas do relatório de emprego nos EUA; Bitcoin cai 6% appeared first on InfoMoney.",
+    "relevance": 5
+  },
+  {
+    "source": "Money Times",
+    "title": "Por indícios de insolvência do Grupo Fictor, B3 suspende negociações da FASA (FASA3) na bolsa",
+    "link": "https://www.moneytimes.com.br/por-indicios-de-insolvencia-do-grupo-fictor-b3-suspende-negociacoes-da-fasa-fasa3-na-bolsa-fets/",
+    "description": "A FASA (FASA3), antes conhecida como Fictor Alimentos, anunciou que a B3 suspendeu as negociações de suas ações a partir do pregão desta nesta quarta-feira (2), com o cancelamento das ofertas registradas. A FASA está em recuperação judicial e pertence ao Grupo Fictor, que também está em recuperação judicial e teve o pedido de falência [&#8230;]",
+    "published": "2026-12-03T08:52:00+00:00",
+    "themes": [
+      "Mercado Financeiro"
+    ],
+    "summary": "A FASA (FASA3), antes conhecida como Fictor Alimentos, anunciou que a B3 suspendeu as negociações de suas ações a partir do pregão desta nesta quarta-feira (2), com o cancelamento das ofertas registradas. A FASA está em recuperação judicial e pertence ao Grupo Fictor, que também ",
+    "relevance": 5
+  },
+  {
     "source": "Money Times",
     "title": "Exportações do Mercosul para Europa crescem 24% nos primeiros seis meses, diz ministro uruguaio",
     "link": "https://www.moneytimes.com.br/exportacoes-do-mercosul-para-europa-crescem-24-nos-primeiros-seis-meses-diz-ministro-uruguaio-fets/",
@@ -96,7 +146,13 @@
       "Politica"
     ],
     "summary": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Poder360",
+        "link": "https://www.poder360.com.br/poder-governo/leia-quais-ministros-ja-foram-definidos-por-lula-para-o-4o-mandato/"
+      }
+    ]
   },
   {
     "source": "Valor Econômico",
@@ -3851,53 +3907,5 @@
         "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/02/aguas-prata-alcanca-98-de-adesao-em-sipat-digital-na-weex-1.ghtml"
       }
     ]
-  },
-  {
-    "source": "InfoMoney",
-    "title": "Cautela de Buffett sobre IA previu dicotomia crescente em desenvolvimento",
-    "link": "https://www.infomoney.com.br/business/cautela-de-buffett-sobre-ia-previu-dicotomia-crescente-em-desenvolvimento/",
-    "description": "O lendário investidor, que morreu na terça-feira, enxergava o extraordinário potencial da IA, mas também temia os estragos que ela poderia causar\nThe post Cautela de Buffett sobre IA previu dicotomia crescente em desenvolvimento appeared first on InfoMoney.",
-    "published": "2026-12-02T17:13:04+00:00",
-    "themes": [
-      "Mercado Financeiro"
-    ],
-    "summary": "O lendário investidor, que morreu na terça-feira, enxergava o extraordinário potencial da IA, mas também temia os estragos que ela poderia causar\nThe post Cautela de Buffett sobre IA previu dicotomia crescente em desenvolvimento appeared first on InfoMoney.",
-    "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "Congresso dos EUA aprova projeto de lei para obrigar governo Trump a divulgar mais arquivos do caso Epstein",
-    "link": "https://oglobo.globo.com/mundo/noticia/2026/12/02/congresso-dos-eua-aprova-projeto-de-lei-para-obrigar-governo-trump-a-divulgar-mais-arquivos-do-caso-epstein.ghtml",
-    "description": "O Senado dos EUA aprovou nesta quarta-feira a Lei de Transparência dos Arquivos Epstein II, texto que obrigaria o Departamento de Justiça americano a divulgar mais documentos do caso envolvendo o criminoso sexual Jeffrey Epstein, que morreu na prisão enquanto enfrentava acusações ligadas a tráfico humano e exploração de menores — cuja rede de prostituição implicou figuras políticas globais. A lei havia sido aprovada na Câmara na terça-feira, por 419 votos a favor e 4 contra, passando com unanimidade no Senado. Com a aprovação, o texto foi encaminhado ao presidente para sanção.\nCaso Epstein: Especialista forense questiona causa da morte do empresário e diz que ele pode ter sido assassinado\nLeia mais: Polícia da Escócia abre investigação sobre ida de Epstein a Castelo de Balmoral a convite do ex-príncipe Andrew\nO texto busca adicionar um mecanismo de cumprimento à divulgação dos arquivos Epstein. No ano passado, o presidente Donald Trump sancionou uma lei que determinou a divulgação de todos os arquivos governamentais relacionados às investigações sobre Epstein, após uma intensa campanha de pressão. Desde então, milhares de documentos foram divulgados, mas o Departamento de Justiça tem sido acusado de reter informações e de ocultar trechos nos expedientes.\nO texto aprovado permitiria que membros do Congresso, procuradores-gerais estaduais e vítimas de Epstein processassem o Departamento de Justiça pelo descumprimento da lei anterior.\nGalerias Relacionadas\nA aprovação representa uma repreensão do Congresso, controlado pelo Partido Republicano, a Trump, que fez campanha prometendo divulgar os arquivos, mas que depois recuou. Também representa uma crítica ao procurador-geral Todd Blanche e ao Departamento de Justiça pela forma como responderam à lei anterior.\nAproximadamente 3 milhões de páginas relacionadas à investigação sobre Epstein, que morreu em uma cela de prisão em Nova York, em 2019, após ser preso sob acusações de tráfico sexual, foram publicadas. O vasto conjunto de documentos revelou a extensa rede de contatos de Epstein nos mais altos escalões da política, das finanças, do meio acadêmico e do mundo empresarial. Algumas das pessoas envolvidas perderam seus cargos em decorrência das revelações.\nCríticos, porém, afirmam que o departamento reteve milhões de páginas adicionais e, em alguns casos, ocultou indevidamente informações nos documentos divulgados, de maneira a proteger aliados de Epstein. O Departamento de Justiça sustenta que cumpriu as exigências da lei de 2025.",
-    "published": "2026-12-02T17:12:00+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "O Senado dos EUA aprovou nesta quarta-feira a Lei de Transparência dos Arquivos Epstein II, texto que obrigaria o Departamento de Justiça americano a divulgar mais documentos do caso envolvendo o criminoso sexual Jeffrey Epstein, que morreu na prisão enquanto enfrentava acusações",
-    "relevance": 5
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "Senado dos EUA aprova projeto sobre arquivos de Epstein e texto segue para Trump",
-    "link": "https://valor.globo.com/mundo/noticia/2026/12/02/senado-dos-eua-aprova-projeto-sobre-arquivos-de-epstein-e-texto-segue-para-trump.ghtml",
-    "description": "O Senado dos Estados Unidos aprovou por unanimidade nesta quarta-feira (2) uma proposta que obriga a divulgação de mais documentos relacionados ao falecido criminoso sexual condenado Jeffrey Epstein. A medida foi encaminhada ao presidente Donald Trump, que decidirá se sanciona o projeto, reacendendo uma disputa que tem marcado seu segundo mandato.\n\nDois senadores democratas haviam pedido que a Casa adotasse o procedimento excepcional conhecido como consentimento unânime para aprovar a proposta, um dia depois de a Câmara dos Representantes, controlada pelos republicanos, ter aprovado o texto com apoio quase unânime.\n\nA rápida tramitação no Congresso deixa Trump diante da decisão de sancionar ou não a legislação, um mês depois de seu Partido Republicano sofrer derrotas expressivas nas eleições de meio de mandato, que darão ao Partido Democrata o controle do Congresso em janeiro.\n\nTrump já apareceu em fotografias ao lado de Epstein, mas afirma ter rompido todos os vínculos com ele há anos.\n\nEm novembro do ano passado, o Congresso determinou a divulgação de todos os registros não sigilosos relacionados a Epstein. No entanto, o deputado republicano Thomas Massie, do Kentucky, um dos principais defensores da nova proposta, afirma que o Departamento de Justiça (DOJ, na sigla em inglês) reteve ilegalmente cerca de 3 milhões de arquivos e fez extensas tarjas em muitos dos documentos divulgados.\n\nO Departamento de Justiça afirma ter cumprido integralmente a determinação e divulgado todos os registros exigidos por lei.\n\nMassie, que perdeu em maio as primárias republicanas para um candidato apoiado por Trump, articulou a aprovação do projeto bipartidário na Câmara na terça-feira, por 419 votos a 4. Os quatro votos contrários foram de republicanos.\n\nA nova proposta permitiria que procuradores-gerais estaduais, vítimas de Epstein e integrantes do Congresso contestassem decisões do Departamento de Justiça de reter documentos que, segundo Massie, deveriam ser divulgados por lei sancionada pelo próprio Trump no fim do ano passado.\n\nO projeto também daria às vítimas de Epstein o direito de obter acesso a registros completos, sem tarjas, que digam respeito a elas ou aos danos que sofreram, incluindo determinados relatórios do FBI.\n\n\"Precisamos levar este projeto de lei, que conta com apoio bipartidário esmagador, até a aprovação final para garantir a transparência que o público americano está exigindo\", afirmaram em comunicado conjunto, antes da decisão do Senado, os senadores democratas Jeff Merkley, do Oregon, e Ben Ray Luján, do Novo México.",
-    "published": "2026-12-02T17:11:50+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "O Senado dos Estados Unidos aprovou por unanimidade nesta quarta-feira (2) uma proposta que obriga a divulgação de mais documentos relacionados ao falecido criminoso sexual condenado Jeffrey Epstein. A medida foi encaminhada ao presidente Donald Trump, que decidirá se sanciona o ",
-    "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "Artigo: Centralização das execuções trabalhistas não é recuperação judicial, e confundir os dois custa caro",
-    "link": "https://oglobo.globo.com/blogs/fumus-boni-iuris/post/2026/12/artigo-centralizacao-das-execucoes-trabalhistas-nao-e-recuperacao-judicial-e-confundir-os-dois-custa-caro.ghtml",
-    "description": "Execução trabalhista centralizada e recuperação judicial lidam com um problema parecido: muitos credores e um mesmo patrimônio. Mas usam técnicas distintas, e a confusão entre elas leva empresas, advogados e credores a esperar da primeira o que só a segunda entrega, e o contrário.\nVejo essa confusão de perto. Em mais de 30 anos de advocacia empresarial, atuo na defesa de empresas, e, desde 2021, em execuções trabalhistas centralizadas no Tribunal Regional do Trabalho da 1ª Região.\nArtigo: ‘Prompt injections’ e outros riscos da IA\nFoi dessa prática que nasceu o livro “Centralização das Execuções na Justiça do Trabalho” (VoaLetra), que acabo de lançar. Nele, dedico uma seção ao diálogo entre os dois institutos, com quadros de pontos de contato e de diferenças.\nEntre as aproximações, os dois têm um centro de coordenação, buscam organizar o patrimônio e permitem soluções coordenadas. Em vez de uma corrida de credores, em que cada penhora isolada pode comprometer a operação da empresa, há um lugar onde as decisões se encontram. Isso dá previsibilidade a credores e devedor e reduz o risco de decisões contraditórias sobre os mesmos bens.\nEntre as diferenças, a recuperação judicial organiza coletivamente os créditos submetidos ao regime da Lei 11.101/2005 e se estrutura em torno do plano de recuperação, que é o seu eixo. A centralização coordena execuções trabalhistas contra o mesmo devedor, por meio de um juízo gestor ou de uma unidade especializada. São lógicas diferentes, com alcances diferentes.\nArtigo: Criminalizar o sionismo é inconstitucional\nNa prática, quem busca a centralização esperando dela os efeitos de uma recuperação judicial tende a se frustrar. E quem enxerga a recuperação judicial como simples reunião de execuções perde de vista o que a define. Escolher o instrumento certo começa por entender o que cada um faz, e o que não faz.\nA centralização não opera como recuperação judicial paralela, nem reproduz o regime concursal. Ela tem natureza própria, dentro da execução trabalhista.\nO livro também traz o conceito de going concern value, a ideia de que o conjunto de ativos de uma empresa em operação pode valer mais do que a soma dos bens vendidos separadamente. Ao lado desse conceito está a lógica da preservação da fonte produtora, dos empregos e dos interesses dos credores (art. 47 da Lei 11.101/2005).\nArtigo: A ira dos políticos contra o STF: tudo teatro\nPreservar a empresa não é favor ao devedor. Muitas vezes é o caminho que permite pagar mais credores, inclusive os trabalhadores, do que a venda fragmentada do patrimônio. Por isso a distinção entre os dois institutos importa tanto: cada um oferece ferramentas próprias para chegar a esse resultado, e usá-las bem depende de saber onde termina uma e começa a outra, antes de traçar a estratégia.\n*Luciano Aragão é advogado empresarial, sócio-fundador do Luciano Aragão Advocacia Empresarial, no Rio de Janeiro, e professor. Mestre em Direito das Relações Econômicas, é membro efetivo do Instituto dos Advogados Brasileiros (IAB) e foi presidente da Comissão de Transportes da OAB/RJ. É autor de “Centralização das Execuções na Justiça do Trabalho” (VoaLetra, 2026).",
-    "published": "2026-12-02T17:08:21+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "Execução trabalhista centralizada e recuperação judicial lidam com um problema parecido: muitos credores e um mesmo patrimônio. Mas usam técnicas distintas, e a confusão entre elas leva empresas, advogados e credores a esperar da primeira o que só a segunda entrega, e o contrário",
-    "relevance": 5
   }
 ]
