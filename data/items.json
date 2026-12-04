@@ -1,5 +1,17 @@
 [
   {
+    "source": "Folha",
+    "title": "O petróleo pode pagar parte do ajuste fiscal",
+    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/braulio-borges/2026/12/o-petroleo-pode-pagar-parte-do-ajuste-fiscal.shtml",
+    "description": "A arrecadação ligada ao setor extrativo mineral deve fechar 2026 em torno de 2,5% do PIB (R$ 346 bilhões), um recorde, ante 1,6% em 2025. O salto reflete o barril de petróleo acima de US$ 95 (R$ 533), na esteira do conflito no Irã, e o Imposto de Exportação sobre o óleo bruto. Dos R$ 99 bilhões adicionais que couberam à União, porém, a maior parte foi consumida pelas medidas para conter os preços dos combustíveis, estimadas entre R$ 75 bilhões e R$ 85 bilhões.\nLeia mais (12/04/2026 - 00h31)",
+    "published": "2026-12-04T03:31:00+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "A arrecadação ligada ao setor extrativo mineral deve fechar 2026 em torno de 2,5% do PIB (R$ 346 bilhões), um recorde, ante 1,6% em 2025. O salto reflete o barril de petróleo acima de US$ 95 (R$ 533), na esteira do conflito no Irã, e o Imposto de Exportação sobre o óleo bruto. Do",
+    "relevance": 5
+  },
+  {
     "source": "O Globo",
     "title": "Infiltração do PCC em prefeituras se tornou alarmante",
     "link": "https://oglobo.globo.com/opiniao/editorial/coluna/2026/12/infiltracao-do-pcc-em-prefeituras-se-tornou-alarmante.ghtml",
@@ -1017,7 +1029,13 @@
       "Politica"
     ],
     "summary": "Os juros futuros dispararam e todos os vértices de médio a longo prazo da curva a termo voltaram a operar na casa dos 14% em meio a notícias de que o governo do presidente Luiz Inácio Lula da Silva (PT) deve resistir a qualquer ajuste fiscal que reduza ou altere as regras de inve",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "O Globo",
+        "link": "https://oglobo.globo.com/economia/financas/ao-vivo/ibovespa-hoje-acompanhe-bolsa-e-dolar.ghtml"
+      }
+    ]
   },
   {
     "source": "Folha",
@@ -4018,25 +4036,6 @@
       {
         "source": "Valor Econômico",
         "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/03/duplicata-escritural-monkey-e-a-1a-nas-tres-escrituradoras-1.ghtml"
-      }
-    ]
-  },
-  {
-    "source": "G1 - Política",
-    "title": "ANÁLISE: PGR pode pedir investigação de ministros do STF no caso Master",
-    "link": "https://g1.globo.com/politica/blog/julia-duailibi/post/2026/12/03/pgr-pode-pedir-investigacao-de-ministros-do-stf-no-caso-master.ghtml",
-    "description": "PGR pode pedir investigação de ministros do STF no caso Master\nA Procuradoria-Geral da República tem acesso aos dados brutos do celular de Daniel Vorcaro, dono do Banco Master. É ali que estão as informações mais sensíveis sobre a relação do banqueiro com ministros do Supremo Tribunal Federal. Ainda assim, ao receber do ministro Edson Fachin os relatórios da Polícia Federal sobre o caso, a PGR pediu que ele cobrasse mais informações da polícia.\nO conteúdo do telefone é um dos elementos à disposição da procuradoria. A PF já havia produzido relatórios sobre o resort Tayayá. A oposição também acionou a PGR várias vezes, e a imprensa publicou informações sobre as relações de Vorcaro com familiares de ministros.\nNa avaliação de integrantes do meio jurídico ouvidos pelo blog, a procuradoria já tinha elementos para fazer sua própria análise e pedir autorização ao Supremo para investigar. A decisão sobre a abertura do inquérito caberia ao tribunal.\nO caminho que os relatórios percorreram ajuda a entender o impasse. Primeiro, Fachin pediu à PF que produzisse os documentos, mas impôs limites ao que os policiais poderiam fazer. A equipe elaborou uma versão e, por ordem da direção da polícia, refez o trabalho. O que chegou às mãos de Fachin foi uma espécie de “não-relatório”. O ministro o encaminhou à PGR, que devolveu a questão a ele.\nFachin pode decidir sozinho se atende ao pedido da procuradoria e volta a cobrar a PF. Também pode esperar que o plenário do Supremo retome a discussão sobre a investigação dos ministros, interrompida por um pedido de vista de Flávio Dino.\nEnquanto o material passa de uma instituição a outra, a perspectiva de uma investigação fica mais distante. E, a julgar pelo caminho que o caso percorreu até aqui, prolongar a indefinição parece ser justamente o objetivo.",
-    "published": "2026-12-03T12:39:35+00:00",
-    "themes": [
-      "Politica",
-      "XP"
-    ],
-    "summary": "PGR pode pedir investigação de ministros do STF no caso Master\nA Procuradoria-Geral da República tem acesso aos dados brutos do celular de Daniel Vorcaro, dono do Banco Master. É ali que estão as informações mais sensíveis sobre a relação do banqueiro com ministros do Supremo Tri",
-    "relevance": 5,
-    "related": [
-      {
-        "source": "O Globo",
-        "link": "https://oglobo.globo.com/politica/noticia/2026/12/03/fachin-dez-dias-para-pf-a.ghtml"
       }
     ]
   }
