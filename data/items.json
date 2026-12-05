@@ -1,5 +1,17 @@
 [
   {
+    "source": "Poder360",
+    "title": "STF tem 2 X 0 para rejeitar ação do PSD que pede 2º turno no Rio",
+    "link": "https://www.poder360.com.br/poder-justica/stf-acao-do-psd-que-pede-2o-turno-no-rio/",
+    "description": "Partido de Paes pede suspensão de decisão do TSE que levou à vitória de Ruas no 1º turno; análise segue até 15 de dezembro",
+    "published": "2026-12-05T16:19:31+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "Partido de Paes pede suspensão de decisão do TSE que levou à vitória de Ruas no 1º turno; análise segue até 15 de dezembro",
+    "relevance": 5
+  },
+  {
     "source": "Valor Econômico",
     "title": "Comboio de líder da oposição venezuelana María Corina Machado é alvo de pedradas e garrafadas",
     "link": "https://valor.globo.com/mundo/noticia/2026/12/05/comboio-de-lider-da-oposicao-venezuelana-maria-corina-machado-e-alvo-de-pedradas-e-garrafadas.ghtml",
@@ -218,7 +230,13 @@
       "Economia"
     ],
     "summary": "Em uma carta dirigida aos Congresso dos Estados Unidos sob o título \"Carta aberta ao Congresso: uma agenda bipartidária sobre IA para os primeiros 100 dias\" o cofundador da Microsoft, Bill Gates, faz um alerta contundente sobre os impactos da inteligência artificial e pede que o ",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Valor Econômico",
+        "link": "https://valor.globo.com/empresas/noticia/2026/12/05/bill-gates-alerta-congresso-americano-sobre-riscos-da-inteligncia-artificial-e-defende-regras-mais-rigorosas.ghtml"
+      }
+    ]
   },
   {
     "source": "O Globo",
@@ -3972,18 +3990,6 @@
       "Economia"
     ],
     "summary": "Notas sendo contadas.\nMarcello Casal Júnior/Agência Brasil.\nEm 2025, a proporção brasileiros que viviam na pobreza chegou ao menor nível desde 2012. Os dados são da pesquisa Síntese de Indicadores Sociais (SIS) do Instituto Brasileiro de Geografia e Estatística (IBGE), divulgada ",
-    "relevance": 5
-  },
-  {
-    "source": "G1 - Economia",
-    "title": "Quase 4 em cada 10 brasileiros com diploma trabalhavam em funções que não exigiam graduação",
-    "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/04/quase-4-em-cada-10-brasileiros-com-diploma-trabalhavam-em-funcoes-que-nao-exigiam-graduacao.ghtml",
-    "description": "Agora no g1\nPelo menos 7,5 milhões de trabalhadores com ensino superior completo exerciam no Brasil ocupações que normalmente não exigiam graduação. Eles representavam 39,4% dos trabalhadores diplomados, ante 32,5% em 2010, quando o grupo reunia 3,3 milhões de pessoas.\nOs dados fazem parte da Síntese de Indicadores Sociais (SIS), divulgada nesta sexta-feira (4) pelo Instituto Brasileiro de Geografia e Estatística (IBGE). O levantamento compara informações dos Censos Demográficos de 2010 e 2022.\n🗒️ Tem alguma sugestão de reportagem? Envie para o g1\nO IBGE chama essa situação de sobreeducação. O analista do instituto Maycon Rohen Linhares cita como exemplo uma pessoa com diploma universitário que trabalha como vendedora no comércio.\nO indicador compara a escolaridade de quem trabalha com a formação normalmente exigida para aquela ocupação. Portanto, não mostra se a pessoa atua na área em que se formou nem se utiliza no dia a dia os conhecimentos adquiridos na graduação.\nJá o número de trabalhadores com diploma em ocupações que exigiam ensino superior cresceu 70,3% no período, em ritmo menor do que o observado entre os profissionais em sobreeducação.\nPara Linhares, a diferença entre os ritmos de crescimento não permite apontar uma explicação definitiva para o avanço da sobreeducação.\n“Acho um pouco taxativo cravar o motivo, e essa relação de causalidade direta [com falta de vagas] um pouco complicada. Acho que isso merece estudos mais aprofundados.”\nRendimento médio caiu nos dois grupos\nDescontada a inflação, o rendimento médio mensal dos trabalhadores em sobreeducação caiu de R$ 5.009, em 2010, para R$ 3.828, em 2022.\nEntre aqueles que tinham ocupações que exigiam ensino superior, a média também recuou, de R$ 8.479 para R$ 7.025. A comparação retrata os grupos em cada Censo, sem acompanhar as mesmas pessoas ao longo do tempo.\nGestão e administração concentrava o maior número absoluto de trabalhadores em sobreeducação: cerca de 1,7 milhão. A tabela abaixo, porém, apresenta outro recorte: as 20 formações com as maiores proporções de trabalhadores nessa situação, entre as áreas com pelo menos 30 mil diplomados ocupados.\nO percentual indica a parcela dos trabalhadores de cada formação que estava em ocupações que não exigiam ensino superior.\nDiploma na mão, mas a ocupação não exige graduação\nArte/g1\nCom a nota do Enem, estudantes podem iniciar a graduação no Centro Universitário Integrado de Campo Mourão (PR) já em 2026, em mais de 60 cursos, e ainda obter bolsas de estudosCom a nota do Enem, estudantes podem iniciar a graduação no Centro Universitário Integrado de Campo Mourão (PR) já em 2026, em mais de 60 cursos, e ainda obter bolsas de estudos.\nDivulgação/Freepik",
-    "published": "2026-12-04T13:00:01+00:00",
-    "themes": [
-      "Economia"
-    ],
-    "summary": "Agora no g1\nPelo menos 7,5 milhões de trabalhadores com ensino superior completo exerciam no Brasil ocupações que normalmente não exigiam graduação. Eles representavam 39,4% dos trabalhadores diplomados, ante 32,5% em 2010, quando o grupo reunia 3,3 milhões de pessoas.\nOs dados f",
     "relevance": 5
   }
 ]
