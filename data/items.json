@@ -46,7 +46,13 @@
       "Politica"
     ],
     "summary": "O presidente Luiz Inácio Lula da Silva (PT) e o vice-presidente Geraldo Alckmin (PSB) participam na noite desta sexta-feira (4) de um jantar promovido pelo Grupo Prerrogativas, na capital paulista. Um dos motes dos discursos do evento é a reeleição de Lula e a “vitória do povo br",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "G1 - Política",
+        "link": "https://g1.globo.com/politica/noticia/2026/12/04/lula-alckmin-janones-prerrogativas.ghtml"
+      }
+    ]
   },
   {
     "source": "Valor Econômico",
