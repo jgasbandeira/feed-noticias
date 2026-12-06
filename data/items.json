@@ -1,5 +1,18 @@
 [
   {
+    "source": "Money Times",
+    "title": "A última Super Quarta do ano chegou: Copom, Fed e IPCA dominam a agenda da semana",
+    "link": "https://www.moneytimes.com.br/a-ultima-superquarta-do-ano-chegou-copom-fed-e-ipca-dominam-a-agenda-da-semana-jcav/",
+    "description": "A agenda econômica da próxima semana será marcada pela última Superquarta de 2026, com as decisões de política monetária do Banco Central (BC) e do Federal Reserve (Fed), além da divulgação de indicadores de inflação e atividade econômica. No Brasil, o destaque fica para a decisão do Comitê de Política Monetária (Copom), na quarta-feira (9), [&#8230;]",
+    "published": "2026-12-06T14:45:00+00:00",
+    "themes": [
+      "Economia",
+      "Politica"
+    ],
+    "summary": "A agenda econômica da próxima semana será marcada pela última Superquarta de 2026, com as decisões de política monetária do Banco Central (BC) e do Federal Reserve (Fed), além da divulgação de indicadores de inflação e atividade econômica. No Brasil, o destaque fica para a decisã",
+    "relevance": 5
+  },
+  {
     "source": "Poder360",
     "title": "Candidato à Câmara, Orleans vê apoio a Motta como traição ao eleitor",
     "link": "https://www.poder360.com.br/poder-congresso/candidato-a-camara-orleans-ve-apoio-a-motta-como-traicao-ao-eleitor/",
@@ -60,7 +73,13 @@
       "Mercado Financeiro"
     ],
     "summary": "Supremo Tribunal Federal (STF)\nAntonio Augusto/STF\nO Supremo Tribunal Federal formou maioria de votos para validar a Lei da Dosimetria, que abre caminho para reduzir as penas do ex-presidente Jair Bolsonaro e outros 454 condenados por atos golpistas. \nNeste domingo, o ministro Fl",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Poder360",
+        "link": "https://www.poder360.com.br/poder-justica/stf-forma-maioria-para-validar-lei-da-dosimetria/"
+      }
+    ]
   },
   {
     "source": "InfoMoney",
@@ -1972,6 +1991,10 @@
       {
         "source": "InfoMoney",
         "link": "https://www.infomoney.com.br/politica/lei-dosimetria-stf-voto-nunes-marques/"
+      },
+      {
+        "source": "O Globo",
+        "link": "https://oglobo.globo.com/politica/noticia/2026/12/06/saiba-quanto-pena-de-bolsonaro-pode-cair-com-julgamento-do-stf-que-formou-maioria-para-validar-lei-da-dosimetria.ghtml"
       }
     ]
   },
@@ -3827,17 +3850,5 @@
         "link": "https://oglobo.globo.com/cultura/noticia/2026/12/04/planalto-confirma-roger-waters-em-show-da-posse-de-lula.ghtml"
       }
     ]
-  },
-  {
-    "source": "O Globo",
-    "title": "Ex-dirigentes do Flamengo pedem ao MP acesso a inquérito sobre revenda de cativas no Maracanã",
-    "link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/ex-dirigentes-do-flamengo-pedem-ao-mp-acesso-a-inquerito-sobre-revenda-de-cativas-no-maracana.ghtml",
-    "description": "Ex-dirigentes do Flamengo pediram ao Ministério Público do Rio acesso ao inquérito que investiga supostas irregularidades em vendas de ingressos e superlotação do Maracanã, além da cópia integral dos documentos à disposição do órgão. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-    "published": "2026-12-04T18:27:00+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "Ex-dirigentes do Flamengo pediram ao Ministério Público do Rio acesso ao inquérito que investiga supostas irregularidades em vendas de ingressos e superlotação do Maracanã, além da cópia integral dos documentos à disposição do órgão. Matéria exclusiva para assinantes. Para ter ac",
-    "relevance": 5
   }
 ]
