@@ -1,6 +1,42 @@
 [
   {
     "source": "InfoMoney",
+    "title": "Novo pacote fiscal, Focus, PIB da Europa e outros destaques desta segunda-feira",
+    "link": "https://www.infomoney.com.br/mercados/novo-pacote-fiscal-focus-pib-europa-071222026/",
+    "description": "InfoMoney reúne as principais informações que devem movimentar os mercados nesta segunda-feira (7)\nThe post Novo pacote fiscal, Focus, PIB da Europa e outros destaques desta segunda-feira appeared first on InfoMoney.",
+    "published": "2026-12-07T08:55:59+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "InfoMoney reúne as principais informações que devem movimentar os mercados nesta segunda-feira (7)\nThe post Novo pacote fiscal, Focus, PIB da Europa e outros destaques desta segunda-feira appeared first on InfoMoney.",
+    "relevance": 5
+  },
+  {
+    "source": "O Globo",
+    "title": "Candidatos que já se declararam brancos em eleições passadas receberam R$ 433 milhões da cota racial em 2026",
+    "link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/candidatos-que-ja-se-declararam-brancos-em-eleicoes-passadas-receberam-r-433-milhoes-da-cota-racial-em-2026.ghtml",
+    "description": "Nas eleições de 2026, 1.263 candidatos que se declararam pretos ou pardos já haviam se declarado brancos em pelo menos uma disputa anterior. Juntos, eles receberam cerca de R$ 433 milhões dos fundos Eleitoral e Partidário, o equivalente a 23,8% de todo o dinheiro público destinado a candidatos negros neste ano.  Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+    "published": "2026-12-07T08:53:00+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "Nas eleições de 2026, 1.263 candidatos que se declararam pretos ou pardos já haviam se declarado brancos em pelo menos uma disputa anterior. Juntos, eles receberam cerca de R$ 433 milhões dos fundos Eleitoral e Partidário, o equivalente a 23,8% de todo o dinheiro público destinad",
+    "relevance": 5
+  },
+  {
+    "source": "Estadão",
+    "title": "Exportações devem amortecer freada no PIB em 2027, enquanto demanda interna perde força",
+    "link": "https://www.estadao.com.br/economia/exportacoes-amortecer-freada-pib-2027/",
+    "description": "",
+    "published": "2026-12-07T08:30:00+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "Exportações devem amortecer freada no PIB em 2027, enquanto demanda interna perde força",
+    "relevance": 5
+  },
+  {
+    "source": "InfoMoney",
     "title": "Dow Jones Futuro cai no início de semana marcada por decisão do Fed",
     "link": "https://www.infomoney.com.br/mercados/dow-jones-futuro-cai-no-inicio-de-semana-marcada-por-decisao-do-fed/",
     "description": "Ampla maioria dos investidores aposta em uma elevação de 0,25 ponto percentual na taxa básica de juros\nThe post Dow Jones Futuro cai no início de semana marcada por decisão do Fed appeared first on InfoMoney.",
@@ -880,6 +916,18 @@
     "relevance": 5
   },
   {
+    "source": "Financial Times",
+    "title": "Greg Brockman: OpenAI’s leader-in-waiting",
+    "link": "https://www.ft.com/content/e75dabaf-1e94-41b7-8d85-8e10d5e69cf8?syn-25a6b1a6=1",
+    "description": "The pragmatic engineer has stepped out of Sam Altman’s shadow and is tasked with bringing discipline and focus before IPO",
+    "published": "2026-12-07T05:00:15+00:00",
+    "themes": [
+      "Mercado Financeiro"
+    ],
+    "summary": "The pragmatic engineer has stepped out of Sam Altman’s shadow and is tasked with bringing discipline and focus before IPO",
+    "relevance": 5
+  },
+  {
     "source": "Valor Econômico",
     "title": "Parlamento da Tailândia abre debate de censura contra primeiro-ministro",
     "link": "https://valor.globo.com/mundo/noticia/2026/12/07/parlamento-da-tailndia-abre-debate-de-censura-contra-primeiro-ministro.ghtml",
@@ -1696,7 +1744,13 @@
       "Politica"
     ],
     "summary": "Durante transmissão ao vivo nas redes sociais, Lula elogiou ‌a experiência do futuro ministro da Fazenda, Luiz Carlos Trabuco, e defendeu mais investimentos na economia\nThe post Lula diz que governo promove ajustes no orçamento para Brasil voltar a crescer appeared first on InfoM",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Money Times",
+        "link": "https://www.moneytimes.com.br/lula-diz-que-governo-promove-ajustes-no-orcamento-para-brasil-voltar-a-crescer-fets/"
+      }
+    ]
   },
   {
     "source": "Valor Econômico",
@@ -1710,7 +1764,13 @@
       "Mercado Financeiro"
     ],
     "summary": "Aaron Schwartz/Reuters\nO presidente dos Estados Unidos, Donald Trump, criticou a política monetária do Federal Reserve (Fed) em postagem na Truth Social. Segundo ele, os juros básicos do banco central americano, atualmente na faixa de 3,75% a 4,00%, estão altos demais e devem ser",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Money Times",
+        "link": "https://www.moneytimes.com.br/trump-volta-a-atacar-fed-e-pede-corte-gigantesco-as-vesperas-de-decisao-sobre-juros-fets/"
+      }
+    ]
   },
   {
     "source": "O Globo",
@@ -1928,7 +1988,13 @@
       "Politica"
     ],
     "summary": "Legenda afirmou que a mudança enfraquece a responsabilização de pessoas envolvidas nos ataques às sedes dos Três Poderes, em Brasília\nThe post PT critica maioria no STF por validar Lei da Dosimetria appeared first on InfoMoney.",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "O Globo",
+        "link": "https://oglobo.globo.com/politica/noticia/2026/12/07/stf-manda-recado-sobre-ilegalidade-de-anistia-a-bolsonaro-ao-validar-lei-da-dosimetria.ghtml"
+      }
+    ]
   },
   {
     "source": "Valor Econômico",
@@ -3759,61 +3825,6 @@
       "Mercado Financeiro"
     ],
     "summary": "Quando João Paulo Magalhães Lins falou na Vila Belmiro na noite de quarta-feira, a bola ainda não tinha rolado. “Os atletas vão lutar muito e a gente vai sair daqui com um grande resultado”, disse o presidente do Botafogo antes da partida contra o Santos. O time perdeu por 4 a 0 ",
-    "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "Em carta a Lula, centrais sindicais defendem permanência de Marinho no Trabalho",
-    "link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/em-carta-a-lula-centrais-sindicais-defendem-permanencia-de-marinho-no-trabalho.ghtml",
-    "description": "Em carta a Lula, lideranças das centrais sindicais defenderam a permanência de Luiz Marinho à frente do Ministério do Trabalho e a continuidade de iniciativas de valorização do trabalhador Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-    "published": "2026-12-05T14:21:00+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "Em carta a Lula, lideranças das centrais sindicais defenderam a permanência de Luiz Marinho à frente do Ministério do Trabalho e a continuidade de iniciativas de valorização do trabalhador Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faç",
-    "relevance": 5,
-    "related": [
-      {
-        "source": "Poder360",
-        "link": "https://www.poder360.com.br/poder-governo/centrais-sindicais-pedem-permanencia-de-marinho-no-lula-4/"
-      }
-    ]
-  },
-  {
-    "source": "InfoMoney",
-    "title": "Cleitinho promete política de segurança mais dura que a de Bukele em Minas",
-    "link": "https://www.infomoney.com.br/politica/cleitinho-seguranca-publica-apacs-minas/",
-    "description": "Em visita a uma Apac em Divinópolis, governador eleito disse que pretende adotar medidas mais rigorosas que as de Nayib Bukele e expandir o modelo de ressocialização para todo o estado\nThe post Cleitinho promete política de segurança mais dura que a de Bukele em Minas appeared first on InfoMoney.",
-    "published": "2026-12-05T14:18:47+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "Em visita a uma Apac em Divinópolis, governador eleito disse que pretende adotar medidas mais rigorosas que as de Nayib Bukele e expandir o modelo de ressocialização para todo o estado\nThe post Cleitinho promete política de segurança mais dura que a de Bukele em Minas appeared fi",
-    "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "Jensen Huang disse 'não lembro' 138 vezes em audiência na Câmara; veja detalhes do depoimento",
-    "link": "https://oglobo.globo.com/economia/tecnologia/noticia/2026/12/05/jensen-huang-disse-nao-lembro-138-vezes-em-audiencia-na-camara-veja-detalhes-do-depoimento.ghtml",
-    "description": "Durante 11 horas na terça-feira (1), o CEO da Nvidia enfrentou questionamentos de congressistas, admitiu ter tido um caso com uma mulher que as autoridades americanas identificaram como agente da inteligência chinesa e se esquivou ou transferiu a responsabilidade quando questionado sobre outros assuntos delicados. As evidências estão na transcrição de 253 páginas do depoimento de Jensen Huang diante de duas comissões da Câmara.\nHuang disse “não sei” 122 vezes e “não me lembro” 138 vezes durante o interrogatório maratona. A frequência com que Huang afirmou não saber ou não se lembrar dos fatos pareceu irritar tanto os legisladores que um investigador de uma das comissões chegou a perguntar, em determinado momento: “Sr. Huang, o senhor tem algum distúrbio de memória?”\nTrump sinaliza que seu apoio ao CEO da Nvidia, Jensen Huang, tem limites\nCaso extraconjugal e 'vazamentos' de chips dominam depoimento do CEO da Nvidia em comissão do Senado\nUma transcrição editada do depoimento de Huang com membros da Comissão de Relações Exteriores da Câmara e da Comissão Especial sobre a China, divulgada na noite de sexta-feira (4), forneceu novos insights sobre como suas ações pessoais e decisões empresariais colocaram a Nvidia no centro de uma crise geopolítica cada vez mais profunda.\nTalvez a confissão mais surpreendente de Huang tenha sido a de que ele se encontrou com Alice Huang, a mulher ligada à inteligência chinesa, depois de ter acompanhado o presidente Donald Trump em uma viagem à China em maio. Huang foi incluído de última hora na comitiva de Trump e sentou-se ao lado do presidente e do líder chinês Xi Jinping em um jantar de Estado.\nDepois que Trump deixou o país, Alice Huang perguntou à “equipe de vendas” da Nvidia “se ela poderia vir me visitar”, disse o CEO. Alice Huang, executiva de uma empresa de data center de Cingapura chamada Megaspeed — que havia se tornado uma grande cliente da Nvidia —, foi levada ao hotel Mandarin Oriental, em Pequim, para se encontrar com Jensen Huang.\n“Fizemos uma pequena comemoração, se assim se pode dizer”, de “uma nova fase da vida dela, enquanto ela pensava em oportunidades”, disse Jensen. Ela lhe apresentou “ideias” para essas oportunidades, relacionadas “à forma como a Nvidia poderia fazer um trabalho melhor ao apresentar nossa empresa ao mercado chinês como um todo”.\nHuang, 63, disse que conheceu Alice no final de 2023, em um evento para provedores de serviços em nuvem do Sudeste Asiático. O New York Times traçou o início do relacionamento deles até o jantar ao qual ele parecia se referir, em um restaurante italiano em Cingapura.\nInitial plugin text\nEle disse aos membros da comissão da Câmara que mantinha “dois tipos de relacionamento” com Alice Huang. “Um é profissional” e o outro era um relacionamento pessoal. Esse relacionamento se tornou íntimo no segundo semestre de 2024. “Fui eu quem deu o primeiro passo”, disse ele.\nQuando questionado se havia feito algo durante suas estadias na China que as autoridades chinesas pudessem usar contra ele, Huang disse: “Tive relações sexuais com Alice em várias ocasiões. Duas vezes foram na China — uma em Xangai e outra em Pequim.”\nJensen inicialmente disse aos legisladores que Alice não tinha acesso não monitorado aos seus dispositivos. Mas, quando questionado se ele havia adormecido ou saído brevemente de uma sala em que ela estava com seu smartphone e computador, ele disse que isso de fato aconteceu, em Xangai, em 2024. Esses dispositivos continham informações não públicas relacionadas aos negócios da Nvidia, afirmou ele.\nCEO da Nvidia diz que caso com Alice Huang durou até aproximadamente o início de 2026\nNinguém na Nvidia sabia do caso, disse Jensen, e ele nunca revelou seu relacionamento com ela ao governo dos EUA, embora possuísse uma habilitação de segurança que exigisse que tais contatos fossem comunicados.\nEm meados de 2026, disse ele, cortou contato com Alice. Quando questionado sobre o motivo, ele respondeu: “Acho que foi apenas o alvoroço em torno da Megaspeed, toda a conversa sobre a investigação dela.” Ele acrescentou que Tim Teter, diretor jurídico da Nvidia, disse a ele que seria melhor para a empresa “cortar todas as interações com ela”.\nTeter conversou com membros das mesmas comissões da Câmara na quarta-feira e afirmou que não tinha conhecimento do caso, de acordo com declarações de legisladores após a audiência. E Teter disse que Huang ofereceu a Alice um cargo na área de assuntos governamentais da Nvidia, segundo os legisladores. A transcrição da entrevista de Teter ainda não foi divulgada.\nO mundo de Jensen Huang desmoronou desde aquela viagem à China com Trump. Ele renunciou no mês passado após reportagens de que havia tido casos com Alice e com outra mulher que trabalhava para ele. Ele voltou ao cargo em menos de duas semanas, após uma intervenção de Trump e de outros autoridades de seu governo.\nBill Gates alerta Congresso americano sobre riscos da inteligência artificial e defende regras mais rigorosas\nNa quinta-feira (3), Jensen foi duramente questionado em uma audiência pública de três horas realizada pela Comissão de Bancos do Senado. Esse interrogatório público marcou o início do que podem ser alguns meses difíceis para ele, já que os senadores sugeriram possíveis intimações para membros do conselho da Nvidia e outros executivos. Espera-se que Huang tenha outra reunião a portas fechadas com a Comissão de Inteligência da Câmara na próxima semana.\nO que Jensen Huang se lembra dos eventos\nA transcrição revelou diferenças nas lembranças de alguns eventos entre a reunião a portas fechadas na Câmara e a audiência pública no Senado. Huang disse aos membros da Câmara que acreditava que a Megaspeed não havia desviado os chips da Nvidia para a China, “até onde sei”. Na audiência no Senado, ele afirmou ter tomado conhecimento dos possíveis desvios da Megaspeed no início de 2025.\nHuang também disse aos membros da Câmara que não se lembrava do motivo pelo qual a Nvidia havia incluído a Megaspeed, em junho de 2025, em uma lista interna de proibição de vendas. Mas, na audiência no Senado, ele afirmou que, em determinado momento, a Nvidia acreditava que a Megaspeed não queria que a Nvidia investigasse os equipamentos em seus data centers.\nDo Bitcoin ao WhatsApp: entenda como avanço da IA traz riscos de segurança digital\nNo interrogatório de terça-feira, Huang se envolveu em uma tensa troca de palavras com os legisladores sobre até que ponto os chips da Nvidia chegaram às mãos de entidades chinesas. Foram necessárias repetidas tentativas do deputado Brian Mast, republicano da Flórida e presidente da Comissão de Relações Exteriores, para que Huang respondesse claramente se os chips da Nvidia estavam sendo contrabandeados para a China.\n“Vejo relatos sobre isso. E não estou negando”, disse Huang em determinado momento.\nHouve trocas inteiras de perguntas e respostas na sessão de terça-feira em que os legisladores da Câmara pressionaram Huang sobre seu conhecimento ou mesmo interesse pela China e seu aparato militar e de segurança. Isso gerou algumas críticas por parte dos legisladores, dada a extensão com que o chefe da Nvidia havia se pronunciado publicamente sobre questões de controle de exportação.\nRegulação econômica das big techs avança no Congresso: veja o que muda para as gigantes de tecnologia no Brasil\n“Me preocupa que o senhor não esteja familiarizado com os esforços que estão sendo feitos para roubar tecnologia, transformá-la em arma, aproveitá-la para dominar setores, e já vimos isso acontecer repetidas vezes, enquanto o senhor se pronuncia sobre questões de segurança nacional”, disse o deputado John Moolenaar, republicano por Michigan.\nHuang respondeu: “Minha perspectiva sobre a proliferação de tecnologia no que se refere à segurança nacional é bastante limitada.”",
-    "published": "2026-12-05T13:59:37+00:00",
-    "themes": [
-      "Mercado Financeiro"
-    ],
-    "summary": "Durante 11 horas na terça-feira (1), o CEO da Nvidia enfrentou questionamentos de congressistas, admitiu ter tido um caso com uma mulher que as autoridades americanas identificaram como agente da inteligência chinesa e se esquivou ou transferiu a responsabilidade quando questiona",
-    "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "Luciano Hang ameaça fechar loja da Havan em São Luís após MP pedir retirada de Estátua da Liberdade",
-    "link": "https://oglobo.globo.com/brasil/noticia/2026/12/05/luciano-hang-ameaca-fechar-loja-da-havan-em-sao-luis-apos-mp-pedir-retirada-de-estatua-da-liberdade.ghtml",
-    "description": "O empresário Luciano Hang disse que vai fechar a loja da rede Havan, da qual é dono, em São Luís (MA) caso não tenha a garantia da manutenção dos alvarás de funcionamento. A Justiça do Maranhão marcou para o próximo 28 de janeiro uma audiência no processo que questiona a instalação de uma réplica da Estátua da Liberdade no estabelecimento. A ação civil pública pede que a estrutura de 35 metros seja regularizada ou retirada, além do pagamento de R$ 500 mil por danos morais coletivos.\nEnamed 2026: Inep divulga resultados individuais nesta sexta-feira; saiba como acessar\nLeia mais: Delegada suspeita de ligação com o PCC é exonerada pelo Governo de São Paulo\nPelas redes sociais, Hang disse que o possível fechamento já foi deliberado pela diretoria.\n\"Não vamos permanecer em um lugar onde não somos bem-vindos, onde somos hostilizados e onde não existe segurança jurídica para quem investe e gera empregos\", escreveu ele no X.\nA loja foi aberta há cinco nos na capital maranhense e, segundo Hang, \"desde o início, tentaram impedir a instalação da nossa Estátua da Liberdade\". Ele afirmou que vai aguardar a decisão judicial sobre a manutenção das autorizações e, em caso de revés, iniciar os procedimentos para fechar a Havan de São Luís.\nHang criticou que magistrados coloquem \"ideologias à frente do que é certo e justo\" e citou um alegado contexto de \"autoritarismo\" e \"excesso de intervenção estatal\" na economia.\nA sessão na Justiça, que estava inicialmente prevista para novembro deste ano, foi remarcada após um pedido do Ministério Público do Maranhão (MPMA). \nA ação foi apresentada pelo Ministério Público em abril deste ano contra a Havan e o Município de São Luís. O órgão questiona a instalação da réplica da Estátua da Liberdade, localizada na Avenida Daniel de La Touche, sob o argumento de que a estrutura funciona como um engenho publicitário de grandes proporções e não possui o licenciamento específico exigido pela legislação municipal.\nMaxakali: PF faz operação para apurar incêndios que destruíram 65% de Território Indígena em MG\nNa ação, o MPMA solicita que a empresa dê início ao processo de licenciamento da estrutura em até 30 dias úteis e que a prefeitura conclua a análise do pedido em até 90 dias. Caso a autorização seja negada ou as exigências legais não sejam cumpridas, o órgão pede que a estátua seja retirada. Também requer que a empresa e o município sejam condenados ao pagamento de, no mínimo, R$ 500 mil por danos morais coletivos, com destinação dos recursos ao Fundo de Defesa de Direitos Difusos.\nO encontro terá caráter de saneamento do processo. Nessa etapa, a Justiça organiza, em conjunto com as partes, os pontos que ainda precisam ser esclarecidos e define quais provas poderão ser produzidas. Caso não haja acordo, o processo seguirá para as próximas etapas. A audiência não representa um julgamento sobre a permanência ou a retirada da estátua.\nEntenda a disputa\nA investigação começou em agosto de 2021, após uma representação do Coletivo #AquiNão. Um parecer técnico elaborado pelo Departamento de Arquitetura e Urbanismo da Universidade Estadual do Maranhão (Uema), em dezembro daquele ano, classificou a estrutura como um totem publicitário extraordinário, por funcionar como símbolo comercial da loja. Segundo o Ministério Público, a instalação dependeria de autorização.\nA Promotoria também aponta que a Havan foi notificada três vezes pela Blitz Urbana desde 2023 e recebeu um auto de infração em 2025, sem que a situação fosse regularizada. O município também é réu na ação, sob a acusação de omissão na fiscalização.\nEm sua defesa, a Havan argumentou que a estátua integra a identidade visual da rede, está instalada em propriedade privada e não provoca poluição visual. A empresa também sustentou que o empreendimento possui alvará de construção válido.\nInitial plugin text",
-    "published": "2026-12-05T13:48:57+00:00",
-    "themes": [
-      "Economia",
-      "Politica"
-    ],
-    "summary": "O empresário Luciano Hang disse que vai fechar a loja da rede Havan, da qual é dono, em São Luís (MA) caso não tenha a garantia da manutenção dos alvarás de funcionamento. A Justiça do Maranhão marcou para o próximo 28 de janeiro uma audiência no processo que questiona a instalaç",
     "relevance": 5
   }
 ]
