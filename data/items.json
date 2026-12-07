@@ -1,5 +1,18 @@
 [
   {
+    "source": "Valor Econômico",
+    "title": "Parlamento da Tailândia abre debate de censura contra primeiro-ministro",
+    "link": "https://valor.globo.com/mundo/noticia/2026/12/07/parlamento-da-tailndia-abre-debate-de-censura-contra-primeiro-ministro.ghtml",
+    "description": "O Parlamento da Tailândia iniciou nesta segunda-feira (7) um debate sobre uma moção de censura contra o governo do primeiro-ministro Anutin Charnvirakul, que inclui questionamentos à conduta de 18 integrantes do gabinete, entre eles o próprio premiê e os ministros das Finanças e do Comércio.\n\nA discussão está prevista para se estender até quinta-feira (10), com a votação individual dos ministros marcada para sexta-feira (11). Na Tailândia, esse tipo de moção só pode ser apresentado uma vez por ano.\n\nEntre os principais pontos levantados pela oposição estão suspeitas de manipulação das eleições para o Senado realizadas em 2024 e de interferência política no processo de escolha dos integrantes da Casa. Os parlamentares oposicionistas também acusam o governo de corrupção, favorecimento político e abuso de poder, incluindo supostas transferências de funcionários públicos motivadas por interesses particulares. O governo de Anutin rejeita todas as acusações.\n\nA oposição também pretende questionar a condução da economia, com foco no aumento do custo de vida e nas medidas de estímulo adotadas pelo governo.\n\nA expectativa é que Anutin e seus ministros sobrevivam à votação, uma vez que a coalizão governista dispõe de maioria expressiva na Câmara baixa. São 293 cadeiras de um total de 499, enquanto os partidos de oposição ocupam as outras 206.\n\nCaso o primeiro-ministro seja derrotado, todo o gabinete deverá renunciar, e a Câmara terá de escolher um novo chefe de governo entre os nomes indicados pelos partidos antes das eleições gerais previstas para fevereiro. Se a moção for aprovada contra um ministro específico, apenas o integrante atingido pela votação terá de deixar o cargo.",
+    "published": "2026-12-07T04:25:32+00:00",
+    "themes": [
+      "Economia",
+      "Politica"
+    ],
+    "summary": "O Parlamento da Tailândia iniciou nesta segunda-feira (7) um debate sobre uma moção de censura contra o governo do primeiro-ministro Anutin Charnvirakul, que inclui questionamentos à conduta de 18 integrantes do gabinete, entre eles o próprio premiê e os ministros das Finanças e ",
+    "relevance": 5
+  },
+  {
     "source": "O Globo",
     "title": "Piloto que sobrevoou Cuba lançando panfletos está desaparecido após sumiço de avião",
     "link": "https://oglobo.globo.com/mundo/noticia/2026/12/07/piloto-que-sobrevoou-cuba-lancando-panfletos-esta-desaparecido-apos-sumico-de-aviao.ghtml",
@@ -3805,18 +3818,6 @@
       "Mercado Financeiro"
     ],
     "summary": "Um caça F-16 dos EUA caiu na região do Estreito de Ormuz, palco do conflito, hoje em banho-maria, entre Irã, EUA e Israel, em um incidente que teria sido causado pelos sistemas de defesa aérea de Teerã. De acordo com o presidente Donald Trump, o piloto foi resgatado e está bem e ",
-    "relevance": 5
-  },
-  {
-    "source": "Estadão",
-    "title": "O sucesso do futuro ministro da Fazenda exigirá total autonomia para decisões politicamente difíceis",
-    "link": "https://www.estadao.com.br/economia/jose-marcio-camargo/o-sucesso-do-futuro-ministro-da-fazenda-exigira-total-autonomia-para-decisoes-politicamente-dificeis/",
-    "description": "",
-    "published": "2026-12-05T01:00:00+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "O sucesso do futuro ministro da Fazenda exigirá total autonomia para decisões politicamente difíceis",
     "relevance": 5
   }
 ]
