@@ -1,5 +1,121 @@
 [
   {
+    "source": "Estadão",
+    "title": "Governo quer alta real do gasto até 1,5% ao ano com PEC e projeto do ajuste fiscal; veja medidas",
+    "link": "https://www.estadao.com.br/economia/governo-quer-alta-real-do-gasto-ate-15-ao-ano-com-pec-e-projeto-do-ajuste-fiscal-veja-medidas/",
+    "description": "",
+    "published": "2026-12-07T13:51:03+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "Governo quer alta real do gasto até 1,5% ao ano com PEC e projeto do ajuste fiscal; veja medidas",
+    "relevance": 5
+  },
+  {
+    "source": "Valor Econômico",
+    "title": "Managefy paga prestadores PJ sem expor valores individuais",
+    "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/07/managefy-paga-prestadores-pj-sem-expor-valores-individuais-1.ghtml",
+    "description": "Na folha regida pela Consolidação das Leis do Trabalho (CLT), o banco processa um pagamento de folha e o detalhe fica no sistema de folha. A Managefy aplica o mesmo padrão à folha dos prestadores pessoa jurídica (PJ), como plataforma de gestão de PJ. A partir do plano Business, a Managefy paga cada prestador com a nota validada, pelo Repasse com Sigilo da Managefy. Nesse repasse, o extrato e o contas a pagar da empresa veem só o total da folha. A Managefy atende empresas a partir de 25 prestadores PJ.\nFora desse padrão, o valor de cada prestador vira nota fiscal, lançamento no contas a pagar e linha de extrato. Quem acessa o financeiro passa a enxergar quanto cada um recebe, inclusive o valor dos executivos contratados como pessoa jurídica. A dúvida sobre \"quem vê quanto cada prestador recebe\" chega ao Financeiro e aos recursos humanos. As duas áreas procuram como pagar prestadores PJ sem expor os valores individuais. Restringir o acesso a uma planilha depende de alguém lembrar. Na Managefy, o sigilo de remuneração (também chamado de sigilo de valores) na folha dos prestadores depende do caminho que o pagamento percorre.\nA Managefy resolve a questão na arquitetura do pagamento de PJ. No Repasse com Sigilo da Managefy, o valor de cada prestador não entra no contas a pagar nem no sistema de gestão empresarial (ERP) operacional. A partir do Business, a Managefy entrega ao ERP o lançamento agregado da folha; no Pro, a integração com o ERP é por valor adicional. O valor de cada prestador fica na plataforma da Managefy, visível só para quem tem perfil para isso. A contabilidade e o fiscal recebem o analítico por fornecedor, como na folha CLT. Antes do repasse, a Managefy lê cada nota fiscal contra a folha. No Repasse com Sigilo da Managefy, o valor pago a cada prestador bate exatamente com o valor da folha.\nA controladoria pergunta, em seguida, onde fica o dinheiro entre o aporte da empresa e o repasse. A empresa faz um aporte por ciclo, com Nota de Débito própria, separada da mensalidade da Managefy. Até o repasse, o dinheiro da folha fica numa conta separada do caixa da Managefy e não é dela. A Managefy paga cada prestador e registra cada repasse, com comprovante por prestador. O total que aparece no extrato da empresa é consequência desse desenho.\nDiferente de uma carteira digital ou de um marketplace de pagamento, a Managefy é plataforma de gestão de PJ com sigilo de remuneração. O controle de acesso completa o desenho. Na Folha PJ da Managefy, em todos os planos, cada perfil vê só os valores que pode ver. O gestor confirma a entrega pelo e-mail, sem conta na plataforma e sem acesso à folha. O prestador vê só o próprio extrato. Na gestão de PJ em matriz e filiais pela Managefy, os perfis de aprovação valem em todas as empresas do grupo.\nNo plano Pro, a mesma Folha PJ da Managefy funciona sem o repasse pela Managefy. A Folha PJ da Managefy entrega o fechamento conferido e gera o arquivo CSV e a remessa bancária. A remessa segue o padrão do Centro Nacional de Automação Bancária (CNAB). Com a remessa da Managefy, a empresa consegue pagar os prestadores por remessa bancária, pelos próprios canais. A integração com outros sistemas é por valor adicional. Nesse caminho, o valor de cada prestador passa pelo banco da empresa.\nClientes da Managefy relatam o ciclo da folha PJ, da abertura ao pagamento, caindo de cerca de 15 para 2 dias com o Repasse com Sigilo da Managefy. Entre os resultados de clientes da Managefy, uma empresa de marketing e eventos passa de 42 para mais de 100 prestadores com o mesmo time. A folha dessa empresa é paga pelo Repasse com Sigilo da Managefy. A Managefy acompanha o ciclo de vida do prestador PJ inteiro, da contratação ao encerramento do contrato.\nCom o Repasse com Sigilo da Managefy, a folha dos prestadores ganha o nível de sigilo e de segurança da folha CLT. \"O valor de cada prestador é tão sensível quanto o salário de um empregado. Quem só precisa ver o total da folha não deveria ver mais do que isso\", afirma Fábio Rodrigues, fundador da Managefy. A empresa que mantém os dois regimes fecha as duas folhas no mesmo mês, cada uma com a própria rotina. No extrato do banco aparece um total, e o detalhe fica na Managefy, com quem tem perfil para vê-lo. O tratamento contábil e fiscal de cada operação cabe à assessoria de cada empresa, que a Managefy não substitui.",
+    "published": "2026-12-07T13:49:59+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "Na folha regida pela Consolidação das Leis do Trabalho (CLT), o banco processa um pagamento de folha e o detalhe fica no sistema de folha. A Managefy aplica o mesmo padrão à folha dos prestadores pessoa jurídica (PJ), como plataforma de gestão de PJ. A partir do plano Business, a",
+    "relevance": 5,
+    "related": [
+      {
+        "source": "O Globo",
+        "link": "https://oglobo.globo.com/patrocinado/dino/noticia/2026/12/07/managefy-paga-prestadores-pj-sem-expor-valores-individuais-1.ghtml"
+      }
+    ]
+  },
+  {
+    "source": "Money Times",
+    "title": "Vale (VALE3), Kepler Weber (KEPL3) e GPA (PCAR3): veja os destaques corporativos desta segunda-feira (7)",
+    "link": "https://www.moneytimes.com.br/vale-vale3-kepler-weber-kepl3-e-gpa-pcar3-veja-os-destaques-corporativos-desta-segunda-feira-7-igdl/",
+    "description": "O plano de expansão da RD Saúde (RADL3) em 2027, a renúncia de um membro do conselho de administração da Vale (VALE3) e o avanço da oferta pública de aquisição (OPA) de ações da Kepler Weber (KEPL3) são alguns dos destaques corporativos desta segunda-feira (7). Confira os assuntos que movimentam o mercado e estão no [&#8230;]",
+    "published": "2026-12-07T13:49:29+00:00",
+    "themes": [
+      "Mercado Financeiro"
+    ],
+    "summary": "O plano de expansão da RD Saúde (RADL3) em 2027, a renúncia de um membro do conselho de administração da Vale (VALE3) e o avanço da oferta pública de aquisição (OPA) de ações da Kepler Weber (KEPL3) são alguns dos destaques corporativos desta segunda-feira (7). Confira os assunto",
+    "relevance": 5
+  },
+  {
+    "source": "Valor Econômico",
+    "title": "Receitas de empresas de defesa da China voltam a crescer após ofensiva anticorrupção",
+    "link": "https://valor.globo.com/mundo/noticia/2026/12/07/receitas-de-empresas-de-defesa-da-china-voltam-a-crescer-aps-ofensiva-anticorrupo.ghtml",
+    "description": "As receitas das maiores empresas de defesa da China estão se recuperando dos efeitos dos expurgos anticorrupção que haviam desacelerado a aquisição de armamentos, um sinal de que a modernização militar continua em ritmo acelerado, segundo um estudo do Instituto Internacional de Pesquisa da Paz de Estocolmo (Sipri).\nLeia também:\nChina dispara arma a partir de satélite em teste espacial inédito e alarma EUA\nQueda do chefe político de Xangai expõe magnitude do expurgo de Xi\n\n“As aquisições e entregas de equipamentos militares estão se recuperando após atrasos temporários e revisões de contratos em meio a investigações em andamento sobre alegações de corrupção no Exército de Libertação Popular e na própria indústria de armamentos”, observa o relatório.\n\nO instituto registrou um aumento de 3,2%, para US$ 98 bilhões, nas receitas combinadas das oito empresas chinesas ligadas ao Estado que figuram em seu ranking das 100 maiores empresas de defesa em 2025.\n\nO aumento ocorre após uma queda de 10% em 2024 — um recuo registrado apesar de três décadas de crescimento dos orçamentos de defesa e de uma crescente rivalidade estratégica com os Estados Unidos, em meio a acirradas disputas regionais envolvendo Taiwan e o Mar do Sul da China.\n\nO Ministério da Defesa da China não respondeu imediatamente a um pedido de comentário.\n\nA recuperação, porém, continua irregular e é muito inferior aos aumentos registrados em outros países, incluindo Japão e Coreia do Sul, em meio às guerras na Ucrânia e no Oriente Médio e às crescentes tensões regionais, mostrou a pesquisa.\n\nO relatório, acompanhado de perto por analistas de segurança e adidos militares, oferece uma rara perspectiva sobre o impacto dos expurgos em curso na cúpula militar chinesa e sobre as questões relativas à prontidão da China para o combate.\n\nAlém disso, ele é divulgado no momento em que a maior feira aeronáutica da China começa nesta segunda-feira (7) em Zhuhai — um evento bienal no qual se espera que Pequim demonstre seus avanços tecnológicos aos rivais, enquanto fabricantes de equipamentos de defesa buscam estimular as exportações.\nUm tanque de guerra VT4B em exposição no pavilhão da NORINCO na Feira Internacional de Aviação e Aeroespacial da China\nMaxim Shemetov/Reuters\n\nEmbora a AVIC, maior fabricante de armamentos da China e principal produtora de aeronaves de combate do país, e a gigante da construção naval militar CSSC tenham registrado aumentos expressivos, o Sipri observou ainda que a fabricante de motores de aeronaves militares AECC foi a única entre as principais empresas chinesas a registrar uma queda.\n\n“A empresa informou que os persistentes atrasos nas entregas e a instabilidade da demanda militar contribuíram para uma queda de 3,4% em suas receitas com armamentos, para US$ 6,1 bilhões”, afirma o estudo.\n\nA AVIC produz o caça furtivo J-35, enquanto a CSSC concluiu a construção do primeiro porta-aviões projetado e construído pela própria China, o Fujian, que entrou em serviço em novembro de 2025.\n\nO Sipri afirmou que a embarcação representou um “avanço significativo nas capacidades de produção naval da CSSC”. Um quarto porta-aviões, que alguns analistas estrangeiros acreditam que será o primeiro do país com propulsão nuclear, estaria em construção.\n\nO pesquisador do Sipri Xiao Liang disse à Reuters que a maioria das grandes empresas chinesas de defesa havia concluído as mudanças em suas estruturas de gestão relacionadas à corrupção e conseguiu desenvolver sistemas avançados, como o J-35 e o porta-aviões, que constituíam as principais prioridades do Exército de Libertação Popular (ELP).\n\nA Força de Foguetes do ELP, no entanto, foi particularmente afetada pela ofensiva anticorrupção, e o desenvolvimento de alguns sistemas avançados de mísseis ainda pode sofrer atrasos, afirmou.\n\n“Mas acho que haverá uma continuidade do crescimento, provavelmente no curto prazo”, disse Liang, observando que as reformas em curso no sistema de aquisições militares podem gerar mais concorrência e reduzir as receitas.\n\nO ELP continua sendo, de longe, o maior cliente e a prioridade das empresas chinesas, com as exportações de defesa da China relativamente estáveis, representando 5,6% das exportações mundiais de armamentos nos últimos cinco anos — um mercado dominado pelos Estados Unidos.\n\nO crescimento das empresas chinesas “provavelmente não será tão expressivo quanto o observado nas empresas europeias ou mesmo nas japonesas ou sul-coreanas, porque o ELP ainda é o principal cliente da indústria”, disse Liang.\n\nO Paquistão absorve mais de 60% das exportações chinesas de armamentos, incluindo caças, drones e armamentos terrestres, mas analistas observam que a China está gradualmente buscando novos clientes na África, no Oriente Médio e na Ásia.\n\nSua ampla variedade de drones e armamentos de defesa aérea tem potencial de exportação e provavelmente terá destaque na exposição em Zhuhai, disseram outros analistas.\n\nUma mulher passa por maquetes de versões especiais da aeronave C909 da COMAC no estande da empresa na Feira Internacional de Aviação e Aeroespacial da China\nMaxim Shemetov/Reuters",
+    "published": "2026-12-07T13:48:37+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "As receitas das maiores empresas de defesa da China estão se recuperando dos efeitos dos expurgos anticorrupção que haviam desacelerado a aquisição de armamentos, um sinal de que a modernização militar continua em ritmo acelerado, segundo um estudo do Instituto Internacional de P",
+    "relevance": 5
+  },
+  {
+    "source": "Money Times",
+    "title": "Felipe Salto vem aí? Nome deve integrar equipe de transição de Trabuco na Fazenda, diz fonte",
+    "link": "https://www.moneytimes.com.br/felipe-salto-integrara-equipe-de-transicao-de-trabuco-na-fazenda-diz-fonte/",
+    "description": "O economista Felipe Salto deve integrar a equipe de transição que Luiz Carlos Trabuco está montando para o Ministério da Fazenda, disse à Reuters uma fonte com conhecimento direto das tratativas nesta segunda-feira. Salto, atual economista-chefe e sócio da Warren Investimentos, foi diretor-executivo da Instituição Fiscal Independente (IFI) do Senado, tendo sido assessor econômico do [&#8230;]",
+    "published": "2026-12-07T13:47:13+00:00",
+    "themes": [
+      "Economia",
+      "Politica"
+    ],
+    "summary": "O economista Felipe Salto deve integrar a equipe de transição que Luiz Carlos Trabuco está montando para o Ministério da Fazenda, disse à Reuters uma fonte com conhecimento direto das tratativas nesta segunda-feira. Salto, atual economista-chefe e sócio da Warren Investimentos, f",
+    "relevance": 5
+  },
+  {
+    "source": "NeoFeed",
+    "title": "Na reforma tributária, o medo muda de endereço",
+    "link": "https://neofeed.com.br/economia/na-reforma-tributaria-o-medo-muda-de-endereco/",
+    "description": "A menos de um mês do início da fase de transição da reforma tributária, em 1º de janeiro de 2027, empresas brasileiras seguem preocupadas e, em muitos casos, ainda perdidas sobre os impactos do novo modelo. Mas a natureza dessa preocupação varia conforme o grau de preparação de cada organização. É o que mostra estudo [&#8230;]\nO post Na reforma tributária, o medo muda de endereço apareceu primeiro em NeoFeed.",
+    "published": "2026-12-07T13:45:39+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "A menos de um mês do início da fase de transição da reforma tributária, em 1º de janeiro de 2027, empresas brasileiras seguem preocupadas e, em muitos casos, ainda perdidas sobre os impactos do novo modelo. Mas a natureza dessa preocupação varia conforme o grau de preparação de c",
+    "relevance": 5
+  },
+  {
+    "source": "Valor Econômico",
+    "title": "Primeiro fundo brasileiro de minerais críticos capta R$ 400 mi e mira R$ 1 bi",
+    "link": "https://valor.globo.com/financas/noticia/2026/12/07/primeiro-fundo-brasileiro-de-minerais-criticos-capta-r-400-mi-e-mira-r-1-bi.ghtml",
+    "description": "A Régia Capital, a BB Asset e a Ore Investments concluíram a captação inicial de R$ 400 milhões do primeiro fundo brasileiro dedicado a minerais críticos. Com BNDESPar e Vale como investidores-âncora, o fundo tem como meta captar R$ 1 bilhão e já conta com cerca de 400 oportunidades de investimento mapeadas.\n Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+    "published": "2026-12-07T13:45:01+00:00",
+    "themes": [
+      "Mercado Financeiro",
+      "Asset"
+    ],
+    "summary": "A Régia Capital, a BB Asset e a Ore Investments concluíram a captação inicial de R$ 400 milhões do primeiro fundo brasileiro dedicado a minerais críticos. Com BNDESPar e Vale como investidores-âncora, o fundo tem como meta captar R$ 1 bilhão e já conta com cerca de 400 oportunida",
+    "relevance": 5
+  },
+  {
+    "source": "O Globo",
+    "title": "Torcedor-estátua do Congo, estrela na Copa do Mundo, é agredido no país por torcedores do próprio time",
+    "link": "https://oglobo.globo.com/esportes/noticia/2026/12/07/torcedor-estatua-do-congo-estrela-na-copa-do-mundo-e-agredido-no-pais-por-torcedores-do-proprio-time.ghtml",
+    "description": "Michel Kuka Mboladinga, conhecido mundialmente como Lumumba VEA, ícone na Copa do Mundo,  foi agredido por torcedores do AS Vita Club, seu próprio time, em Kinshasa, na República Democrática do Congo. O episódio aconteceu durante o fim de semana, nas proximidades do estádio, após a partida entre Vita Club e UFA-Simba, que terminou empatada em 1 a 1.\nVeja: Arias provoca Carol Portaluppi, filha de Renato Gaúcho, após título do Palmeiras: 'Volte sempre, Carol'\nFlamengo x Palmeiras na Supercopa: data, local, horário e o que já se sabe\nInitial plugin text\nDe acordo com o La Gazzetta dello Sport, alguns torcedores acusaram Mboladinga de ter se afastado de suas raízes após conquistar fama internacional. Parte da torcida teria demonstrado insatisfação com a notoriedade alcançada pelo congolês, que começou a ficar conhecido justamente nas arquibancadas do clube.\nApós a agressão, Mboladinga recebeu atendimento médico no local e passou a noite no hospital, onde realizou exames complementares que descartaram ferimentos graves.\nQuem é Lumumba VEA?\nMichel Kuka Mboladinga ganhou fama por permanecer imóvel nas arquibancadas durante as partidas, com o braço levantado, reproduzindo a postura da estátua de Patrice Lumumba, líder da independência do Congo. A homenagem transformou o torcedor em símbolo de apoio à seleção congolesa e em referência à memória histórica e à identidade nacional do país.\nO torcedor da República Democrática do Congo Michel Kuka Mboladinga presta homenagem ao ex-primeiro-ministro congolês Patrice Lumumba ao permanecer imóvel antes da partida contra a Colômbia, pelo Grupo K da Copa do Mundo de 2026, no Estádio de Guadalajara, em Zapopan, em 23 de junho de 2026.\nUlises RUIZ / AFP\nA projeção internacional veio durante a Copa Africana de Nações, disputada no Marrocos, em janeiro de 2025, quando sua performance chamou a atenção de torcedores e veículos de comunicação de diferentes países. Com roupas coloridas e a postura imóvel durante os jogos, Lumumba VEA passou a ser reconhecido como uma espécie de \"estátua viva\" nas arquibancadas. Neste ano, Mboladinga também esteve na Copa do Mundo, onde voltou a ganhar destaque.",
+    "published": "2026-12-07T13:42:16+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "Michel Kuka Mboladinga, conhecido mundialmente como Lumumba VEA, ícone na Copa do Mundo,  foi agredido por torcedores do AS Vita Club, seu próprio time, em Kinshasa, na República Democrática do Congo. O episódio aconteceu durante o fim de semana, nas proximidades do estádio, após",
+    "relevance": 5
+  },
+  {
+    "source": "Money Times",
+    "title": "Mercado Pago lança cartão global com saldo em sua stablecoin Meli Dólar",
+    "link": "https://www.moneytimes.com.br/mercado-pago-lanca-cartao-global-com-saldo-em-sua-stablecoin-meli-dolar-rens/",
+    "description": "O Mercado Pago, segmento financeiro do Mercado Livre, lançou nesta segunda-feira (7) um cartão global que opera com saldo na stablecoin da própria instituição, segundo comunicado. O Mercado Pago disse que o cartão visa atender consumidores que viajam ao exterior ou realizam compras internacionais. Segundo a fintech, o produto está sendo disponibilizado inicialmente apenas no [&#8230;]",
+    "published": "2026-12-07T13:40:14+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "O Mercado Pago, segmento financeiro do Mercado Livre, lançou nesta segunda-feira (7) um cartão global que opera com saldo na stablecoin da própria instituição, segundo comunicado. O Mercado Pago disse que o cartão visa atender consumidores que viajam ao exterior ou realizam compr",
+    "relevance": 5
+  },
+  {
     "source": "Valor Econômico",
     "title": "Ataques cibernéticos atingem empresas globais, desde linhas de produção até IPO",
     "link": "https://valor.globo.com/inovacao/noticia/2026/12/07/ataques-ciberneticos-atingem-empresas-globais-desde-linhas-de-producao-ate-ipo.ghtml",
@@ -438,6 +554,10 @@
       {
         "source": "Folha",
         "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-perto-da-estabilidade-com-investidores-a-espera-de-pec-do-ajuste-fiscal.shtml"
+      },
+      {
+        "source": "O Globo",
+        "link": "https://oglobo.globo.com/economia/financas/ao-vivo/ibovespa-hoje-acompanhe-bolsa-e-dolar.ghtml"
       }
     ]
   },
@@ -3870,136 +3990,6 @@
       "Politica"
     ],
     "summary": "Tropas de El Salvador, apoiadas por um cão-robô armado, invadiram uma usina de energia e o quartel-general da guarda costeira do Haiti, numa intensificação da campanha do presidente Nayib Bukele contra as gangues do país, sem estabelecer um prazo para o retorno de suas forças par",
-    "relevance": 5
-  },
-  {
-    "source": "InfoMoney",
-    "title": "PIB fraco e inflação resistente: o dilema do Banco Central para 2027",
-    "link": "https://www.infomoney.com.br/economia/economia-fraca-inflacao-cortes-selic-2027/",
-    "description": "Demanda doméstica cresce no menor ritmo desde 2021, mas choques de oferta e incertezas fiscais preocupam economistas e limitam espaço para a redução dos juros\nThe post PIB fraco e inflação resistente: o dilema do Banco Central para 2027 appeared first on InfoMoney.",
-    "published": "2026-12-06T11:56:34+00:00",
-    "themes": [
-      "Economia"
-    ],
-    "summary": "Demanda doméstica cresce no menor ritmo desde 2021, mas choques de oferta e incertezas fiscais preocupam economistas e limitam espaço para a redução dos juros\nThe post PIB fraco e inflação resistente: o dilema do Banco Central para 2027 appeared first on InfoMoney.",
-    "relevance": 5,
-    "related": [
-      {
-        "source": "Valor Econômico",
-        "link": "https://valor.globo.com/brasil/noticia/2026/12/07/mercado-eleva-previsao-de-inflacao-e-reduz-a-do-pib-em-2027-diz-focus.ghtml"
-      }
-    ]
-  },
-  {
-    "source": "Money Times",
-    "title": "PIB acende alerta de recessão no Brasil — e BC pode ter pouco espaço para cortar juros em 2027",
-    "link": "https://www.moneytimes.com.br/pib-acende-alerta-de-recessao-no-brasil-e-bc-pode-ter-pouco-espaco-para-cortar-juros-em-2027/",
-    "description": "Mais do que a fragilidade do nível de atividade observada no Produto Interno Bruto (PIB) do terceiro trimestre, a derrocada da demanda doméstica indicou um quadro preocupante para economistas e profissionais de mercado ouvidos pela Broadcast, sistema de notícias em tempo real do Grupo Estado. A retração conjunta do consumo das famílias, dos investimentos e [&#8230;]",
-    "published": "2026-12-06T11:55:53+00:00",
-    "themes": [
-      "Economia"
-    ],
-    "summary": "Mais do que a fragilidade do nível de atividade observada no Produto Interno Bruto (PIB) do terceiro trimestre, a derrocada da demanda doméstica indicou um quadro preocupante para economistas e profissionais de mercado ouvidos pela Broadcast, sistema de notícias em tempo real do ",
-    "relevance": 5
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "Meloni e Le Pen buscam estreitar laços de olho em avanços eleitorais da direita europeia",
-    "link": "https://valor.globo.com/mundo/noticia/2026/12/06/meloni-e-le-pen-buscam-estreitar-laos-de-olho-em-avanos-eleitorais-da-direita-europeia.ghtml",
-    "description": "A líder de extrema-direita francesa Marine Le Pen e a primeira-ministra italiana Giorgia Meloni se reunirão em Roma neste domingo, após anos de relações tensas, em um momento em que ambas se preparam para as eleições do próximo ano, pleitos que podem redefinir o equilíbrio político da Europa.\n\nLe Pen, que lidera as pesquisas de intenção de voto para a eleição presidencial francesa de abril, chegou a Roma para participar do Atreju, festival anual do partido de Meloni, o Irmãos da Itália (Fratelli d’Italia).\n\nSegundo uma autoridade italiana, as duas devem realizar conversas privadas antes do evento para discutir uma possível cooperação.\n\nLe Pen, que lidera o partido Reunião Nacional (RN), teceu elogios a Meloni esta semana, embora tenha reconhecido a existência de divergências políticas.\n\nLe Pen também sinalizou que buscará o apoio da Itália para adiar um acordo sobre o próximo orçamento plurianual (de sete anos) da União Europeia e para endurecer as políticas de imigração.\n\n“É natural que essa aproximação ocorra, uma vez que vários países europeus estão entrando em um novo ciclo eleitoral”, disse à Reuters Carlo Fidanza, chefe da delegação do Irmãos da Itália no Parlamento Europeu.\n\nEle mencionou a eleição realizada no mês passado na Espanha, onde o Partido Popular, de centro-direita, conquistou o maior número de cadeiras e deve formar um governo com o apoio do partido de extrema-direita Vox, e as eleições na Polônia, previstas para 2027.\n\nFidanza afirmou que uma cooperação crescente entre partidos de direita e conservadores poderia conduzir a União Europeia de volta ao “pragmatismo e ao bom senso”, após um período marcado por um “desvio ideológico e burocrático.”\n\nO partido Irmãos da Itália tem suas raízes em um grupo neofascista criado após a Segunda Guerra Mundial. No entanto, nos últimos anos, Meloni buscou se distanciar da extrema-direita, afirmando que seu partido é conservador dentro do espectro político convencional. Ela buscará um segundo mandato nas eleições gerais previstas para o próximo ano.\n\nO encontro de domingo marca um degelo significativo nas relações entre as duas líderes. As tensões se acirraram durante a crise migratória de 2023, quando Le Pen sugeriu que Meloni teria sido covarde ao permitir o desembarque de migrantes na ilha italiana de Lampedusa.\n\nAs duas também não conseguiram unir seus respectivos grupos políticos rivais no Parlamento Europeu em 2024.\n\nO partido Irmãos da Itália, de Meloni, integra o grupo Conservadores e Reformistas Europeus (ECR) e tem adotado uma estratégia de cooperação com as instituições da União Europeia para maximizar a influência da Itália em Bruxelas. Já o RN, de Le Pen, faz parte do grupo Patriotas pela Europa, de orientação mais eurocética.\n\nA Rússia continua sendo um ponto de grande divergência. Meloni tem apoiado firmemente a ajuda militar à Ucrânia e as sanções contra Moscou, enquanto Le Pen se opõe a um maior auxílio financeiro a Kiev.\n\n“Meloni e Le Pen estão longe de estarem alinhadas em algumas questões fundamentais. A mais evidente é a Ucrânia. Mas o desacordo mais imediato pode surgir em torno do novo orçamento da UE”, afirmou Lorenzo Biondi, ex-assessor da presidente da Comissão Europeia, Ursula von der Leyen, e atualmente pesquisador no instituto italiano IAI.\n\nLe Pen pretende reduzir a contribuição da França para o orçamento da UE em 60% ao longo de cinco anos, além de adiar qualquer acordo para depois das eleições presidenciais francesas.\n\nIsso poderia complicar os esforços de Meloni para preservar os fundos de coesão da UE e manter estável a contribuição da Itália, observou Biondi. “Os limites dessa amizade podem ser colocados à prova muito em breve.” O festival Atreju, realizado desde 1998, leva o nome do personagem central do livro e filme de fantasia ”História Sem Fim.”",
-    "published": "2026-12-06T11:44:54+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "A líder de extrema-direita francesa Marine Le Pen e a primeira-ministra italiana Giorgia Meloni se reunirão em Roma neste domingo, após anos de relações tensas, em um momento em que ambas se preparam para as eleições do próximo ano, pleitos que podem redefinir o equilíbrio políti",
-    "relevance": 5,
-    "related": [
-      {
-        "source": "Money Times",
-        "link": "https://www.moneytimes.com.br/meloni-e-le-pen-buscam-refazer-lacos-enquanto-direita-europeia-mira-ganhos-eleitorais-fets/"
-      }
-    ]
-  },
-  {
-    "source": "O Globo",
-    "title": "Em meio a divisão interna no PL, Flávio Bolsonaro diz que 'traíras' acabam 'morrendo pela boca'",
-    "link": "https://oglobo.globo.com/politica/noticia/2026/12/06/em-meio-a-divisao-interna-no-pl-flavio-bolsonaro-diz-que-trairas-acabam-morrendo-pela-boca.ghtml",
-    "description": "Em meio à divisão interna no PL, o senador Flávio Bolsonaro (PL-RJ) publicou um texto neste domingo dizendo que há \"traíras\" no entorno dele e questionando a decisão de políticos que se consideram \"de direita, mas não bolsonaristas\" a optarem pelo partido do seu pai, o ex-presidente Jair Bolsonaro, para se lançarem nas eleições.  \n\"Poucos, mas estão aí... e parecem peixes mesmo, acabam morrendo pela boca. A vida vai ensinar muito ainda, talvez do jeito mais doloroso\", escreveu o senador na rede X. Após ser derrotado no pleito para o presidente Luiz Inácio Lula da Silva (PT), em novembro, Flávio deixou o país e mora hoje nos Estados Unidos, de onde tem tentado influenciar os colegas de partido nas decisões sobre o comando da Câmara e Senado na próxima legislatura. \nNo post, Flávio cobrou lealdade dos seus correligionários e afirmou que a \"história é implacável\" com os políticos que \"crescem na sombra de Jair Bolsonaro\" e depois o atacam. \n\"Todos têm livre arbítrio, não são obrigados a caminharem com a gente. Mas quem se propõe a nos usar de vidraça, pois não tem couro pra aguentar a perseguição em nosso lugar, tem que ser pedra contra quem nos ataca\", postou ele, e depois questionou: \n\"'Sou de direita, mas não sou bolsonarista'. Tranquilo, mas na hora de se candidatar por que procurou o partido do Bolsonaro?\" \nOs comentários do candidato derrotado ocorrem em meio a um racha no PL entre uma ala mais bolsonarista e outra mais pragmática próxima do presidente da sigla, Valdemar Costa Neto. \nO dirigente chegou a marcar um encontro com o presidente Lula neste mês, que depois foi cancelado em razão das críticas internas. Valdemar afirmou que pretendia discutir no encontro a anistia aos condenados pelos atos golpistas de 8 de janeiro de 2023, mas parlamentares do PT e PL desconfiaram que eles iriam tratar de negociações no Congresso. \nEm posts anteriores, Flávio de Bolsonaro criticou os acenos de Valdemar a Lula e defendeu que o seu partido se mantenha em total oposição ao governo petista. O senador disse ter aconselhado o dirigente, por telefone, a não se reunir com o petista e destacou que não aceitará que o PL se torne mais um partido do Centrão.\nA última crítica direta de Flávio a Valdemar ocorreu nesta semana, quando o senador classificou como \"bobagem\" a declaração de Valdemar de que o PL \"levou um baile\" no segundo turno das eleições. \n— Eu sei que você não pode falar, porque, se você falar, vão te perseguir, vão perseguir o nosso partido. Mas, se você não pode falar das urnas, também não fala uma bobagem dessa — disse ele. No vídeo, Flávio reforçou o discurso de que as eleições presidenciais teriam sido manipuladas, sem apresentar provas das irregularidades.",
-    "published": "2026-12-06T11:31:53+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "Em meio à divisão interna no PL, o senador Flávio Bolsonaro (PL-RJ) publicou um texto neste domingo dizendo que há \"traíras\" no entorno dele e questionando a decisão de políticos que se consideram \"de direita, mas não bolsonaristas\" a optarem pelo partido do seu pai, o ex-preside",
-    "relevance": 5,
-    "related": [
-      {
-        "source": "Valor Econômico",
-        "link": "https://valor.globo.com/politica/noticia/2026/12/06/flvio-posta-texto-enigmtico-com-indiretas-traras-acabam-morrendo-pela-boca.ghtml"
-      }
-    ]
-  },
-  {
-    "source": "O Globo",
-    "title": "Acidente na BR-040: Passageiros foram lançados para fora de ônibus, e 2 ficaram presos em área de bagagens",
-    "link": "https://oglobo.globo.com/brasil/noticia/2026/12/06/acidente-na-br-040-passageiros-foram-lancados-para-fora-de-onibus-e-2-ficaram-presos-em-area-de-bagagens.ghtml",
-    "description": "Detalhes da dinâmica do capotamento de um ônibus na rodovia BR-040 em Juiz de Fora (MG) e do trabalho de resgate de vítimas, neste sábado, indicam a força do impacto do acidente. Ao menos quatro pessoas morreram e outras 23 ficaram feridas após o coletivo sair da pista, despencar de uma ribanceira e chegar a uma avenida da cidade mineira, na altura do km 791, por volta das 3h, no bairro Vale dos Lírios.\nLeia também: Moraes pede vista, e STF suspende novamente o julgamento sobre validade de modelo de escola cívico-militar\nAbrigos cobram taxas de adoção de pets de até R$ 2 mil para 'ajuda de custo', mas críticos alegam 'venda disfarçada'\nDurante o capotamento, passageiros chegaram a ser lançados para fora do ônibus, e duas pessoas ficaram presas no compartimento de bagagens do coletivo. Os bombeiros acionados para o socorro às vítimas encontraram vítimas que haviam conseguido sair do ônibus e outras que estavam caídas ao longo da local do acidente. \nSegundo o jornal mineiro O Tempo, quatro vítimas já estavam mortas e outras duas permaneciam presas no bagageiro superior interno do coletivo. Elas precisaram ser retiradas com o auxílio de equipamentos de desencarceramento.\nDe acordo com o Corpo de Bombeiros, o ônibus saiu de Niterói, no Rio de Janeiro, e estava indo em direção a São João Del Rei (MG).\nAo todo, havia 26 passageiros e o motorista no veículo. As causas do acidente ainda serão investigadas.\nAs vítimas que ficaram feridas foram socorridas pelo Samu e levados para o Hospital de Pronto Socorro (HPS) e para a Unidade de Pronto Atendimento (UPA) Norte, ambos em Juiz de Fora. Algumas das pessoas tiveram traumatismo craniano, fraturas nos braços e ferimentos na cabeça. \nO boletim de saúde mais recente indica que 13 dos 23 feridos já haviam recebido alta e que uma vítima permanecia internada em estado mais delicado, no Centro de Terapia Intensiva (CTI).\nEm nota, a Paraibuna Transportes manifestou \"profundo pesar\" pelo acidente e afirmou que está prestando \"integral assistência às vítimas e aos familiares dos passageiros, mantendo suas equipes mobilizadas para oferecer todo o suporte necessário\". A companhia prometeu colaborar com as investigações das causas do capotamento.\n\"Neste momento de dor e consternação, a Paraibuna Transportes externa suas sinceras condolências às famílias enlutadas, solidariza-se com todos os envolvidos e reafirma seu compromisso com o acolhimento e assistência às pessoas atingidas por esse lamentável acidente\", diz a nota.",
-    "published": "2026-12-06T11:27:30+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "Detalhes da dinâmica do capotamento de um ônibus na rodovia BR-040 em Juiz de Fora (MG) e do trabalho de resgate de vítimas, neste sábado, indicam a força do impacto do acidente. Ao menos quatro pessoas morreram e outras 23 ficaram feridas após o coletivo sair da pista, despencar",
-    "relevance": 5
-  },
-  {
-    "source": "InfoMoney",
-    "title": "Ações a 6 vezes o lucro: onde a Real Investor vê oportunidades para 2027",
-    "link": "https://www.infomoney.com.br/onde-investir/acoes-2027-real-investor-oportunidades-bolsa/",
-    "description": "Mesmo diante da perspectiva de baixo crescimento econômico e juros elevados, gestor destaca oito empresas com preços atrativos e explica os ajustes na carteira após as eleições\nThe post Ações a 6 vezes o lucro: onde a Real Investor vê oportunidades para 2027 appeared first on InfoMoney.",
-    "published": "2026-12-06T11:08:00+00:00",
-    "themes": [
-      "Economia",
-      "Politica",
-      "Mercado Financeiro"
-    ],
-    "summary": "Mesmo diante da perspectiva de baixo crescimento econômico e juros elevados, gestor destaca oito empresas com preços atrativos e explica os ajustes na carteira após as eleições\nThe post Ações a 6 vezes o lucro: onde a Real Investor vê oportunidades para 2027 appeared first on Inf",
-    "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "Após acenos de Cleitinho, PT de Minas decide manter oposição programática ao governo de MG",
-    "link": "https://oglobo.globo.com/politica/noticia/2026/12/06/apos-acenos-de-cleitinho-pt-de-minas-decide-manter-oposicao-programatica-ao-governo-de-mg.ghtml",
-    "description": "O diretório mineiro PT decidiu, em reunião com dirigentes e parlamentares estaduais e federais, seguir na \"oposição programática\" ao governo de Minas Gerais. O braço petista, no entanto, pregou \"diálogo constante\" com o Palácio Tiradentes na defesa dos interessas da população. A decisão vem depois de repetidos acenos de aproximação do governador eleito, Cleitinho Azevedo (Republicanos-MG), que abriu diálogo com petistas e se reuniu com o presidente Lula (PT) para distensionar a relação, de olho nas negociações da dívida bilionária do estado com a União.\nCleitinho diz que vai 'matar criminosos' e 'ressuscitar homens': 'Vou ser pior que o Bukele'\nDe indiretas a Nikolas a resposta a Valdemar, filhos de Bolsonaro entram em colisão com lideranças do PL após elições\n\"Nossas lideranças vão atuar na busca por soluções para os problemas de Minas, representando e fortalecendo o governo do presidente Lula em todos os municípios\", afirmou o diretório mineiro do PT, em nota publicada nas redes sociais.\nInitial plugin text\nA resolução com os detalhes do direcionamento político do PT-MG será publicada nesta segunda-feira.\nNas últimas semanas, Cleitinho ensaiou uma aproximação com o PT para garantir sua governabilidade no estado, mesmo depois de apoiar o senador Flávio Bolsonaro (PL) na disputa nacional. Desafiado pelo cenário fiscal de Minas, o senador também passou a defender o fim da alocação de verbas públicas para o financiamento de clubes de futebol e shows de artistas em cidades mineiras.\nDurante a campanha, Lula chegou a se descrever como a \"única chance\" de Cleitinho para \"recuperar o estado\" e disse que o senador não precisaria apoiá-lo, mas sim \"ficar quietinho\". O parlamentar, no entanto, manteve o apoio a Flávio Bolsonaro e chegou a ser visto pelo PL como um ativo para ampliar a vantagem do presidenciável na segunda votação. Após a virada de Lula no estado, contudo, o governador recém-eleito virou alvo de críticas feitas por bolsonaristas pelo baixo engajamento em atos pró-Flávio.\nDepois do segundo turno, o novo governo tentava um diálogo com o PL sobre a posição a ser adotada pela bancada do partido na Assembleia Legislativa. Na Casa, o PT demonstrava disposição para discutir uma composição, desde que as pautas propostas pela gestão de Cleitinho estivessem alinhadas com a sigla. A eventual presença do PL na base, porém, já tendia a afastar os petistas. \nPL e PT, no entanto, convergem no apoio à candidatura do deputado estadual Doorgal Andrada (PP) para o comando da Assembleia. \nCleitinho teceu uma série de elogios à deputada federal eleita Ana Elisa (PT-MG), se reuniu com Lula em Brasília e deu novo sinal de aproximação com o PT ao posar sorridente com o deputado federal eleito Pedro Rousseff, sobrinho da ex-presidente Dilma Rousseff. \nAntes disso, no início do mês, Cleitinho se reuniu com o presidente do diretório do PT em Belo Horizonte, Guima Jardim. O governador foi acompanhado pelo vice, Luís Eduardo Falcão (Republicanos), também escolhido para coordenar a transição para a nova gestão.\n— Acho que o Cleitinho está disposto ao diálogo e a conversar sobre Minas e sobre o povo mineiro. A bancada mineira deve considerar o programa que o PT apresentou para as eleições como base para isso (uma possível composição) — disse Guima ao GLOBO, na ocasião. — Ele deseja dialogar com Lula. Tenho certeza de que eles se darão super bem.",
-    "published": "2026-12-06T11:01:54+00:00",
-    "themes": [
-      "Economia",
-      "Politica"
-    ],
-    "summary": "O diretório mineiro PT decidiu, em reunião com dirigentes e parlamentares estaduais e federais, seguir na \"oposição programática\" ao governo de Minas Gerais. O braço petista, no entanto, pregou \"diálogo constante\" com o Palácio Tiradentes na defesa dos interessas da população. A ",
-    "relevance": 5
-  },
-  {
-    "source": "Financial Times",
-    "title": "A Wall Street flame-thrower learns the art of diplomacy",
-    "link": "https://www.ft.com/content/fce2a8dd-6945-4c78-804b-d2fff646dccd?syn-25a6b1a6=1",
-    "description": "Tom Lauria made a career out of blowing up deals. Now two telecom tycoons need the star bankruptcy lawyer to make them",
-    "published": "2026-12-06T11:00:07+00:00",
-    "themes": [
-      "Mercado Financeiro"
-    ],
-    "summary": "Tom Lauria made a career out of blowing up deals. Now two telecom tycoons need the star bankruptcy lawyer to make them",
-    "relevance": 5
-  },
-  {
-    "source": "InfoMoney",
-    "title": "Onde Investir 2027 reúne grandes nomes do mercado a partir de 2ª; veja a programação",
-    "link": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-evento-reune-maiores-nomes-do-mercado-veja-a-programacao/",
-    "description": "De 7 a 11 de dezembro, economistas e estrategistas de XP, ASA, JPMorgan, Citi, Monte Bravo, Mattos Filho, Bichara Advogados e Patria ajudam o investidor a montar a estratégia para o próximo ano\nThe post Onde Investir 2027 reúne grandes nomes do mercado a partir de 2ª; veja a programação appeared first on InfoMoney.",
-    "published": "2026-12-06T11:00:00+00:00",
-    "themes": [
-      "Mercado Financeiro",
-      "XP"
-    ],
-    "summary": "De 7 a 11 de dezembro, economistas e estrategistas de XP, ASA, JPMorgan, Citi, Monte Bravo, Mattos Filho, Bichara Advogados e Patria ajudam o investidor a montar a estratégia para o próximo ano\nThe post Onde Investir 2027 reúne grandes nomes do mercado a partir de 2ª; veja a prog",
     "relevance": 5
   }
 ]
