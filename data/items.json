@@ -1,5 +1,56 @@
 [
   {
+    "source": "O Globo",
+    "title": "The New York Times processa unidade de IA da SpaceX, que opera o Grok, por violação de direitos autorais",
+    "link": "https://oglobo.globo.com/economia/tecnologia/noticia/2026/12/08/the-new-york-times-processa-unidade-de-ia-da-spacex-que-opera-o-grok-por-violacao-de-direitos-autorais.ghtml",
+    "description": "O jornal The New York Times processou, na noite de segunda-feira, a divisão de inteligência artificial da SpaceX, empresa de Elon Musk. Esta é a mais recente iniciativa jurídica da companhia de mídia contra o uso não autorizado de seus artigos jornalísticos para desenvolver e disponibilizar ferramentas de inteligência artificial generativa.\nA divisão de inteligência artificial, chamada SpaceX Super Intelligence ou SpaceXSI, responde por mais da metade da receita da SpaceX e opera o assistente de inteligência artificial Grok.\n“Se as empresas de IA puderem simplesmente copiar esse trabalho gratuitamente, privando os veículos de comunicação originais de receitas tão necessárias, as organizações jornalísticas serão incapazes de realizar os enormes investimentos exigidos para criar e publicar novos artigos jornalísticos originais, expressivos e de qualidade”, afirmou o Times em sua petição judicial.\nO jornal classificou a violação de direitos autorais pela SpaceXSI como “sistemática” e afirmou que ela representa uma ameaça tanto ao próprio Times quanto ao setor de publicação de notícias de forma mais ampla.\n“Embora acreditemos no uso ético e responsável da inteligência artificial, contestamos o uso não autorizado e ilegal de conteúdo do Times pela SpaceXSI”, afirmou Graham James, porta-voz do jornal, em comunicado.\nA SpaceX não respondeu imediatamente aos pedidos de comentários.\nO Times afirmou que a SpaceXSI pode ter utilizado milhões de artigos protegidos por direitos autorais sem autorização. A ação judicial incluiu exemplos de respostas do Grok que reproduziam trechos literais de reportagens do Times. Segundo o jornal, isso indica que a empresa de tecnologia utilizou cópias de seu conteúdo obtidas por meio de coleta automatizada de dados (scraping) para desenvolver e disponibilizar seus sistemas.\nA petição afirma que a SpaceXSI tem apresentado o Grok como um substituto dos veículos tradicionais de imprensa, de uma maneira que poderia prejudicar financeiramente o Times.\nO processo, apresentado no Tribunal Distrital dos Estados Unidos para o Distrito Norte da Califórnia, contém alegações semelhantes às que o Times fez em sua ação judicial, acompanhada de perto pelo mercado, contra a OpenAI, criadora do ChatGPT, e a Microsoft, que mantém uma estreita parceria com a OpenAI.\nNesse processo, apresentado no fim de 2023, o Times tornou-se a primeira grande organização jornalística dos Estados Unidos a entrar com uma ação judicial para questionar se empresas de tecnologia violaram a legislação de direitos autorais ao utilizar milhões de artigos jornalísticos, sem qualquer remuneração, para desenvolver ferramentas de inteligência artificial generativa. Outras 11 organizações de imprensa, incluindo o Daily News e o Chicago Tribune, aderiram ao processo.\nOs autores da ação contra a OpenAI e a Microsoft concentraram seus argumentos em dois fatores para determinar se as empresas de tecnologia violaram as proteções previstas na legislação de direitos autorais para o chamado uso legítimo (fair use). Eles alegam que a tecnologia não transforma suficientemente os artigos a ponto de se enquadrar nas exceções permitidas pela lei de direitos autorais. \nTambém argumentam que as empresas de tecnologia promovem e posicionam seus chatbots como substitutos dos veículos tradicionais de imprensa, prejudicando as perspectivas de negócios do setor jornalístico.\nMicrosoft e OpenAI negaram as acusações. Em documentos apresentados à Justiça, argumentaram que suas tecnologias transformam os textos de maneira suficientemente significativa para gerar novas criações. Também sustentam que os chatbots não estão substituindo os meios de comunicação tradicionais.\nA OpenAI, por exemplo, apresentou declarações de testemunhas especializadas afirmando que o tráfego de usuários nos sites de notícias não foi prejudicado pelo ChatGPT. Em uma manifestação judicial, a empresa afirmou que “essas tecnologias colocam os fatos do mundo ao alcance de qualquer pessoa que faça uma pergunta, no formato que lhe for mais útil”.\n“Isso é progresso, e a legislação de direitos autorais não representa um obstáculo a ele”, afirmou o documento.\nO processo passou por uma extensa fase de produção e apresentação de provas (discovery), parte da qual teve seu sigilo suspenso. Entre os documentos divulgados estão comunicações internas da Microsoft nas quais executivos discutiam se o que a OpenAI estava fazendo representava o “maior roubo de trabalho da história da humanidade”. A Microsoft afirmou que essas comunicações não refletiam a posição da empresa.\nO juiz Sidney H. Stein, do Tribunal Distrital dos Estados Unidos para o Distrito Sul de Nova York, está analisando pedidos de julgamento sumário, que podem determinar se o caso será levado a julgamento. Uma decisão não deve ser proferida antes do fim do ano.\nSegundo um site que acompanha processos judiciais do setor, criado por Ed Lee, professor da Faculdade de Direito da Universidade de Santa Clara, autores, artistas, músicos e empresas de mídia já ajuizaram mais de 170 ações por violação de direitos autorais contra empresas de inteligência artificial.\nO Times fechou um acordo de licenciamento com a Amazon em 2025, por um valor não divulgado. Segundo as demonstrações financeiras trimestrais do jornal, a empresa já gastou mais de US$ 36 milhões com custos relacionados a processos judiciais envolvendo inteligência artificial generativa.",
+    "published": "2026-12-08T11:47:21+00:00",
+    "themes": [
+      "Mercado Financeiro"
+    ],
+    "summary": "O jornal The New York Times processou, na noite de segunda-feira, a divisão de inteligência artificial da SpaceX, empresa de Elon Musk. Esta é a mais recente iniciativa jurídica da companhia de mídia contra o uso não autorizado de seus artigos jornalísticos para desenvolver e dis",
+    "relevance": 5
+  },
+  {
+    "source": "InfoMoney",
+    "title": "Pacote fiscal carece de medidas estruturais e seu efeito se dilui no tempo, diz XP",
+    "link": "https://www.infomoney.com.br/economia/pacote-fiscal-carece-de-medidas-estruturais-e-seu-efeito-se-dilui-no-tempo-diz-xp/",
+    "description": "Economista Tiago Sbardelotto alerta que, com exceção da redução do limite de despesas e do corte nas emendas parlamentares, as demais medidas envolvem elevado grau de incerteza e têm efeitos que diminuem ao longo do tempo\nThe post Pacote fiscal carece de medidas estruturais e seu efeito se dilui no tempo, diz XP appeared first on InfoMoney.",
+    "published": "2026-12-08T11:46:25+00:00",
+    "themes": [
+      "Economia",
+      "XP"
+    ],
+    "summary": "Economista Tiago Sbardelotto alerta que, com exceção da redução do limite de despesas e do corte nas emendas parlamentares, as demais medidas envolvem elevado grau de incerteza e têm efeitos que diminuem ao longo do tempo\nThe post Pacote fiscal carece de medidas estruturais e seu",
+    "relevance": 5
+  },
+  {
+    "source": "InfoMoney",
+    "title": "Líder da Venezuela aposta em economia e diplomacia discreta para se manter no poder",
+    "link": "https://www.infomoney.com.br/business/global/lider-da-venezuela-aposta-em-economia-e-diplomacia-discreta-para-se-manter-no-poder/",
+    "description": "Em entrevista ao The New York Times no sábado, Rodríguez descreveu a operação americana de 3 de janeiro, na qual Maduro foi detido, como um evento transformador\nThe post Líder da Venezuela aposta em economia e diplomacia discreta para se manter no poder appeared first on InfoMoney.",
+    "published": "2026-12-08T11:44:45+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "Em entrevista ao The New York Times no sábado, Rodríguez descreveu a operação americana de 3 de janeiro, na qual Maduro foi detido, como um evento transformador\nThe post Líder da Venezuela aposta em economia e diplomacia discreta para se manter no poder appeared first on InfoMone",
+    "relevance": 5
+  },
+  {
+    "source": "G1 - Economia",
+    "title": "'Panda bonds': Brasil anuncia primeira emissão de títulos da dívida pública na China; entenda",
+    "link": "https://g1.globo.com/economia/noticia/2026/12/08/panda-bonds-brasil-anuncia-primeira-emissao-de-titulos-da-divida-publica-na-china-entenda.ghtml",
+    "description": "Nota de iuan\nThomas White / REUTERS\nO Tesouro Nacional anunciou nesta terça-feira (8) a primeira emissão de títulos da dívida pública brasileira no mercado financeiro da China. A operação prevê a captação de até 5 bilhões de iuanes, a moeda chinesa (cerca de R$ 4,27 bilhões).\nCom a operação, o governo brasileiro vai pegar dinheiro emprestado de investidores no mercado chinês, com o compromisso de devolver os recursos no futuro, acrescidos de juros.\n🗒️Tem alguma sugestão de reportagem? Mande para o g1\nA iniciativa faz parte da estratégia do governo federal de diversificar suas fontes de financiamento, reduzir a dependência do dólar nas captações externas e ampliar o acesso a investidores internacionais.\n🔎 Conhecidos como Panda Bonds, esses títulos são emitidos por governos ou empresas estrangeiras no mercado financeiro da China e negociados na moeda local.\nAgora no g1\nSegundo o Tesouro Nacional, a operação terá as seguintes características:\nValor de até 5 bilhões de iuanes;\nPrazo de vencimento de três e cinco anos;\nDefinição das condições da oferta: prevista para 10 de dezembro;\nLiquidação da operação (transferência dos recursos): prevista para 17 de dezembro.\nA emissão será coordenada pelo Bank of China, com a participação de outras quatro instituições financeiras, entre elas o HSBC e o Industrial and Commercial Bank of China (ICBC).\nDe acordo com a agência China Lianhe Credit Rating, o Brasil possui classificação de risco AAA, a nota mais alta na escala utilizada pela instituição no mercado chinês, com perspectiva estável.\nPor que o Brasil está emitindo títulos na China?\nAssim como empresas e pessoas físicas, o governo federal recorre a empréstimos para financiar suas atividades. Uma das formas de obter esses recursos é por meio da emissão de títulos públicos.\nAo buscar financiamento em diferentes países e moedas, o Tesouro Nacional procura ampliar o número de investidores dispostos a emprestar dinheiro ao Brasil e reduzir a concentração das captações externas no mercado americano.\nA operação também deve estabelecer uma referência para os juros cobrados de futuras emissões brasileiras na moeda chinesa, inclusive de empresas que pretendam captar recursos naquele mercado.\nA estratégia está prevista no Plano Anual de Financiamento (PAF) de 2026, documento que estabelece as diretrizes para a gestão da Dívida Pública Federal.\nA iniciativa ocorre meses após o Brasil realizar sua primeira emissão de títulos em euros desde 2014. Em abril, o governo captou 5 bilhões de euros (cerca de R$ 29 bilhões à época) junto a investidores internacionais.\nOs planos para a emissão dos Panda Bonds já haviam sido divulgados pela Reuters em junho, quando autoridades brasileiras preparavam uma viagem a Xangai e Pequim, liderada pelo ministro da Fazenda, Dario Durigan.\nAproximação com a China\nA estreia do Brasil no mercado chinês de títulos públicos ocorre em meio ao fortalecimento das relações econômicas entre os dois países. A China é o principal parceiro comercial brasileiro e uma importante fonte de investimentos estrangeiros.\nEm 2025, o Brasil foi o principal destino dos investimentos chineses no mundo, recebendo US$ 6,1 bilhões (cerca de R$ 30 bilhões à época) em novos projetos e negócios, segundo levantamento do Conselho Empresarial Brasil-China (CEBC).\nO montante representou 10,9% de todos os investimentos chineses realizados no exterior naquele ano, colocando o Brasil à frente de países como Estados Unidos, Indonésia e Cazaquistão.\nAlém disso, o país foi o único a permanecer entre os cinco principais destinos do capital chinês nos últimos cinco anos.\nApesar da aproximação financeira, as relações comerciais entre Brasil e China enfrentam entraves, especialmente no agronegócio, em meio aos esforços de Pequim para proteger seus produtores e reduzir a dependência de alimentos importados.\nDesde outubro, a carne bovina brasileira está sujeita a uma tarifa de 67% para entrar no mercado chinês, após o Brasil esgotar a cota anual de 1,106 milhão de toneladas de exportações sem a cobrança adicional.\nA medida preocupa os frigoríficos brasileiros, já que a China é a maior compradora da carne bovina do país. Para 2027, a cota sobe para 1,128 milhão de toneladas, mas o setor estima que o limite possa ser atingido entre março e abril.",
+    "published": "2026-12-08T11:34:28+00:00",
+    "themes": [
+      "Economia",
+      "Politica",
+      "Mercado Financeiro"
+    ],
+    "summary": "Nota de iuan\nThomas White / REUTERS\nO Tesouro Nacional anunciou nesta terça-feira (8) a primeira emissão de títulos da dívida pública brasileira no mercado financeiro da China. A operação prevê a captação de até 5 bilhões de iuanes, a moeda chinesa (cerca de R$ 4,27 bilhões).\nCom",
+    "relevance": 5
+  },
+  {
     "source": "Poder360",
     "title": "Juros e reforma tributária do Brasil são riscos à aviação, diz Iata",
     "link": "https://www.poder360.com.br/poder-economia/juros-e-reforma-tributaria-do-brasil-sao-riscos-a-aviacao-diz-iata/",
@@ -9,6 +60,18 @@
       "Economia"
     ],
     "summary": "Associação Internacional do Transporte Aéreo cita mudança nos impostos e juro brasileiro como fatores que podem prejudicar aéreas em 2027",
+    "relevance": 5
+  },
+  {
+    "source": "O Globo",
+    "title": "Liminar impede entrada em operação de mais de mil ônibus novos no Rio; entenda a polêmica na Justiça",
+    "link": "https://oglobo.globo.com/rio/noticia/2026/12/08/liminar-impede-entrada-em-operacao-de-mais-de-mil-onibus-novos-no-rio-entenda-a-polemica-na-justica.ghtml",
+    "description": "Uma disputa judicial entre os atuais consórcios que operam as linhas de ônibus da cidade e a Prefeitura do Rio travou o processo de modernização da frota, com a escolha de novos operadores para o sistema. Em agosto, o município licitou 71 linhas na Zona Oeste, mas não pôde assinar com as empresas vencedoras por força de uma liminar. Os contratos previam a entrada em operação de 1.006 ônibus mais modernos que circulariam por Campo Grande, Guaratiba, Santa Cruz e Bangu em substituição aos 604 veículos das atuais concessionárias.\n'Me sentindo em Petrópolis':  Nevoeiro cobre bairros do Rio e chama atenção de moradores\nAgentes do 22º BPM:  Corregedoria prende quatro PMs dentro do batalhão da Maré; armário sem identificação escondia drogas e munições\nA liminar suspendeu artigos de um acordo judicial assinado entre os empresários e a prefeitura em abril do ano passado, que, entre outros pontos, atualizou o valor do subsídio pago por quilômetro rodado na cidade, que passou de R$ 7,34 para R$ 8,87. Em contrapartida, a prefeitura poderia antecipar as licitações para escolher os novos operadores das linhas antes do término da atual concessão, em agosto de 2028, caso as metas de qualidade previstas no acordo não fossem atendidas, o que aconteceu na Zona Oeste.\nEm abril deste ano, os consórcios entraram na Justiça alegando desequilíbrio financeiro porque a prefeitura alterou o plano operacional de maio de 2025, reduzindo em cerca de 20,1% o número de viagens diárias na cidade. O município sustenta que as mudanças foram feitas a partir da análise de dados do novo sistema de bilhetagem eletrônica. Os estudos identificaram que em vários horários, inclusive de madrugada, os ônibus recebiam pela quilometragem, mas circulavam praticamente vazios.\nVídeo:  Moradores do Recreio relatam invasões a condomínios e furtos em áreas comuns\nFrota menor, repasse igual\nCom base nessa mudança, os empresários conseguiram impedir na Justiça que a prefeitura firmasse novos contratos (para escolher novos operadores) ou suspendesse o pagamento por quilômetro, mesmo com a redução da frota. Ou seja, eles continuaram a ganhar o mesmo valor, apesar da revisão dos itinerários. A decisão também impede que o município desconte desses repasses valores de multas por descumprimento contratual, seja pela falta de ar-condicionado, por intervalos maiores que o previsto ou falta de manutenção, por exemplo. De acordo com fontes, os consórcios teriam recebido nos últimos sete meses cerca de R$ 80 milhões a mais do que a prefeitura entende que deveriam receber.\nEm recurso julgado em 25 de novembro, a 2ª Câmara de Direito Público do TJ decidiu, por três votos a zero, manter a medida de primeira instância, apesar do parecer contrário do Ministério Público. A Promotoria defendeu os cortes feitos pelo município em caso de irregularidades no serviço.\nApós denúncia:  Esquema de manipulação de resultados de jogos de futebol envolvendo milicianos é alvo de operação\nA liminar não afeta contratos assinados anteriormente. A prefeitura já havia conseguido licitar e assinar os primeiros contratos de operação de 17 linhas da Zona Oeste com a empresa Sancetur. A nova frota, com 316 veículos, começou a operar progressivamente a partir de agosto.\nO município ainda estuda entrar com novos recursos junto ao Tribunal de Justiça (TJ) e ao Superior Tribunal de Justiça (STJ) para rever a decisão. No entanto, o desfecho do caso pode ficar para 2027, já que o Judiciário entra em recesso no dia 20.\nNova casa:  Polícia Civil propõe mudar sua sede administrativa para prédio de quase R$ 100 milhões no Porto do Rio\nEsse foi o segundo acordo entre a prefeitura e os consórcios. Em 2024, em troca do pagamento de subsídios, os empresários concordaram em antecipar o término da concessão, que venceria em 2030, para 2028.\nO porta-voz do Sindicato das Empresas de Ônibus (Rio Ônibus), Paulo Valente, sustenta que a Justiça entendeu que a prefeitura descumpriu o acordo:\nJoia sacra, com obras de Mestre Valentim:  Igreja carioca fechada há cerca de dez anos volta a receber fiéis\n— Desde 2016, as empresas começaram a ter dificuldades financeiras, agravadas com a pandemia. Isso se refletiu inclusive na oferta de ônibus. Ao cortar viagens, a prefeitura descumpriu o acordo. E há outras distorções. As novas linhas licitadas recebem integralmente pelo quilômetro percorrido. Os atuais operadores, apenas parcialmente.\nInitial plugin text",
+    "published": "2026-12-08T11:27:49+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "Uma disputa judicial entre os atuais consórcios que operam as linhas de ônibus da cidade e a Prefeitura do Rio travou o processo de modernização da frota, com a escolha de novos operadores para o sistema. Em agosto, o município licitou 71 linhas na Zona Oeste, mas não pôde assina",
     "relevance": 5
   },
   {
@@ -95,7 +158,13 @@
       "Mercado Financeiro"
     ],
     "summary": "O Pentágono elaborou uma diretiva prevendo a suspensão do apoio militar e financeiro à Ucrânia e a retirada de tropas americanas da Europa, informaram veículos de comunicação em Washington nesta terça-feira, um dia após o presidente Donald Trump ameaçar realizar os cortes, caso o",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Valor Econômico",
+        "link": "https://valor.globo.com/mundo/noticia/2026/12/08/trump-ameaa-cortar-ajuda-militar-ucrnia-em-caso-de-paralisao-do-governo.ghtml"
+      }
+    ]
   },
   {
     "source": "Valor Econômico",
@@ -349,7 +418,13 @@
       "Economia"
     ],
     "summary": "Os dois líderes vão se encontrar pela quarta vez este ano em Miami ‌na próxima semana\nThe post Superávit comercial de US$ 1,16 tri da China eleva apostas para cúpula Xi-Trump appeared first on InfoMoney.",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Folha",
+        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/exportacoes-da-china-sobem-302-e-superavit-comercial-atinge-us-116-trilhao.shtml"
+      }
+    ]
   },
   {
     "source": "InfoMoney",
@@ -1256,6 +1331,19 @@
     "relevance": 5
   },
   {
+    "source": "Folha",
+    "title": "Podcast explica as medidas da segunda fase do ajuste fiscal do governo Lula 4",
+    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/podcasts/2026/12/podcast-explica-as-medidas-da-segunda-fase-do-ajuste-fiscal-do-governo-lula-4.shtml",
+    "description": "Dario Durigan e Luiz Carlos Trabuco, atual e futuro ministro da Fazenda, apresentaram nesta segunda-feira (7) a segunda parte de um ajuste fiscal pensado para o quarto mandato de Lula (PT). O pacote prevê freios mais duros à expansão de gastos do governo e medidas de arrecadação -que totalizam R$ 100 bilhões já em 2027.\nLeia mais (12/08/2026 - 05h00)",
+    "published": "2026-12-08T08:00:00+00:00",
+    "themes": [
+      "Economia",
+      "Politica"
+    ],
+    "summary": "Dario Durigan e Luiz Carlos Trabuco, atual e futuro ministro da Fazenda, apresentaram nesta segunda-feira (7) a segunda parte de um ajuste fiscal pensado para o quarto mandato de Lula (PT). O pacote prevê freios mais duros à expansão de gastos do governo e medidas de arrecadação ",
+    "relevance": 5
+  },
+  {
     "source": "Money Times",
     "title": "Caio Megale: Pacote fiscal reforça arcabouço, mas aponta continuidade da gestão de Lula 3",
     "link": "https://www.moneytimes.com.br/caio-megale-pacote-fiscal-reforca-arcabouco-mas-aponta-continuidade-da-gestao-de-lula-3-fets/",
@@ -1887,20 +1975,6 @@
   },
   {
     "source": "O Globo",
-    "title": "Ajuste de R$ 100 bi é viável? Veja como analistas de mercado e empresários reagiram ao novo pacote fiscal do governo",
-    "link": "https://oglobo.globo.com/economia/noticia/2026/12/08/ajuste-de-r-100-bi-e-viavel-veja-como-analistas-de-mercado-e-empresarios-reagiram-ao-novo-pacote-fiscal-do-governo.ghtml",
-    "description": "O governo de Luiz Inácio Lula da Silva apresentou ontem mais uma fase do ajuste fiscal concebido após a vitória nas eleições deste ano. Agora, o foco é conter despesas, mas também estão previstas medidas de tributação, como o aumento da taxação de bancos e do agronegócio. \nFicou para depois: Novo ajuste deve empurrar tarifa zero, bets e regulação de IA para 2027\nPacote fiscal: Governo deve repetir estratégia e novas medidas devem começar a tramitar pelo Senado\nPelas estimativas do governo, as novas medidas de contenção de gastos e as novas taxações somam R$ 100,4 bilhões em 2027, sendo R$ 78,4 bilhões do lado das despesas e R$ 22 bilhões do lado das receitas, e R$ 390,9 bilhões até 2030.\nO pacote é composto de uma proposta de emenda à Constituição (PEC), um projeto de lei e um decreto. A principal medida é um gatilho se a dívida pública estiver em alta que limita o crescimento real dos gastos sujeitos ao limite do arcabouço fiscal a 1,8% ao ano e corta em 30% as despesas de custeio administrativo, exceto de saúde e educação, emendas parlamentares e os fundos partidário e eleitoral. \nBastidores: Lula barrou mudanças nos pisos de saúde e educação em pacote fiscal\nComo reagiu o mercado?\nNo mercado financeiro, o pacote foi recebido com ceticismo ontem. Após a divulgação das medidas, por volta de 15h, o Ibovespa passou a cair e ampliou as perdas na tarde desta segunda-feira após o anúncio do novo pacote fiscal, enquanto o dólar reduziu a queda, que havia chegado a 1% no início da tarde. Às 16h49, a moeda americana recuava 0,15%, a R$ 5,69, após tocar a mínima de R$ 5,63.\nNo mesmo horário, o Ibovespa, principal índice da Bolsa brasileira, caía 1,09%, aos 168.426 pontos, pressionado pelas ações de bancos como Itaú e Bradesco. O governo propôs elevar de 20% para 25% a alíquota da Contribuição Social sobre o Lucro Líquido (CSLL) do setor. \nEscala 5x2: Governo define regras para telemarketing, petroleiros e outras jornadas especiais\nAo fim do dia, o dólar fechou com recuo de 0,3% em relação à cotação de sexta-feira, cotado em R$ 5,6914, após ter alcançado R$ 5,71. Já o Ibovespa terminou a sessão em queda de 0,83%. \nCeticismo entre analistas\nA limitação do crescimento global das despesas em 1,8% é a “principal medida estrutural do pacote”, porque age para “alterar diretamente a dinâmica futura dos gastos”, disse o economista-chefe da gestora ARX Investimentos, Gabriel Leal de Barros, numa primeira avaliação do que foi anunciado nesta segunda-feira para equipe econômica.\nEnquanto governo discute novo pacote fiscal... PT apresenta proposta paralela com mudanças em meta do BC e investimentos fora da regra fiscal\nJá as demais medidas foram encaradas com certo ceticismo por Barros. Em bora parte delas, as estimativas de impacto financeiro, seja em termos de moderação de despesas seja em termos de ampliação de receitas, disse o economista, em mensagem enviada ao GLOBO:\n— Algumas medidas partem do diagnóstico correto, mas revelam ganho fiscal elevado diante da falta de instrumentos e detalhes suficientes que ampliem a capacidade de entrega e credibilidade na execução por parte do governo.\nO pacote não retira a incerteza em relação às condições de essa regra geral ser cumprida, avaliou Alessandra Ribeiro, sócia e diretora de Macroeconomia da Tendências Consultoria.\nSelo de bom pagador: Meta de Trabuco é conquistar 'investment grade' até 2030. O que falta ao Brasil para isso?\n— Ok, é um limite, uma camisa de força, mas como vamos controlar a dinâmica dos benefícios previdenciários, como o BPC? — questionou a economista.\nO questionamento parte do diagnóstico de boa parte dos especialistas em contas públicas: o desequilíbrio entre despesas e receitas é estrutural porque as primeiras crescem num ritmo superior ao avanço tanto das segundas quanto do crescimento econômico como um todo.\nPor isso, conforme esse diagnóstico, o ajuste precisa passar por mudanças nas regras de crescimento de despesas obrigatórias, como a Previdência, e os investimentos mínimos em saúde e educação. Segundo Alessandra, como o pacote não trata disso, “fica uma dúvida”:\nPestana: pacote fiscal é crucial para consolidar reação positiva do mercado a Trabuco\n— Fica meio aberto. Um limite para as despesas obrigatórias vai ser regulamentado depois? Vão trazer isso para discussão? Parece que ficam faltando as cenas dos próximos capítulos.\nIndustriais ficam insatisfeitos\nAs federações das indústrias do Rio de Janeiro de de Minas Gerais divulgaram notas nas quais reconheceram a iniciativa do governo de buscar o ajuste das contas públicas, mas criticaram o fato de as medidas virem acompanhadas de aumento de impostos. \nEm comunicado, a Federação das Indústrias do Rio de Janeiro (Firjan) observou que o novo pacote fiscal “aprimora regras de controle orçamentário”, mas criticou o que chamou de “insistência” do governo em promover ajuste de contas públicas via aumento de impostos.\nPara a entidade, a proposta “entrega alívio limitado às contas públicas e não enfrenta o crescimento automático das despesas obrigatórias, condição indispensável para estabilizar a dívida e permitir a queda duradoura dos juros”.\nO texto aponta entre destaques positivos da PEC a limitação do crescimento real das despesas a até 1,8% e a proibição de novas vinculações e pisos de gastos até 2030, além do gatilho com cortes em emendas parlamentares ao Orçamento e nos fundos políticos e eleitoral em caso de aumento da dívida, mas ainda assim considera os ganhos estimados insuficientes.\nIsolamento: Chegada de Trabuco ao Ministério da Fazenda abre espaço para reaproximar Galípolo e Lula\n“O ganho fiscal efetivo fica aquém dos R$ 161,2 bilhões anunciados para 2027. Parte relevante do pacote apenas contabiliza medidas já aprovadas em lei complementar, apoia-se em receitas incertas com combate a fraudes e acordos de precatórios ou promove realocações entre fundos já existentes”, diz a nota da Firjan, que também critica a proposta de constituição de um fundo para reverter parte do ganho fiscal em investimentos do governo. “O impacto sobre o resultado primário perde ainda mais força ao destinar metade da economia obtida para um fundo de natureza privada, fora do orçamento tradicional, e reservar espaço para novos compromissos de governo.”\nEm nome dos industrias do Rio, a Firjan argumenta que “restringir a compensação cruzada de créditos tributários retém capital de giro das empresas, enquanto o corte de incentivos fiscais por ato unilateral do Executivo traz insegurança jurídica para investimentos em curso” e prevê que o aumento da tributação de bancos terminará encarecendo ainda mais o crédito para as empresas e o financiamento de projetos de infraestrutura no país. \nTrabuco agradou aos pares? Veja como outros banqueiros reagiram ao primeiro discurso do futuro ministro\n“Sem rever a indexação das despesas obrigatórias, o aperto recai sobre o investimento público e mantém pressionados os juros longos, travando decisões privadas de investimento e emprego. A Firjan espera que o Congresso Nacional preserve os mecanismos constitucionais de contenção de gastos, submeta o novo fundo a regras rígidas de transparência, barre aumentos de impostos sobre o setor produtivo e paute, já em 2027, a revisão estrutural dos gastos obrigatórios”, afirmou a Firjan.\nTambém em um comunicado, a  Federação das Indústrias do Estado de Minas Gerais (Fiemg) avaliou \"positivamente\" as propostas de contenção de gastos, principalmente a adoção de gatilhos vinculados ao crescimento da dívida pública, mas criticou o componente de aumento de arrecadação: \n\"O Brasil precisa enfrentar, de forma definitiva, o problema do crescimento das despesas públicas. Não podemos admitir que o desequilíbrio das contas do Estado seja sistematicamente compensado com o aumento de impostos. É preciso ter coragem para enfrentar as questões estruturais que comprometem o futuro do país”, afirmou o presidente da Fiemg, Flávio Roscoe.\n“O setor produtivo e a sociedade brasileira não podem continuar pagando a conta do desequilíbrio fiscal. As empresas precisam de condições para investir, produzir, gerar empregos e competir. Aumentar impostos para sustentar uma estrutura de gastos que cresce continuamente é comprometer o desenvolvimento econômico do Brasil. O Estado precisa fazer o seu dever de casa”, completou o dirigente.\nTributaristas criticam medidas \nHermano Barbosa, sócio da área Tributária do BMA Advogados, avalia que as medidas anunciadas pelo governo não trazem benefícios para as empresas e acabam penalizando tanto as pessoas jurídicas quanto seus investidores.\nUm dos pontos de preocupação, segundo ele, é a autorização para que o Poder Executivo estabeleça restrições à compensação de créditos tributários federais. O receio é que essas limitações reduzam a possibilidade de as empresas utilizarem créditos que já possuem para quitar tributos, com impacto direto sobre o caixa.\n-- Esse crédito funciona como uma moeda com destinação específica. Quando se cria uma restrição ao seu uso, a empresa precisa recorrer a recursos próprios para pagar um tributo que, até então, poderia ser quitado com esses créditos -- afirma ele.\nO advogado ressalta que ainda não está claro como as restrições serão implementadas, mas diz que a possibilidade de mudanças já gera apreensão entre os contribuintes, especialmente em um cenário de restrição orçamentária. \nSegundo Fernando Raposo, sócio da área tributária do Bichara Advogados, a compensação é o mecanismo por meio do qual os contribuintes podem recuperar com maior rapidez os tributos que tiverem sido pagos acima daquilo que for apurado como efetivamente devido. \n— No fim do dia, é uma ferramenta de devolução desses tributos pagos indevidamente, que evita que alguém seja forçado a desembolsar valores para o pagamento de tributos enquanto possuir saldo credor contra o governo. As medidas propostas pretendem parcelar essa devolução, forçando as empresas a desembolsar recursos mesmo sendo detentoras de créditos. \nEm relação ao caso do agro, cuja proposta busca fazer com que produtores rurais de maior renda também sejam alcançados pela tributação mínima, considerando os rendimentos obtidos com a atividade agropecuária, e a cobrança de IOF sobre títulos incentivados, incluindo as LCAs (Letras de Crédito do Agronegócio), Raposo diz que haverá encarecimento e diminuição da oferta de crédito, afetando o agronegócio de forma especialmente acentuada.\n— A medida chega em um momento já considerado crítico para o crédito rural, com a combinação de fatores como o juro real elevadíssimo e os efeitos de eventos climáticos extremos sobre as safras. Não por acaso, a inadimplência do credito rural vem registrando recordes sucessivos, o que certamente irá se agravar com o encarecimento e retração do crédito causados pela cobrança do IOF.\nProjeto de lei\nO pacote conta ainda com um projeto de lei que estabelece aumento da taxação para diferentes setores. A proposta é de uma alta da alíquota da Contribuição Social sobre o Lucro Líquido (CSLL) sobre bancos de 20% para 25% e a inclusão da renda agrícola para calcular a renda total da pessoa física, que, caso supere R$ 600 mil por ano, fica sujeita à taxação mínima de 10% de Imposto de Renda (IRPF). Esse rendimento havia sido excluído na tramitação da lei que instituiu o imposto mínimo para a alta renda. \nConheça a trajetória do banqueiro: Luiz Carlos Trabuco vai comandar a Fazenda em 2027\nOutro plano é a tributação de big techs via Cide, mas ainda não foi definida a alíquota, assim como a edição de um decreto para taxar títulos isentos, como LCI e LCA, via IOF, com alíquota limitada ao equivalente a 5% de Imposto de Renda. Essas quatro medidas em conjunto devem aumentar a arrecadação em R$ 22 bilhões. \nO primeiro projeto, que virou lei complementar e deu mais ferramentas para gestão orçamentária, deve economizar até R$ 56 bilhões em 2027. Juntando a lei complementar com as medidas anunciadas hoje, o impacto fiscal estimado é de R$ 161,2 bilhões em 2027 e R$ 645,9 bilhões até 2030. \nResponsabilidade fiscal: Leia na íntegra o primeiro discurso de Luiz Trabuco após aceitar Ministério da Fazenda\nO ministro do Planejamento afirmou que esse conjunto de medidas já dá um sinal claro de esforço em direção ao equilíbrio fiscal, mas assegurou que, caso necessário, serão propostas outras. n\n— Nós entendemos que são medidas estruturais, fortes, que complementam a lei complementar, suficientes para dar, em primeiro momento, uma estabilidade aos agentes econômicos, preservando direitos, pisos constitucionais e o salário mínimo, mas, ao mesmo tempo, capaz de induzir uma mudança nos cenários de trajetória fiscal do país, em última instância de estabilização da dívida — destacou Moretti. \nPerfil: Trabuco, o ‘filósofo banqueiro’ que agora será ministro da Fazenda. Entenda o apelido\nAs medidas, por enquanto, não vão mudar a trajetória estimada pelo próprio governo para a dívida pública, cuja projeção é de estabilização em 2030, explicou Durigan. \n— com essas medidas a gente garante a estabilização da dívida em 2030, e a depender da força dessa aprovação, se a gente conseguir manter o plano inicial, a gente pode antecipar essa estabilização — disse o ministro da Fazenda. \nTramitação\nMais cedo nesta segunda-feira, a equipe de Moretti apresentou a representantes das lideranças do governo no Congresso um panorama das medidas, destrinchando didaticamente cada ponto. A ideia é que o governo adote discurso único sobre a nova fase do ajuste fiscal, evitando desgastes à proposta como ocorreu na tramitação do projeto de lei complementar, em novembro. \nAlém disso, governistas dizem que há um entendimento com a cúpula do Parlamento e que os presidentes das duas Casas têm conhecimento sobre o teor das propostas. Segundo relatos, a expectativa do Palácio do Planalto é que o projeto de lei seja aprovado ainda nesta semana pelas duas Casas. \nA proposta deve ser apresentada pelo líder do governo na Câmara, Paulo Pimenta (PT-RS). A PEC, por sua vez, deve começar a tramitação pelo Senado. Ela será de autoria de Jaques Wagner (PT-BA) e relatada por Camilo Santana (PT-CE). O governo trabalha para que a PEC seja aprovada no Senado nesta semana ainda.",
-    "published": "2026-12-08T03:00:00+00:00",
-    "themes": [
-      "Economia",
-      "Politica",
-      "Mercado Financeiro"
-    ],
-    "summary": "O governo de Luiz Inácio Lula da Silva apresentou ontem mais uma fase do ajuste fiscal concebido após a vitória nas eleições deste ano. Agora, o foco é conter despesas, mas também estão previstas medidas de tributação, como o aumento da taxação de bancos e do agronegócio. \nFicou ",
-    "relevance": 5
-  },
-  {
-    "source": "O Globo",
     "title": "Reforma Tributária: comissão do Senado pode votar terça-feira alíquota da CBS; relator contesta os 11,3% do TCU",
     "link": "https://oglobo.globo.com/economia/noticia/2026/12/08/reforma-tributaria-comissao-do-senado-pode-votar-terca-feira-aliquota-da-cbs-relator-contesta-os-113percent-do-tcu.ghtml",
     "description": "A Comissão de Assuntos Econômicos (CAE) do Senado discute nesta terça-feira, e pode votar, a alíquota de referência da Contribuição sobre Bens e Serviços (CBS), o tributo federal criado pela Reforma Tributária que substitui o PIS e a Cofins a partir de 1º de janeiro. O tema abre a pauta da reunião, marcada para as 10h. A base da discussão é o cálculo do Tribunal de Contas da União (TCU), que chegou a 11,3%.\nO relator, senador Eduardo Braga (MDB-AM), que também relatou a Reforma Tributária na Casa, não havia divulgado o parecer até esta segunda-feira. Braga contesta o número desde que o cálculo chegou ao Senado, no início de novembro, quando disse que todos tinham sido \"pegos de surpresa\" com os 11,3%.\nUma das divergências está está no hiato de conformidade, a parcela da arrecadação que se perde com sonegação e inadimplência. Quanto menor o hiato considerado, menor a alíquota necessária para manter a receita dos tributos substituídos. O TCU trabalhou com 15,9%. Em audiência na CAE, em novembro, Braga lembrou que estudos da Fazenda usados durante a tramitação da reforma previam hiato entre 10% e 15%, o que levaria a CBS para algo entre 8% e 9,3%.\n— É plausível admitir que o hiato de conformidade estabelecido pelo TCU é muito conservador? — questionou o senador na ocasião.\nO relator também já disse que pretende incluir no texto uma revisão trimestral da alíquota ao longo de 2027, para medir se a queda da sonegação permite cobrar menos sem perder arrecadação.\nO governo defende os 11,3%. O ministro da Fazenda, Dario Durigan, estima que, com as isenções e reduções previstas na reforma, a tributação média fique em 8,5%. Do outro lado, a Confederação Nacional da Indústria (CNI) defende 10%, o que, segundo a entidade, evitaria um aumento de cerca de R$ 50 bilhões na carga tributária. A Confederação Nacional do Transporte (CNT) propõe entre 9,3% e 9,5%.\nBraga disse esperar concluir a votação até quarta-feira. O prazo legal termina no dia 15. Se o Senado não votar até lá, passa a valer o percentual calculado pelo TCU.",
@@ -1961,7 +2035,13 @@
       "Politica"
     ],
     "summary": "O Senado marcou para esta terça-feira a votação de um projeto de lei que criminaliza a discriminação contra pessoas politicamente expostas, como parlamentares, ministros de Estado e integrantes do Judiciário. A proposta, aprovada pela Câmara dos Deputados em junho de 2023, tem co",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Valor Econômico",
+        "link": "https://valor.globo.com/politica/noticia/2026/12/08/senado-vota-pl-que-dificulta-veto-a-contas-para-politicos.ghtml"
+      }
+    ]
   },
   {
     "source": "Valor Econômico",
@@ -2003,18 +2083,6 @@
   },
   {
     "source": "Folha",
-    "title": "Centrão articula incluir Judiciário em novo pacote de ajuste fiscal e resiste à tributação de LCI e LCA",
-    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/centrao-articula-incluir-judiciario-em-novo-pacote-de-ajuste-fiscal-e-resiste-a-tributacao-de-lci-e-lca.shtml",
-    "description": "Uma ala do centrão já articula alterar o pacote de ajuste fiscal apresentado nesta segunda-feira (7) pelo governo do presidente Luiz Inácio Lula da Silva (PT) com o objetivo de incluir o Judiciário nas medidas de cortes de gastos.\nLeia mais (12/07/2026 - 23h00)",
-    "published": "2026-12-08T02:00:00+00:00",
-    "themes": [
-      "Economia"
-    ],
-    "summary": "Uma ala do centrão já articula alterar o pacote de ajuste fiscal apresentado nesta segunda-feira (7) pelo governo do presidente Luiz Inácio Lula da Silva (PT) com o objetivo de incluir o Judiciário nas medidas de cortes de gastos.\nLeia mais (12/07/2026 - 23h00)",
-    "relevance": 5
-  },
-  {
-    "source": "Folha",
     "title": "Com negócios bilionários, setor de seguros vira protagonista de fusões e aquisições",
     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/com-negocios-bilionarios-setor-de-seguros-vira-protagonista-de-fusoes-e-aquisicoes.shtml",
     "description": "Um dos poucos setores da economia que se beneficia das altas taxas de juros se tornou um dos protagonistas de fusões e aquisições no país em 2026. O mercado de seguros concentrou uma série de transações relevantes, incluindo a maior do ano: a venda das operações locais da Prudential à francesa CNP Assurances por US$ 4 bilhões (quase R$ 23 bilhões no câmbio atual), segundo a Dealogic.\nLeia mais (12/07/2026 - 23h00)",
@@ -2035,7 +2103,13 @@
       "Mercado Financeiro"
     ],
     "summary": "Há anos esperando por uma janela favorável a um IPO, a construtora Pacaembu está atraindo a Direcional como investidora, em um acordo de troca de ações entre duas empresas que atuam em nichos diferentes do Minha Casa Minha Vida. Pelo acerto, a incorporadora da família Gontijo ter",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Estadão",
+        "link": "https://www.estadao.com.br/economia/negocios/troca-acoes-direcional-pacaembu-cria-gigante-minha-casa-minha-vida/"
+      }
+    ]
   },
   {
     "source": "Poder360",
@@ -2131,6 +2205,29 @@
     ],
     "summary": "O governo do estado do Rio anunciou, nesta segunda-feira, a ampliação de 33 para 367 do número de escolas estaduais que oferecem cursos técnicos integrados ao ensino médio. A expansão, que ocorrerá em 2027, será de mais de 19 mil novas vagas na educação profissional e tecnológica",
     "relevance": 5
+  },
+  {
+    "source": "Valor Econômico",
+    "title": "Governo Lula aposta em tramitação célere do novo pacote de ajuste fiscal no Congresso",
+    "link": "https://valor.globo.com/politica/noticia/2026/12/07/governo-lula-aposta-em-tramitao-clere-do-novo-pacote-de-ajuste-fiscal-no-congresso.ghtml",
+    "description": "O governo de Luiz Inácio Lula da Silva (PT) tem a expectativa de que o novo pacote fiscal de ajuste fiscal apresentado nesta segunda-feira (7) tenha uma tramitação célere no Congresso, com a proposta de emenda à Constituição (PEC) sendo votada pelo Senado Federal ainda nesta semana. Composto de PEC e um projeto de lei, o conjunto deve ter a tramitação iniciada no Senado e será relatado pelo nome cotado para chefiar a Casa Civil do quarto mandato de Lula, senador Camilo Santana (PT-CE).\n\nO ritmo de tramitação deste novo conjunto de medidas deve repetir aquele do projeto de lei complementar (PLP) que fez a primeira rodada de ajuste fiscal. Ele foi votado no Senado e na Câmara em cerca de uma semana.\n\nO pacote foi, no geral, bem recebido pelo Congresso Nacional, mas algumas medidas contidas nas propostas do governo já desenham tendência de resistência. É o caso, por exemplo, do corte de 30% nas emendas parlamentares e da cobrança de IOF sobre títulos incentivados ligados ao agronegócio.\n\nApesar disso, a avaliação é de que é justa a divisão do ônus do ajuste fiscal entre Executivo, Congresso Nacional e partidos políticos.\n\nComo o Valor mostrou, lideranças do Congresso já avaliavam que a discussão sobre o corte nas emendas enfrentaria obstáculos nas duas Casas. O Valor apurou que o relator do Projeto de Lei Orçamentária (PLOA) de 2027, senador Eduardo Braga (MDB-PA), admite a aliados que o Congresso não aceitará facilmente o corte de 30% determinado pelo Executivo.\n\nNa cúpula das Casas, há disposição em “cortar da própria carne”, mas a leitura é de que o Legislativo deve ser o responsável por determinar a amplitude da redução e quais programações serão afetadas. Por isso, fontes ligadas às cúpulas do Congresso afirmaram ao Valor que negociações sobre a participação das emendas no ajuste fiscal já vinham ocorrendo antes mesmo do anúncio do novo pacote. Esse debate pode ocorrer através do relatório da Lei de Diretrizes Orçamentárias (LDO) de 2027, a cargo do senador Eduardo Gomes (PL-TO).\n\nCongressistas defendem que a limitação das programações respeite a regra constitucional de proporcionalidade e que as emendas impositivas podem sofrer restrições, mas não em proporção superior à incidente sobre o conjunto das demais despesas discricionárias.\n\nA avaliação é de que seria politicamente difícil preservar integralmente as emendas parlamentares em um cenário de ajuste fiscal em que “todos dão sua parte”. Há, no entanto, uma cobrança de que o Poder Judiciário não fique de fora do sacrifício, e a percepção no Legislativo de que o ônus não está sendo compartilhado com o Judiciário. \n\nOutro foco de resistência deve ser a Frente Parlamentar da Agropecuária (FPA), que historicamente se posiciona contra a tributação de títulos incentivados como LCIs e LCAs. A defesa é de que os instrumentos são alternativas privadas de financiamento ao produtor rural. \n\nA bancada ruralista deve se posicionar oficialmente nesta terça-feira (8) após análise da íntegra das propostas. Nos bastidores, no entanto, integrantes da FPA avaliam que a medida vem em um momento delicado para o setor, diante das restrições aos recursos do Plano Safra e do seguro rural, das dificuldades de equacionamento do endividamento dos produtores e do aumento da carga tributária. Há ainda questionamentos sobre o peso das medidas de contenção de despesas do governo em relação às iniciativas de ampliação da arrecadação no pacote fiscal.\n\nPara uma liderança de centro ouvida pelo Valor, a tributação das big techs e o corte no fundo partidário são medidas positivas e populares. Outro líder atrela a receptividade do pacote ao novo ambiente político na Câmara após as eleições. Para esse deputado, a derrota do bolsonarismo nas urnas abriu espaço para uma reaproximação dos partidos de centro com o governo, que tem sido impulsionada pelas negociações em torno da composição da Esplanada.\n\nSegundo fontes do Congresso e das cúpulas partidárias, diferentemente do que ocorreu na montagem do terceiro mandato de Lula, as negociações para a composição do novo governo estão sendo conduzidas com os partidos assumindo o protagonismo na definição dos espaços que pretendem ocupar na Esplanada, em detrimento de articulações individuais com quadros e determinados grupos políticos, como ocorreu no mandato anterior. \n\nO cenário de expectativa de participação no próximo governo tem contribuído para ampliar a disposição das siglas de centro em colaborar com o Executivo na reta final do ano Legislativo. Nesse momento, a perspectiva de ocupar espaços é vista como um ativo político do governo que pode colaborar para a aprovação da proposta.\n\nA expectativa de parlamentares da base governista e de centro é de que a composição do quarto mandato de Lula corrija o que são percebidas como “distorções” nas negociações políticas realizadas ao longo do atual governo, quando espaços na administração federal foram entregues a grupos políticos que não necessariamente asseguraram apoio e votos ao presidente. Com isso, a perspectiva é de aprovação do pacote fiscal, ainda que com ajustes pontuais. \n\nA avaliação de governistas é de que a ocupação de cargos estratégicos na administração pública deve estar condicionada ao compromisso político com o governo. O mesmo raciocínio deve ser usado para a distribuição de espaços na Esplanada entre Câmara e Senado, que deverá levar em consideração o tamanho da base governista em cada Casa e a capacidade de entrega de votos.",
+    "published": "2026-12-07T23:26:21+00:00",
+    "themes": [
+      "Economia",
+      "Politica"
+    ],
+    "summary": "O governo de Luiz Inácio Lula da Silva (PT) tem a expectativa de que o novo pacote fiscal de ajuste fiscal apresentado nesta segunda-feira (7) tenha uma tramitação célere no Congresso, com a proposta de emenda à Constituição (PEC) sendo votada pelo Senado Federal ainda nesta sema",
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Folha",
+        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/centrao-articula-incluir-judiciario-em-novo-pacote-de-ajuste-fiscal-e-resiste-a-tributacao-de-lci-e-lca.shtml"
+      },
+      {
+        "source": "O Globo",
+        "link": "https://oglobo.globo.com/economia/noticia/2026/12/08/ajuste-de-r-100-bi-e-viavel-veja-como-analistas-de-mercado-e-empresarios-reagiram-ao-novo-pacote-fiscal-do-governo.ghtml"
+      }
+    ]
   },
   {
     "source": "O Globo",
@@ -3780,6 +3877,24 @@
     "relevance": 5
   },
   {
+    "source": "Estadão",
+    "title": "Teto de 1,8% para alta do gasto, taxação a bancos, agro e big tech: o novo pacote fiscal do governo",
+    "link": "https://www.estadao.com.br/economia/governo-apresenta-2-etapa-de-ajuste-com-pec-com-impacto-de-ate-r-78-bi-em-2027-veja-medidas/",
+    "description": "",
+    "published": "2026-12-07T18:39:49+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "Teto de 1,8% para alta do gasto, taxação a bancos, agro e big tech: o novo pacote fiscal do governo",
+    "relevance": 5,
+    "related": [
+      {
+        "source": "G1 - Economia",
+        "link": "https://g1.globo.com/politica/ao-vivo/ajuste-fiscal-anuncio-governo-nova-etapa.ghtml"
+      }
+    ]
+  },
+  {
     "source": "InfoMoney",
     "title": "XP e Microsoft lançam programa de formação de assessores com inteligência artificial",
     "link": "https://www.infomoney.com.br/advisor/xp-microsoft-programa-formacao-assessores-ia/",
@@ -3820,78 +3935,5 @@
         "link": "https://www.poder360.com.br/poder-justica/nao-acho-que-tenha-de-ser-feito-diz-gilmar-sobre-mulher-no-stf/"
       }
     ]
-  },
-  {
-    "source": "InfoMoney",
-    "title": "Ajuste fiscal: governo propõe limitar expansão dos gastos a 1,8% acima da inflação",
-    "link": "https://www.infomoney.com.br/politica/ajuste-fiscal-governo-propoe-limitar-expansao-dos-gastos-a-18-acima-da-inflacao/",
-    "description": "Proposta prevê acionamento automático de gatilhos fiscais e pode reduzir despesas em R$ 17 bilhões já em 2027\nThe post Ajuste fiscal: governo propõe limitar expansão dos gastos a 1,8% acima da inflação appeared first on InfoMoney.",
-    "published": "2026-12-07T18:37:38+00:00",
-    "themes": [
-      "Economia"
-    ],
-    "summary": "Proposta prevê acionamento automático de gatilhos fiscais e pode reduzir despesas em R$ 17 bilhões já em 2027\nThe post Ajuste fiscal: governo propõe limitar expansão dos gastos a 1,8% acima da inflação appeared first on InfoMoney.",
-    "relevance": 5
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "Brasil não vive uma insolvência de Estado, diz Salto",
-    "link": "https://valor.globo.com/brasil/noticia/2026/12/07/brasil-no-vive-uma-insolvncia-de-estado-diz-salto.ghtml",
-    "description": "Cotado para integrar a futura equipe do Ministério da Fazenda, Felipe Salto, sócio e economista-chefe da Warren Investimentos, defendeu que não há uma crise fiscal no Brasil. Em discurso na cerimônia de comemoração aos 34 anos da Secretaria de Política Econômica (SPE) nesta segunda-feira (7), ele afirmou que a dívida pública do país está em patamar elevado em relação aos países emergentes, mas que não existe bala de prata para fazer o ajuste fiscal necessário.\n\n\"O Brasil [...], definitivamente, não vivencia, e isso já há muito tempo, uma crise de insolvência do Estado ou coisa que o valha\", disse Salto durante o evento da SPE. O economista defendeu que o ajuste fiscal tem sido pavimentado ao longo dos anos. Para Salto, nas democracias, os avanços são \"incrementais\", não abruptos.\n\nDe acordo com ele, o Tesouro Nacional nunca teve um caixa com tantos recursos como atualmente. A dívida pública externa corresponde a 3,2% da dívida mobiliária total. Além disso, o balanço de pagamentos do setor externo está saudável, com o fluxo do Investimento Direto no País (IDP) cobrindo totalmente o déficit em transações correntes.\n\n\"O caixa do Tesouro dá conta, se tirar todas as vinculações e obrigações e pagar só o colchão de liquidez, dá conta de financiar cerca de sete a oito meses de necessidade de financiamento sem emitir um centavo de dívida. Essa situação é totalmente hipotética, porque a demanda por dívida pública continua a pleno vapor. Essa é a primeira evidência de que não existe uma crise fiscal no sentido estrito do termo\", afirmou.\n\nO economista citou como medidas positivas do governo Luiz Inácio Lula da Silva o fim do benefício fiscal do ICMS que \"erodia\" o PIS-Pasep e Cofins, a tributação de fundos exclusivos e offshores, a incorporação de despesas no orçamento, as mudanças no seguro-defeso e a revisão periódicas dos gastos com base no marco fiscal.\n\n\"Para quem olha a LDO [Lei de Diretrizes Orçamentárias] nos seus anexos vai ver que lá já há uma revisão de gastos em curso que vai, provavelmente ser aprimorada agora, pelo que nós estamos vendo nos jornais, com a proposta de emenda à Constituição que será anunciada hoje\", declarou.\n\nSalto declarou que o desafio do Brasil é ter uma dívida pública muito alta e crescente. Ele afirmou que a redução da taxa básica de juros vai precisar de uma \"escadinha\", que é o ajuste fiscal. \"[O ajuste fiscal] Já está sendo feito, precisa ser aprofundado, aprimorado. O chamado plano Moretti foi uma excelente iniciativa\", disse. Ele afirmou que a PEC de ajuste fiscal também é um segundo passo importante.\n\n\"Para quem espera bala de prata pode continuar esperando sentado. Não existe isso. [...] As coisas têm que ser construídas com o diálogo, ouvindo o contraditório e os diferentes setores do governo e da sociedade.\"\n\nWenderson Araujo/Valor",
-    "published": "2026-12-07T18:35:27+00:00",
-    "themes": [
-      "Economia",
-      "Politica"
-    ],
-    "summary": "Cotado para integrar a futura equipe do Ministério da Fazenda, Felipe Salto, sócio e economista-chefe da Warren Investimentos, defendeu que não há uma crise fiscal no Brasil. Em discurso na cerimônia de comemoração aos 34 anos da Secretaria de Política Econômica (SPE) nesta segun",
-    "relevance": 5
-  },
-  {
-    "source": "Poder360",
-    "title": "Novo pacote fiscal estima R$ 161 bilhões em 2027 e R$ 646 bilhões até 2030",
-    "link": "https://www.poder360.com.br/poder-economia/novo-pacote-fiscal-estima-r-161-bilhoes-em-2027-e-r-646-bilhoes-ate-2030/",
-    "description": "Plano combina cortes de gastos, mudanças tributárias e limite para despesas públicas",
-    "published": "2026-12-07T18:30:09+00:00",
-    "themes": [
-      "Economia"
-    ],
-    "summary": "Plano combina cortes de gastos, mudanças tributárias e limite para despesas públicas",
-    "relevance": 5
-  },
-  {
-    "source": "Poder360",
-    "title": "Pacote fiscal fala em ganho de R$ 161 bi em 2027 e R$ 646 bi até 2030",
-    "link": "https://www.poder360.com.br/poder-economia/novo-pacote-fiscal-estima-r-178-bilhoes-em-2027-e-r-298-bilhoes-ate-2030/",
-    "description": "Plano combina cortes de gastos, elevação de impostos com alterações e regras tributárias e limite para despesas públicas.",
-    "published": "2026-12-07T18:30:09+00:00",
-    "themes": [
-      "Economia"
-    ],
-    "summary": "Plano combina cortes de gastos, elevação de impostos com alterações e regras tributárias e limite para despesas públicas.",
-    "relevance": 5
-  },
-  {
-    "source": "Money Times",
-    "title": "A ação que voa soberana entre 15 analistas para dezembro e derrubou Petrobras (PETR4) e Itaú (ITUB4)",
-    "link": "https://www.moneytimes.com.br/a-acao-que-voa-soberana-entre-15-analistas-para-dezembro-e-derrubou-petrobras-petr4-e-itau-itub4/",
-    "description": "O mês de dezembro trouxe uma mudança importante entre as ações favoritas do mercado financeiro. A Embraer (EMBJ3) desbancou gigantes como Petrobras (PETR4) e Itaú Unibanco (ITUB4), assumindo a liderança das recomendações. Levantamento realizado pelo Money Times com as carteiras recomendadas de 15 bancos e corretoras mostrou que a fabricante brasileira de aeronaves apareceu em [&#8230;]",
-    "published": "2026-12-07T18:30:00+00:00",
-    "themes": [
-      "Mercado Financeiro"
-    ],
-    "summary": "O mês de dezembro trouxe uma mudança importante entre as ações favoritas do mercado financeiro. A Embraer (EMBJ3) desbancou gigantes como Petrobras (PETR4) e Itaú Unibanco (ITUB4), assumindo a liderança das recomendações. Levantamento realizado pelo Money Times com as carteiras r",
-    "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "Lei da Dosimetria era desnecessária, tem problemas técnicos, mas é saída melhor do que anistia ou indulto, diz professor da FGV",
-    "link": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/lei-da-dosimetria-era-desnecessaria-tem-problemas-tecnicos-mas-e-saida-melhor-do-que-anistia-ou-indulto-diz-professor-da-fgv.ghtml",
-    "description": "Apesar de considerar a Lei da Dosimetria desnecessária e apontar problemas técnicos no texto, Thiago Bottino, professor da FGV Direito Rio, avalia que o Supremo Tribunal Federal (STF) está correto ao validar a legislação. Na avaliação de Bottino, o Supremo age de forma a prestigiar a decisão do legislador, ainda que os ministros eventualmente não concordem com a escolha político-criminal do Congresso. Para o professor, a saída é melhor para o sistema do que o perdão aos crimes por decisão política, como tentavam negociar alguns parlamentares. A Corte formou, no domingo, maioria para validar a Lei da Dosimetria, promulgada em maio com o objetivo de beneficiar os 455 condenados pelos atos golpistas de 8 de janeiro de 2023, incluindo o ex-presidente Jair Bolsonaro. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-    "published": "2026-12-07T18:29:31+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "Apesar de considerar a Lei da Dosimetria desnecessária e apontar problemas técnicos no texto, Thiago Bottino, professor da FGV Direito Rio, avalia que o Supremo Tribunal Federal (STF) está correto ao validar a legislação. Na avaliação de Bottino, o Supremo age de forma a prestigi",
-    "relevance": 5
   }
 ]
