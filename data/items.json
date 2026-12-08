@@ -1,5 +1,29 @@
 [
   {
+    "source": "Financial Times",
+    "title": "Investment-grade inflation",
+    "link": "https://www.ft.com/content/d01b989c-c6d6-4597-bb6e-4486629576e7?syn-25a6b1a6=1",
+    "description": "Top credit ratings are opening the way for complex deals to fund the AI boom. Retirement savings could be at risk",
+    "published": "2026-12-08T05:00:08+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "Top credit ratings are opening the way for complex deals to fund the AI boom. Retirement savings could be at risk",
+    "relevance": 5
+  },
+  {
+    "source": "O Globo",
+    "title": "Espada usada por Napoleão Bonaparte em batalha vai a leilão por mais de R$ 31 milhões",
+    "link": "https://oglobo.globo.com/mundo/epoca/noticia/2026/12/08/espada-usada-por-napoleao-bonaparte-em-batalha-vai-a-leilao-por-mais-de-r-31-milhoes.ghtml",
+    "description": "Uma espada utilizada por Napoleão Bonaparte durante a Batalha de Marengo, em 1800, será leiloada pela Sotheby’s, em Paris, na próxima quinta-feira, dia 10. A expectativa é que a peça histórica ultrapasse os 5 milhões de euros (cerca de R$ 31 milhões). O comprador, porém, terá de cumprir uma exigência: manter o objeto em território francês, já que ele é classificado como monumento histórico desde 1978.\nVeja imagens: vídeo mostra Mustang despencando de penhasco em estrada nos EUA; motorista sobrevive\nQuase 500 pães e muita fofura: árvore de Natal vira banquete e abrigo para passarinhos na China; assista\nO sabre, que pertenceu à família Bonaparte por mais de dois séculos, será colocado à venda pela segunda vez. A primeira ocorreu em 2007, quando foi arrematado por 4,8 milhões de euros, valor que estabeleceu um recorde para uma arma desse tipo vendida em leilão na França.\nCom 97 centímetros de lâmina curva, detalhes em ouro e cabo de ébano, a arma foi confeccionada por Nicolas-Noël Boutet, diretor artístico da Manufacture de Versailles. Seu desenho foi inspirado nos sabres otomanos que chamaram a atenção de Napoleão durante a campanha militar no Egito, em 1798.\nApesar de ter sido produzida para uso em combate, a espada não foi utilizada para matar adversários na Batalha de Marengo. Napoleão não esteve no centro dos confrontos com a arma, embora a tenha carregado durante o episódio.\nInitial plugin text\nPresente ao irmão\nApós a Batalha de Marengo, Napoleão ofereceu o sabre ao irmão mais novo, Jérôme Bonaparte, em 1805, como presente de casamento. A arma permaneceu na família e chegou a ser retratada em uma pintura de 1810, na qual Jérôme aparece ao lado da mulher, Catharina de Württemberg, usando a peça.\nEm 2007, o sabre foi adquirido por Viviane Jutheau, condessa de Witt, por 4,8 milhões de euros. Ela comprou o objeto em nome do marido, Jérôme, descendente do irmão de Napoleão, com a intenção de preservar a relíquia na família.\nDetalhes do sabre de Napoleão Bonaparte\nDivulgação | Sotheby's\nAgora, quase duas décadas depois, o casal decidiu colocá-la novamente à venda. Segundo Jutheau, a decisão está relacionada ao desejo de permitir que um público maior conheça a peça histórica.\n— Ela merece ser exibida. É hora de colocá-la em exposição e permitir que tenha uma nova vida — afirmou ao jornal francês Le Parisien.\nBatalha decisiva para a ascensão de Napoleão\nTravada em 14 de junho de 1800, no norte da Itália, a Batalha de Marengo foi um dos episódios decisivos para a consolidação do poder de Napoleão na França. Na ocasião, as tropas francesas enfrentaram forças austríacas numericamente superiores.\nDepois de uma série de erros estratégicos, os franceses conseguiram reverter a situação e vencer o confronto. Napoleão, que havia chegado ao poder por meio de um golpe de Estado no ano anterior, ocupava então o cargo de primeiro-cônsul.\n\nA vitória fortaleceu sua posição política e abriu caminho para a ascensão ao Império. Em 2 de dezembro de 1804, ele foi coroado imperador dos franceses.\nO sabre ficará em exposição pública na sede da Sotheby’s, em Paris, entre os dias 5 e 9 de dezembro, antes de ser levado a leilão no dia 10.",
+    "published": "2026-12-08T05:00:00+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "Uma espada utilizada por Napoleão Bonaparte durante a Batalha de Marengo, em 1800, será leiloada pela Sotheby’s, em Paris, na próxima quinta-feira, dia 10. A expectativa é que a peça histórica ultrapasse os 5 milhões de euros (cerca de R$ 31 milhões). O comprador, porém, terá de ",
+    "relevance": 5
+  },
+  {
     "source": "O Globo",
     "title": "Zelensky pede que EUA pressionem a Rússia, enquanto Trump ameaça cortar ajuda",
     "link": "https://oglobo.globo.com/mundo/noticia/2026/12/08/zelensky-pede-que-eua-pressionem-a-russia-enquanto-trump-ameaca-cortar-ajuda.ghtml",
@@ -470,7 +494,13 @@
       "Politica"
     ],
     "summary": "O projeto de lei (PL) que faz parte da nova rodada de ajuste fiscal promovida pelo governo federal, anunciada nesta segunda-feira (7), estabelece alíquota de 5% da Contribuição de Intervenção no Domínio Econômico (Cide) sobre a receita bruta das big techs. O governo calcula arrec",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "G1 - Economia",
+        "link": "https://g1.globo.com/politica/noticia/2026/12/08/governo-lula-propoe-imposto-de-5percent-sobre-a-receita-de-big-techs-que-atuam-no-brasil.ghtml"
+      }
+    ]
   },
   {
     "source": "O Globo",
@@ -3992,29 +4022,5 @@
         "link": "https://g1.globo.com/economia/censo/noticia/2026/12/07/censo-educacao-indigena.ghtml"
       }
     ]
-  },
-  {
-    "source": "O Globo",
-    "title": "IA na cultura em 2026: os conteúdos da 'slopaganda'",
-    "link": "https://oglobo.globo.com/cultura/noticia/2026/12/07/ia-na-cultura-em-2026-os-conteudos-da-slopaganda.ghtml",
-    "description": "Abacates, morangos e bananas namorando, gatinhos e cachorrinhos malhando... Quem esteve conectado à internet este ano dificilmente conseguiu fugir de um “AI slop”, ou “lixo de IA”. Os conteúdos de gosto duvidoso inundaram as redes, a ponto de o dicionário Oxford escolher “slopaganda” como a palavra do ano. “Definimos este termo como ‘propaganda de baixa qualidade produzida com o uso de inteligência artificial generativa e amplamente disseminada na internet, especialmente por meio das redes sociais’”, disseram os responsáveis pelo dicionário.\nDa ameaça ambiental ao impacto nos empregos: por que a Geração Z desaprova cada vez mais a inteligência artificial\n'Maxxing', 'Slopaganda', 'Mogging': conheça as palavras do ano eleitas pelos dicionários\n.Em abril, as novelas de frutas causaram euforia e, depois, preocupação ao disseminar desinformação, reforçar estigmas e espalhar discursos de ódio. Nas eleições nacionais, os slops bombaram. Poucos foram os candidatos que não protagonizaram dancinhas e ou apareceram em filmes de super-heróis ou em cenas famosas de reality shows.\nO chorume inundou os servidores também nos streamings de música. A Deezer afirmou, em julho, que metade dos carregamentos na plataforma da empresa eram de músicas feitas por IA, chegando a um pico de 90 mil por dia. A empresa garantiu tomar medidas para limpar as playlists e coibir excessos.\nMas houve música feita por IA se dando bem, caso da sul-coreana “The adult I dreamed of”, no topo das paradas locais em novembro. A faixa teve letras feitas por humanos, mas melodia e vocais gerados artificialmente, o que enfureceu artistas.",
-    "published": "2026-12-07T13:00:00+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "Abacates, morangos e bananas namorando, gatinhos e cachorrinhos malhando... Quem esteve conectado à internet este ano dificilmente conseguiu fugir de um “AI slop”, ou “lixo de IA”. Os conteúdos de gosto duvidoso inundaram as redes, a ponto de o dicionário Oxford escolher “slopaga",
-    "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "Quando o novo governo de Israel assumirá o poder? Entenda por que é complicado",
-    "link": "https://oglobo.globo.com/mundo/noticia/2026/12/07/quando-o-novo-governo-de-israel-assumira-o-poder-entenda-por-que-votacao-ainda-e-incerta.ghtml",
-    "description": "Gadi Eisenkot passou semanas negociando com parlamentares israelenses para formar um governo de coalizão. Agora vem a parte mais difícil. Eisenkot anunciou no fim da noite de domingo que havia conseguido formar um governo, mas o Parlamento de Israel ainda precisa votar a composição da coalizão, o que deve acontecer nos próximos dias. Enquanto isso, ele deve continuar tentando conquistar o apoio de parlamentares para fortalecer — e possivelmente ampliar — sua coalizão.\nContexto: Líder da oposição de Israel comunica presidente que chegou a acordo para formação do próximo governo\nO GLOBO no Mundo: Receba as notícias internacionais direto no seu WhatsApp\nPensa em morar fora? Veja guia interativo do GLOBO que reúne informações sobre 36 países\nQuando o novo governo tomará posse?\nA legislação israelense determina que a votação de investidura no Knesset, o Parlamento de Israel, composto por 120 membros, deve ocorrer dentro de uma semana.\nSe a proposta for aprovada, Eisenkot se tornará oficialmente primeiro-ministro. Depois de empossado, seu bloco nomeará os ministros do governo e assumirá formalmente o poder. A partir desse momento, será difícil derrubar sua administração: Benjamin Netanyahu ou qualquer outro adversário precisaria reunir a maioria dos parlamentares para aprovar uma moção de desconfiança.\nEntenda: Mesmo fora de coalizão, Netanyahu ganha respiro com 'vitórias' na Justiça\nA votação não é apenas uma formalidade?\nEmbora normalmente essa votação seja apenas uma etapa protocolar, Israel vive um momento fora do comum. A coalizão de Eisenkot deverá ser um governo minoritário, com menos de 61 cadeiras — o que significa que terá pouca margem para perder apoio, sob o risco de não conseguir aprovar a votação.\nAs eleições israelenses realizadas no fim de outubro não produziram um vencedor claro. Eisenkot e seus aliados conquistaram 48 cadeiras; a atual coalizão de Netanyahu ficou com 53; e os partidos árabes obtiveram 19.\nInitial plugin text\nApós disputas internas na semana passada, Eisenkot agora conta com o apoio de 47 parlamentares de seu bloco de aliados judeus sionistas. Ele tentou ampliar sua base de sustentação por meio de negociações com o partido ultraortodoxo Judaísmo Unido da Torá (UTJ, na sigla em inglês), mas as conversas ainda não produziram resultados.\nAinda não está claro como os sete parlamentares do UTJ votarão, mas Eisenkot provavelmente contará com o apoio do Ra'am, um dos dois partidos árabes — o que elevaria seu total para 55 votos. Embora ainda esteja abaixo da maioria no Parlamento, Eisenkot precisa apenas reunir mais parlamentares a favor de sua candidatura do que Netanyahu conseguir mobilizar contra ela.\nA coalizão pode ruir antes mesmo da votação?\nEisenkot afirmou que pôr fim ao governo de Netanyahu é sua prioridade absoluta e disse que poderá continuar negociando com outros partidos, incluindo o UTJ, depois de assumir o cargo. Porém, Netanyahu, o primeiro-ministro com mais tempo no poder na história de Israel e um dos políticos mais difíceis de derrotar no país, ainda não está fora do jogo. Analistas políticos afirmam que ele e seus aliados provavelmente passarão a próxima semana tentando pressionar parlamentares da coalizão de Eisenkot a abandonar o bloco.\nVeja também: Após controlar rebelião em bloco anti-Netanyahu, Eisenkot mira em últimos obstáculos para anunciar governo em Israel\nComo parte da votação no Knesset, Eisenkot também terá de apresentar publicamente os acordos firmados com os partidos que integram sua coalizão. Os documentos detalham como seu governo funcionará e quais políticas pretende adotar. Um dos pontos que despertam maior interesse é o que ele planeja fazer em relação às isenções do serviço militar concedidas aos ultraortodoxos, tema que esteve no centro dos debates eleitorais.\nAlguns integrantes do atual bloco de Eisenkot podem se abster ou até votar contra seu governo caso ele dependa do apoio dos partidos árabes de Israel. O Ra'am, um partido islâmico pragmático, é considerado mais aceitável por alguns aliados de Eisenkot. Já a Lista Conjunta — uma aliança de grupos de esquerda e nacionalistas palestinos, vista como mais radical — é amplamente considerada inaceitável.\nLíder nas pesquisas: Gadi Eisenkot não poderia ser mais diferente de Netanyahu. Será que ele consegue derrotá-lo?\nNetanyahu já vem atacando Eisenkot por basear seu governo no apoio dos partidos árabes. O primeiro-ministro acusou parlamentares árabes de serem \"apoiadores do terrorismo\" e afirmou, sem apresentar provas, que eles manipularam as eleições.\nIsso faz diferença?\nSe um número suficiente de parlamentares mudar de lado, Eisenkot poderá perder a votação, afirmam analistas políticos.\nLeia mais: Após reunião, Eisenkot rompe negociações com Netanyahu, que exigiu ficar no cargo e manter a extrema direita no governo\nMas os dois partidos árabes deram a entender que usarão suas 19 cadeiras para fortalecer a candidatura de Eisenkot — seja votando a favor de sua coalizão, seja ao menos se abstendo, o que dificultaria uma tentativa de Netanyahu de barrá-lo.\nO que acontece se a votação não for aprovada?\nLíder da oposição israelense, Gadi Eisenkot, e o primeiro-ministro Benjamin Netanyahu disputam o comando do país após eleições legislativas sem vencedor definido\nAmit Elkayam/Tierney L. Cross/The New York Times\nSe Eisenkot conseguir estabelecer um governo, ainda terá pela frente uma batalha difícil para administrar o peso das tensões internas da coalizão.\nSe fracassar, Netanyahu provavelmente terá uma nova oportunidade de tentar formar um governo. A decisão caberá ao presidente de Israel, Isaac Herzog.",
-    "published": "2026-12-07T12:59:55+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "Gadi Eisenkot passou semanas negociando com parlamentares israelenses para formar um governo de coalizão. Agora vem a parte mais difícil. Eisenkot anunciou no fim da noite de domingo que havia conseguido formar um governo, mas o Parlamento de Israel ainda precisa votar a composiç",
-    "relevance": 5
   }
 ]
