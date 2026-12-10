@@ -14,6 +14,19 @@
   },
   {
     "source": "O Globo",
+    "title": "Um 'jabuti' polêmico aprovado pela Câmara",
+    "link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/um-jabuti-polemico-aprovado-pela-camara.ghtml",
+    "description": "A Câmara aprovou  no fim da noite desta quarta-feira o texto do projeto de lei do ajuste fiscal, relatado por Cláudio Cajado (PP-BA), com um \"jabuti\" que está sendo chamado no Congresso de “emenda Bradesco”.\nTrata-se de medidas relativas aos ativos fiscais diferidos (DTAs, na sigla em inglês) dos bancos. Os três bancos mais beneficiados são, pela ordem, o Santander, Bradesco e Banco do Brasil. Esses créditos fiscais representam mais da metade do patrimônio líquido do trio.\nA equipe econômica queria restringir ao agronegócio um mecanismo que permite aos bancos converter ativos fiscais diferidos (DTAs), decorrentes de perdas com a inadimplência de clientes, em créditos para o pagamento de tributos federais. A proposta da Fazenda beneficiaria o Banco do Brasil, afetado pela inadimplência do setor rural. \nCajado, porém, estendeu o mecanismo às perdas com operações de crédito de outros setores da economia. \nO texto aprovado pela Câmara deve ser votado esta madrugada pelo Senado. Se aprovado, poderá deixar para Lula o ônus político de sancionar uma medida que beneficia o banco em que até a semana passada o seu futuro ministro da Fazenda despachava.",
+    "published": "2026-12-10T03:24:15+00:00",
+    "themes": [
+      "Economia",
+      "Politica"
+    ],
+    "summary": "A Câmara aprovou  no fim da noite desta quarta-feira o texto do projeto de lei do ajuste fiscal, relatado por Cláudio Cajado (PP-BA), com um \"jabuti\" que está sendo chamado no Congresso de “emenda Bradesco”.\nTrata-se de medidas relativas aos ativos fiscais diferidos (DTAs, na sig",
+    "relevance": 5
+  },
+  {
+    "source": "O Globo",
     "title": "Ortodoxia do BC tem de ser mantida em novo governo",
     "link": "https://oglobo.globo.com/opiniao/editorial/coluna/2026/12/ortodoxia-do-bc-tem-de-ser-mantida-em-novo-governo.ghtml",
     "description": "A decisão do Comitê de Política Monetária (Copom) do Banco Central (BC) de manter a taxa de juros em 13,75% ao ano não foi surpresa. No cenário externo, o conflito no Oriente Médio segue sem solução e afeta o preço do petróleo. No front doméstico, a expectativa de inflação para 2027 não para de aumentar, a despeito das previsões sombrias de desaceleração econômica. Ninguém enxerga a inflação perto do centro da meta (3%) nem do teto de tolerância (4,5%). No último levantamento do BC junto a agentes do mercado, até para 2028 a previsão é de alta. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
@@ -2763,6 +2776,19 @@
     ]
   },
   {
+    "source": "Folha",
+    "title": "O custo crescente de adiar o ajuste",
+    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/solange-srour/2026/12/o-custo-crescente-de-adiar-o-ajuste.shtml",
+    "description": "O PIB do terceiro trimestre pode ser apenas o prenúncio de uma desaceleração mais intensa. Com consumo e investimento em queda e o mercado de trabalho perdendo vigor, o modelo de crescimento sustentado por gasto público e crédito às famílias parece ter se esgotado. Como a inflação segue pressionada para 2027, uma âncora fiscal crível ajudaria a abrir espaço para o Banco Central voltar a cortar a Selic e recuperar a capacidade contracíclica da política monetária. Corrigir a trajetória fiscal tornou-se urgente.\nLeia mais (12/09/2026 - 16h04)",
+    "published": "2026-12-09T19:04:00+00:00",
+    "themes": [
+      "Economia",
+      "Politica"
+    ],
+    "summary": "O PIB do terceiro trimestre pode ser apenas o prenúncio de uma desaceleração mais intensa. Com consumo e investimento em queda e o mercado de trabalho perdendo vigor, o modelo de crescimento sustentado por gasto público e crédito às famílias parece ter se esgotado. Como a inflaçã",
+    "relevance": 5
+  },
+  {
     "source": "O Globo",
     "title": "Após vitória da extrema direita, chanceler da Alemanha ameaça expulsar integrantes de seu partido que cooperarem com AfD",
     "link": "https://oglobo.globo.com/mundo/noticia/2026/12/09/apos-vitoria-da-extrema-direita-chanceler-da-alemanha-ameaca-expulsar-integrantes-de-seu-partido-que-cooperarem-com-afd.ghtml",
@@ -3491,7 +3517,13 @@
       "Politica"
     ],
     "summary": "Sessão do Congresso Nacional\nEdilson Rodrigues/Agência Senado\nCâmara e Senado devem começar a analisar nesta quarta-feira (9) as duas propostas do novo pacote de ajuste fiscal do governo Lula (PT). \nNa Câmara, tramita o projeto de lei que aumenta a tributação sobre big techs, ban",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "O Globo",
+        "link": "https://oglobo.globo.com/economia/noticia/2026/12/09/senado-discute-proposta-pec-do-ajuste-fiscal-apos-acordo-que-reduz-corte-de-emendas.ghtml"
+      }
+    ]
   },
   {
     "source": "Valor Econômico",
@@ -4115,29 +4147,5 @@
         "link": "https://oglobo.globo.com/brasil/noticia/2026/12/09/stf-garante-a-povos-indigenas-direito-a-consulta-previa-sobre-obras-publicas.ghtml"
       }
     ]
-  },
-  {
-    "source": "InfoMoney",
-    "title": "Mudança em índice global pode atrair grandes fundos para a Bolsa brasileira, diz Citi",
-    "link": "https://www.infomoney.com.br/onde-investir/mudanca-em-indice-global-pode-atrair-grandes-fundos-para-a-bolsa-brasileira-diz-citi/",
-    "description": "Se a Coreia do Sul for promovida a mercado desenvolvido no MSCI, peso do Brasil no índice de emergentes passaria de 5%, diz André Mazini; para a XP, volta do estrangeiro depende do humor com a IA\nThe post Mudança em índice global pode atrair grandes fundos para a Bolsa brasileira, diz Citi appeared first on InfoMoney.",
-    "published": "2026-12-09T16:00:00+00:00",
-    "themes": [
-      "XP"
-    ],
-    "summary": "Se a Coreia do Sul for promovida a mercado desenvolvido no MSCI, peso do Brasil no índice de emergentes passaria de 5%, diz André Mazini; para a XP, volta do estrangeiro depende do humor com a IA\nThe post Mudança em índice global pode atrair grandes fundos para a Bolsa brasileira",
-    "relevance": 5
-  },
-  {
-    "source": "Folha",
-    "title": "Juros globais mais altos tornam ajuste fiscal brasileiro mais urgente, diz economista-chefe do Citi Brasil",
-    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/juros-globais-mais-altos-tornam-ajuste-fiscal-brasileiro-mais-urgente-diz-economista-chefe-do-citi-brasil.shtml",
-    "description": "A perspectiva de juros globais elevados por mais tempo aumenta a pressão para que o Brasil acelere e aprofunde seu ajuste fiscal, segundo Leonardo Porto, economista-chefe do Citi no Brasil. Para o economista, a mudança no cenário internacional encarece o financiamento e a rolagem das dívidas públicas, o que exige um esforço maior para melhorar a trajetória das contas brasileiras.\nLeia mais (12/09/2026 - 13h00)",
-    "published": "2026-12-09T16:00:00+00:00",
-    "themes": [
-      "Economia"
-    ],
-    "summary": "A perspectiva de juros globais elevados por mais tempo aumenta a pressão para que o Brasil acelere e aprofunde seu ajuste fiscal, segundo Leonardo Porto, economista-chefe do Citi no Brasil. Para o economista, a mudança no cenário internacional encarece o financiamento e a rolagem",
-    "relevance": 5
   }
 ]
