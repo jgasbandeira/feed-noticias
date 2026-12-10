@@ -1,5 +1,18 @@
 [
   {
+    "source": "Valor Econômico",
+    "title": "Bolsa de Tóquio avalia negociações fora do horário regular, seguindo EUA e Ásia",
+    "link": "https://valor.globo.com/financas/noticia/2026/12/10/bolsa-de-tquio-avalia-negociaes-fora-do-horrio-regular-seguindo-eua-e-sia.ghtml",
+    "description": "A Bolsa de Valores de Tóquio (TSE, na sigla em inglês) avançará, no próximo ano, com discussões sobre a introdução de negociações fora do horário regular, em um momento em que mercados dos Estados Unidos e da Ásia buscam ampliar seu período de funcionamento.\n\nAtualmente, as negociações na TSE ocorrem das 9h às 15h30, com uma pausa de uma hora para o almoço. A possibilidade de ampliar esse período já havia sido debatida quando a bolsa estendeu a sessão em 30 minutos, em novembro de 2024. No entanto, gestoras de ativos e corretoras locais se opuseram, argumentando que a medida exigiria mudanças onerosas nos sistemas.\n\nA Bolsa de Nova York (Nyse) e a Nasdaq iniciaram, no domingo, sessões com duração de 23 horas. Na Ásia, a Bolsa de Seul (Coreia do Sul) ampliou o horário de negociação em quatro horas em setembro e estuda implementar um período de 12 horas de negociação no próximo ano. A Bolsa de Hong Kong também está em negociações para estender seu horário de funcionamento. Entre as principais bolsas asiáticas, a TSE passará a ter o período de negociação mais curto.\n\nA bolsa japonesa estabelecerá, no próximo ano, um órgão consultivo que incluirá instituições financeiras e a Agência de Serviços Financeiros do Japão. Uma eventual mudança representaria a quinta ampliação do horário de negociação desde a criação da atual estrutura da TSE, após a Segunda Guerra Mundial.\n\nAs principais propostas envolvem a criação de uma sessão pré-mercado, antes do início das negociações matinais regulares, e uma sessão pós-mercado, após o encerramento do pregão normal.\n\nGestoras de ativos e bancos fiduciários calculam o valor de fundos de investimento e atualizam registros com base nos preços de fechamento das 15h30, o que torna complexa uma simples extensão do horário regular de negociação.\n\n\"Com base nas discussões ocorridas durante a última ampliação, estender o horário regular de negociação representa um obstáculo significativo\", afirmou um executivo da TSE.\n\nA introdução de sessões separadas — pré-mercado e pós-mercado — permitiria à TSE ampliar o tempo total de negociação sem causar grandes transtornos às práticas operacionais já estabelecidas.\n\nA bolsa também deve discutir a pausa para o almoço, que tem início às 11h30. Quando a extensão do horário de negociação foi debatida em 2011, a eliminação desse intervalo chegou a ser cogitada, mas não foi implementada.\n\nPara 2030, a TSE planeja atualizar seu sistema de negociação, conhecido como \"arrowhead\", responsável pelo processamento das ordens dos investidores. A bolsa precisa definir as especificações do sistema e a capacidade de processamento até o final de 2027. Portanto, espera-se que quaisquer discussões sobre a extensão do horário de negociação sejam concluídas até esse prazo.\n\nA possível falta de demanda representa mais um obstáculo. As transações noturnas realizadas por meio de sistemas de negociação proprietários somam apenas dezenas de bilhões de ienes (10 bilhões de ienes equivalem a 62 milhões de dólares) por dia, o que representa menos de 1% do volume total de negociação no Japão.\n\nA baixa liquidez poderia provocar uma maior volatilidade nos preços, ao passo que a detecção de negociações com base em informações privilegiadas (“insider trading”) e outras atividades ilícitas também se tornaria mais custosa.",
+    "published": "2026-12-10T04:32:54+00:00",
+    "themes": [
+      "Mercado Financeiro",
+      "XP"
+    ],
+    "summary": "A Bolsa de Valores de Tóquio (TSE, na sigla em inglês) avançará, no próximo ano, com discussões sobre a introdução de negociações fora do horário regular, em um momento em que mercados dos Estados Unidos e da Ásia buscam ampliar seu período de funcionamento.\n\nAtualmente, as negoc",
+    "relevance": 5
+  },
+  {
     "source": "G1 - Economia",
     "title": "A fase 2 do ajuste fiscal de Lula  - O Assunto #1863",
     "link": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/10/a-fase-2-do-ajuste-fiscal-de-lula-o-assunto-1863.ghtml",
@@ -37,7 +50,13 @@
       "Mercado Financeiro"
     ],
     "summary": "Congresso Nacional discute pacote de medidas de ajuste fiscal\nO Senado adiou para a manhã desta quinta-feira (10) a votação da Proposta de Emenda à Constituição (PEC) que compõe o novo pacote fiscal do governo, com ações de contenção de gastos.\nA proposta enfrentou resistência da",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Valor Econômico",
+        "link": "https://valor.globo.com/politica/noticia/2026/12/10/alcolumbre-cancela-sessao-do-congresso-desta-quinta-para-dar-lugar-a-votacao-da-pec-do-ajuste-fiscal.ghtml"
+      }
+    ]
   },
   {
     "source": "Valor Econômico",
@@ -2960,7 +2979,13 @@
       "Politica"
     ],
     "summary": "Governo de Roraima alegou que mecanismo prejudica desenvolvimento do Estado; decisão da Corte foi unânime",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "O Globo",
+        "link": "https://oglobo.globo.com/brasil/noticia/2026/12/09/stf-garante-a-povos-indigenas-direito-a-consulta-previa-sobre-obras-publicas.ghtml"
+      }
+    ]
   },
   {
     "source": "O Globo",
@@ -4029,6 +4054,10 @@
       {
         "source": "Valor Econômico",
         "link": "https://valor.globo.com/politica/noticia/2026/12/09/relator-inclui-retomada-do-financiamento-privado-de-campanhas-na-pec-do-ajuste-fiscal.ghtml"
+      },
+      {
+        "source": "O Globo",
+        "link": "https://oglobo.globo.com/economia/fabio-graner/post/2026/12/jabuti-na-pec-do-ajuste-fiscal-ameaca-comprometer-esforco-para-recuperar-confianca-do-mercado.ghtml"
       }
     ]
   },
@@ -4132,18 +4161,5 @@
         "link": "https://valor.globo.com/politica/noticia/2026/12/09/senado-diz-ao-stf-que-flavio-bolsonaro-nao-informou-que-deixaria-pais-e-que-emendas-foram-suspensas.ghtml"
       }
     ]
-  },
-  {
-    "source": "InfoMoney",
-    "title": "Dólar a R$ 6,20 em 2027? O que R$ 1,2 bi em opções na B3 revelam sobre o câmbio",
-    "link": "https://www.infomoney.com.br/mercados/opcoes-de-dolar-b3-cambio-2027/",
-    "description": "Levantamento da TopGrafx identifica negociações recorrentes em opções de compra de dólar acima de R$ 6, mas também movimentações em contratos associados a cenários de queda da moeda abaixo de R$ 5,50\nThe post Dólar a R$ 6,20 em 2027? O que R$ 1,2 bi em opções na B3 revelam sobre o câmbio appeared first on InfoMoney.",
-    "published": "2026-12-09T16:07:29+00:00",
-    "themes": [
-      "Economia",
-      "Mercado Financeiro"
-    ],
-    "summary": "Levantamento da TopGrafx identifica negociações recorrentes em opções de compra de dólar acima de R$ 6, mas também movimentações em contratos associados a cenários de queda da moeda abaixo de R$ 5,50\nThe post Dólar a R$ 6,20 em 2027? O que R$ 1,2 bi em opções na B3 revelam sobre ",
-    "relevance": 5
   }
 ]
