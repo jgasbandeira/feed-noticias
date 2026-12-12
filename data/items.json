@@ -1,5 +1,17 @@
 [
   {
+    "source": "Valor Econômico",
+    "title": "Manifestações contra extrema-direita reúnem milhares na Alemanha",
+    "link": "https://valor.globo.com/mundo/noticia/2026/12/12/manifestaes-contra-extrema-direita-renem-milhares-na-alemanha.ghtml",
+    "description": "Milhares foram às ruas da Alemanha, neste sábado (12), para protestar contra a ascensão da extrema direita no país. A defesa da democracia e a proibição da AfD, partido desde a última terça-feira no comando de um dos 16 estados alemães, fato inédito desde o nazismo, deram o tom dos protestos que ocorreram sob frio de zero grau, chuva e neve em mais de 40 cidades.\n\nAinda sem estimativa oficial, mas com adesão de 130 mil, segundo seus organizadores, as manifestações também se voltaram contra o primeiro-ministro, Friedrich Merz. Durante a semana, o premiê declarou que a Alemanha vivia \"um ponto de inflexão profundo\", mas que o país tinha uma \"democracia liberal forte\" e instituições resilientes.As palavras, no entanto, foram entendidas como naturalização. Pesa sobre Merz a desconfiança generalizada de que representantes de seu partido, a CDU, deram alguns dos votos que elegeram Ulrich Siegmund como ministro-presidente (equivalente a governador) da Saxônia-Anhalt.\n\nNa eleição indireta e secreta, o político da AfD recebeu cinco votos a mais do que os 39 que a legenda possui no Parlamento estadual, em Magdeburgo. No dia seguinte, Merz classificou a suspeita como uma \"acusação infame\".\"A calma é o caminho para a acomodação, e não devemos nos acomodar\", alertou em discurso Tim Klüssendorf, secretário-geral do SPD, crítico a Merz, mas também representante do partido que faz parte da sua coalizão de governo.\n\nFoi uma das frases mais amenas ouvidas no Portão de Brandemburgo, em Berlim, em que 30 mil, segundo os organizadores, ou 8.000, segundo a polícia, estavam reunidos para a manifestação.\n\nPara Elif Eralp, do partido A Esquerda, provável futura prefeita da cidade, Merz \"deveria ter se certificado de que nenhum dos deputados da CDU votasse em um governador de extrema direita\".\n\nPouco antes, Lisa Neubauer, ativista climática bastante conhecida no país, sugeriu de maneira ofensiva: \"Enfie sua serenidade em algum outro lugar\".\n\nFelix Banaszak, líder dos Verdes, cobrou a presença dos democratas-cristãos nos protestos. \"Eu gostaria que alguém da CDU tivesse a coragem de vir para cá também.\"\n\nÉ legítimo ser conservador, disse o político, \"mas não é legítimo ficar em casa quando os fascistas estão tomando o poder. Nesse caso, é preciso levantar o traseiro.\"\n\nAlém das críticas ao premiê, outra constante das manifestações foi o apoio à proibição da AfD. Uma moção nesse sentido deve ser votada no Bundesrat, a Câmara Alta do país, na próxima semana. Onze dos 16 estados se dizem a favor da criação de um grupo de trabalho para estudar a constitucionalidade da operação.\n\nÉ uma ideia que sempre volta à tona quando a legenda se sobressai nas urnas. A AfD tem um verdadeiro corolário de manifestações e atos racistas, xenofóbicos e neonazistas e, não à toa, é classificada pelos serviços de segurança como um \"partido de extrema direita comprovada\". O problema, no entanto, é provar se isso tudo é inconstitucional a ponto de basear um pedido de banimento.\n\nNo começo da noite, além dos 8.000 em Berlim, a polícia contabilizava multidões em Hamburgo, com mais de 20 mil pessoas, e Munique, com 6.000. Manifestações também ocorreram em Leipzig, Stuttgart, Frankfurt e Magdeburgo, além de diversas outras cidades.\n\nParte dos atos foi alavancada por representantes da geração Z, que, a exemplo do ocorrido na França e em outros países europeus, protestam contra cortes na educação, a falta de perspectiva profissional e o que veem como imposição do serviço militar.",
+    "published": "2026-12-12T21:33:26+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "Milhares foram às ruas da Alemanha, neste sábado (12), para protestar contra a ascensão da extrema direita no país. A defesa da democracia e a proibição da AfD, partido desde a última terça-feira no comando de um dos 16 estados alemães, fato inédito desde o nazismo, deram o tom d",
+    "relevance": 5
+  },
+  {
     "source": "Folha",
     "title": "O que acontece com sua previdência privada quando você se divorcia?",
     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/blogs/de-grao-em-grao/2026/12/o-que-acontece-com-sua-previdencia-privada-quando-voce-se-divorcia.shtml",
@@ -892,6 +904,10 @@
       {
         "source": "Folha",
         "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/congresso-dos-eua-aprova-lei-de-financiamento-para-evitar-paralisacao-do-governo.shtml"
+      },
+      {
+        "source": "InfoMoney",
+        "link": "https://www.infomoney.com.br/mundo/trump-assina-lei-que-garante-financiamento-publico-para-evitar-paralisacao-do-governo/"
       }
     ]
   },
@@ -2095,6 +2111,10 @@
       {
         "source": "Folha",
         "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/alcolumbre-reconhece-senado-como-instituicao-cientifica-e-abre-caminho-para-despesas-fora-do-arcabouco.shtml"
+      },
+      {
+        "source": "Valor Econômico",
+        "link": "https://valor.globo.com/politica/noticia/2026/12/12/alcolumbre-reconhece-senado-como-instituicao-cientifica-e-abre-caminho-para-despesas-fora-do-arcabouco.ghtml"
       }
     ]
   },
@@ -3896,19 +3916,6 @@
       "Economia"
     ],
     "summary": "As bolsas europeias fecharam em forte queda nesta sexta-feira (11), nfluenciadas pela perspectiva de novos apertos monetários e pelas incertezas em torno dos investimentos em inteligência artificial (IA). O índice pan-europeu Stoxx 600 encerrou as negociações com queda de 0,64%, ",
-    "relevance": 5
-  },
-  {
-    "source": "InfoMoney",
-    "title": "Pacote tira contas do vermelho em 2027, mas não estanca alta da dívida pública",
-    "link": "https://www.infomoney.com.br/economia/pacote-ajuste-fiscal-2027-divida-publica/",
-    "description": "Projeções de XP e Morgan Stanley indicam equilíbrio ou superávit primário no próximo ano, mas cobram reformas estruturais para conter despesas e abrir espaço para queda dos juros.\nThe post Pacote tira contas do vermelho em 2027, mas não estanca alta da dívida pública appeared first on InfoMoney.",
-    "published": "2026-12-11T17:30:00+00:00",
-    "themes": [
-      "Economia",
-      "XP"
-    ],
-    "summary": "Projeções de XP e Morgan Stanley indicam equilíbrio ou superávit primário no próximo ano, mas cobram reformas estruturais para conter despesas e abrir espaço para queda dos juros.\nThe post Pacote tira contas do vermelho em 2027, mas não estanca alta da dívida pública appeared fir",
     "relevance": 5
   }
 ]
