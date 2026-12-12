@@ -1,5 +1,36 @@
 [
   {
+    "source": "Poder360",
+    "title": "Lula agradece a Alcolumbre e Motta por aprovação da PEC fiscal",
+    "link": "https://www.poder360.com.br/poder-governo/lula-agradece-a-alcolumbre-e-motta-por-aprovacao-da-pec-fiscal/",
+    "description": "Ao lado de Janones em live, o presidente diz que não mexerá em “nenhum centavo” dos benefícios sociais do país",
+    "published": "2026-12-12T15:43:50+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "Ao lado de Janones em live, o presidente diz que não mexerá em “nenhum centavo” dos benefícios sociais do país",
+    "relevance": 5
+  },
+  {
+    "source": "O Globo",
+    "title": "Escala 5x2: Lula diz que é contra adiamento pedido por PGR e revela ligação para Gonet: 'Não tem necessidade de atrasar'",
+    "link": "https://oglobo.globo.com/economia/noticia/2026/12/12/escala-5x2-lula-diz-que-e-contra-adiamento-pedido-por-pgr-e-revela-ligacao-para-gonet-nao-tem-necessidade-de-atrasar.ghtml",
+    "description": "O presidente Luiz Inácio Lula da Silva (PT) afirmou que ligou para o procurador-geral da República, Paulo Gonet, e se posicionou contra o pedido da Procuradoria-Geral da República (PGR) ao Supremo Tribunal Federal (STF) para adiar a implementação da escala 5x2, prevista para o dia 16 de dezembro. \nEscala 5x2: Após PGR pedir adiamento, Marinho defende que STF mantenha implementação: 'Não aceitamos nenhum retrocesso'\nApós decisão do STF: Gratificação de juízes por varas acumuladas triplica, para R$ 161 milhões\nEm transmissão nas suas redes sociais, ao lado do deputado federal André Janones (Rede-MG), Lula disse que não há motivos para adiar a entrada em vigor da redução da jornada.\n— Então eu liguei para o procurador-geral. Dizendo para o procurador-geral, eu não concordo com a ideia de pedir adiamento. Então eu vou na live dizer, eu sou contra o adiamento — afirmou o petista.\nDurante a transmissão, Lula fez críticas à ação aberta por entidades ligadas ao comércio e indústria pelo adiamento da implementação da redução de jornada. O petista disse que a emenda foi aprovada no Congresso Nacional, regulamentada pela Presidência da República, por meio do Ministério do Trabalho, e julgada pelo Supremo Tribunal Federal.\n— Eu já fiz um decreto regulamentando, o Ministro do Trabalho já fez todas as portarias regulamentando. Não tem necessidade nenhuma de atrasar. Se tiver algum problema, se resolve numa mesa de conversação — disse o presidente.\nFim da escala 6x1: Calculadora do GLOBO mostra quanto vai valer sua hora extra com a jornada 5x2\nNesta sexta-feira, após a PGR pedir o adiamento da implementação da redução de jornada, o ministro do Trabalho, Luiz Marinho, também se posicionou contra o adiamento. Em publicação nas suas redes sociais, Marinho afirmou que a sua pasta está em contato com diversos setores econômicos que já estão realizando acordos com os trabalhadores.\nA manifestação da PGR foi apresentada nesta sexta-feira em processos relatados pelo ministro Flávio Dino. O STF vai analisar esses processos em julgamento virtual previsto para começar na segunda-feira.\nVeja os bastidores: Impasse da 6x1 na PEC do ajuste fiscal pegou Planalto de surpresa, teve reunião na madrugada e críticas a Camilo\nA PGR não propõe uma data nova. Pede que o Supremo fixe um prazo comum para os três efeitos que, pela emenda, passariam a valer juntos em 16 de dezembro: o teto de 42 horas semanais, a exigibilidade do segundo dia de repouso semanal remunerado e a perda de eficácia das cláusulas de acordos e convenções coletivas incompatíveis com esses limites.",
+    "published": "2026-12-12T15:32:38+00:00",
+    "themes": [
+      "Economia",
+      "Politica"
+    ],
+    "summary": "O presidente Luiz Inácio Lula da Silva (PT) afirmou que ligou para o procurador-geral da República, Paulo Gonet, e se posicionou contra o pedido da Procuradoria-Geral da República (PGR) ao Supremo Tribunal Federal (STF) para adiar a implementação da escala 5x2, prevista para o di",
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Valor Econômico",
+        "link": "https://valor.globo.com/politica/noticia/2026/12/12/lula-diz-que-no-tem-necessidade-nenhuma-de-adiar-a-escala-5x2-e-que-telefonou-para-camilo-e-gonet.ghtml"
+      }
+    ]
+  },
+  {
     "source": "InfoMoney",
     "title": "Jornada menor, folgas negociadas: o que muda com a portaria do MTE",
     "link": "https://www.infomoney.com.br/politica/jornada-menor-folgas-negociadas-o-que-muda-com-a-portaria-do-mte/",
@@ -45,7 +76,13 @@
       "Economia"
     ],
     "summary": "O presidente Luiz Inácio Lula da Silva (PT) defendeu, neste sábado (12), o pacote de ajuste fiscal e afirmou que as medidas têm como objetivo abrir espaço no Orçamento da União para ampliar os investimentos públicos. O petista, no entanto, voltou a descartar mudanças que comprome",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "O Globo",
+        "link": "https://oglobo.globo.com/economia/noticia/2026/12/12/estamos-fazendo-ajuste-no-orcamento-para-ter-mais-dinheiro-para-investir-diz-lula-sobre-pacote-fiscal.ghtml"
+      }
+    ]
   },
   {
     "source": "InfoMoney",
@@ -1517,7 +1554,13 @@
       "Politica"
     ],
     "summary": "Imagem ilustrativa de carne bovina.\nWenderson Araujo/CNA\nA Administração-Geral de Aduanas da China (GACC) anunciou nesta sexta-feira a habilitação de mais sete estabelecimentos brasileiros para exportar carnes ao país asiático, afirmou nesta sexta-feira (11) o Ministério da Agric",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Folha",
+        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/agro/2026/12/china-habilita-mais-sete-estabelecimentos-brasileiros-para-exportacao-de-carnes-diz-ministerio.shtml"
+      }
+    ]
   },
   {
     "source": "Poder360",
@@ -3895,30 +3938,6 @@
       "Politica"
     ],
     "summary": "O Carnaval de 2026 reuniu cerca de 8 milhões de foliões e movimentou aproximadamente R$ 5,7 bilhões no Rio de Janeiro, segundo o Ministério do Turismo. A ocupação dos hotéis da capital chegou a 99,02% na média, de acordo com o HotéisRIO, o sindicato do setor. No país, 300 mil tur",
-    "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "Possível ida de Rafael Fonteles ao MEC gera mais críticas do que apoio nas redes sociais",
-    "link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/possivel-ida-de-rafael-fonteles-ao-mec-gera-mais-criticas-do-que-apoio-nas-redes-sociais.ghtml",
-    "description": "A possibilidade de Rafael Fonteles (PT), assumir o Ministério da Educação no Lula 4 recebeu quase duas manifestações contrárias para cada uma favorável no Instagram e no X. \nEntre as que expressaram preferência clara, 65,4% se opuseram à mudança e 34,6% a apoiaram. Considerando toda a amostra, as críticas representaram 29,9% e o apoio, 15,8%. \nOs dados são de um levantamento inédito da consultoria Arquimedes, que reuniu publicações e comentários sobre a escolha para o MEC entre 8 e 10 de dezembro.\nSegundo a análise, dois argumentos tiveram peso praticamente idêntico entre os contrários. Em 36,% das manifestações de oposição, a principal objeção foi deixar o governo logo após a reeleição. Algumas descreveram uma eventual renúncia como “estelionato eleitoral”. Fonteles foi reeleito com 70,9% dos votos válidos.\nEntre as manifestações contrárias que invocaram o mandato, 74,4% cobraram o compromisso com o eleitor sem fazer uma avaliação pessoal do governador. Outras 10,9% o elogiaram e 14,7% o criticaram.\nAlém disso, a educação do Piauí também entrou no debate e serviu de argumento aos dois lados. Entre os favoráveis, houve quem citasse o desempenho da rede estadual no Índice de Desenvolvimento da Educação Básica (Ideb) e a formação de Fonteles em matemática como credenciais para o MEC. Entre os contrários, apareceram referências ao analfabetismo e críticas aos salários e ao plano de carreira dos professores. \nA projeção do próprio Fonteles dividiu opiniões. Houve quem visse no MEC um caminho para disputar a sucessão de Lula em 2030 e quem questionasse a troca de um governo conquistado nas urnas por uma candidatura incerta. O cálculo de carreira foi o motivo principal de 8,5% das manifestações contrárias.",
-    "published": "2026-12-11T16:19:00+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "A possibilidade de Rafael Fonteles (PT), assumir o Ministério da Educação no Lula 4 recebeu quase duas manifestações contrárias para cada uma favorável no Instagram e no X. \nEntre as que expressaram preferência clara, 65,4% se opuseram à mudança e 34,6% a apoiaram. Considerando t",
-    "relevance": 5
-  },
-  {
-    "source": "NeoFeed",
-    "title": "Setor de rodovias ganha nova operadora com a vitória de construtora maranhense na Rota do Pequi",
-    "link": "https://neofeed.com.br/negocios/setor-de-rodovias-ganha-nova-operadora-com-a-vitoria-de-construtora-maranhense-na-rota-do-pequi/",
-    "description": "A Lucena Infraestrutura estreou no mercado de concessões rodoviárias na manhã de sexta-feira, 11 de dezembro, ao vencer a Way Concessões e o consórcio liderado pela XP no leilão da Rota do Pequi. A construtora maranhense ofereceu desconto de 12,60% sobre a tarifa básica de pedágio para operar o trecho entre Brasília (DF) e Hidrolândia [&#8230;]\nO post Setor de rodovias ganha nova operadora com a vitória de construtora maranhense na Rota do Pequi apareceu primeiro em NeoFeed.",
-    "published": "2026-12-11T16:17:10+00:00",
-    "themes": [
-      "XP"
-    ],
-    "summary": "A Lucena Infraestrutura estreou no mercado de concessões rodoviárias na manhã de sexta-feira, 11 de dezembro, ao vencer a Way Concessões e o consórcio liderado pela XP no leilão da Rota do Pequi. A construtora maranhense ofereceu desconto de 12,60% sobre a tarifa básica de pedági",
     "relevance": 5
   }
 ]
