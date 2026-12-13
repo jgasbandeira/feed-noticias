@@ -1,5 +1,66 @@
 [
   {
+    "source": "Poder360",
+    "title": "Suspeito afirma ter matado prefeito de Rio Bonito",
+    "link": "https://www.poder360.com.br/poder-seguranca-publica/suspeito-afirma-ter-matado-prefeito-de-rio-bonito/",
+    "description": "Preso na 6ª feira (11.dez), Valdemir Macedo alegou vingança pessoal à polícia, que apura se houve motivação política",
+    "published": "2026-12-13T02:17:24+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "Preso na 6ª feira (11.dez), Valdemir Macedo alegou vingança pessoal à polícia, que apura se houve motivação política",
+    "relevance": 5
+  },
+  {
+    "source": "Folha",
+    "title": "União gasta 63 vezes mais com benefícios por transtorno mental do que com prevenção",
+    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/uniao-gasta-63-vezes-mais-com-beneficios-por-transtorno-mental-do-que-com-prevencao.shtml",
+    "description": "O governo federal gastou em 2025 cerca de 63 vezes mais pagando benefícios do que com políticas de prevenção e promoção da saúde mental. Os auxílios, aposentadorias e BPCs (Benefício de Prestação Continuada) que o INSS pagou por diagnósticos como depressão, ansiedade e esquizofrenia somaram R$ 21,2 bilhões. Para prevenção foram R$ 330 milhões.\nLeia mais (12/12/2026 - 23h00)",
+    "published": "2026-12-13T02:00:00+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "O governo federal gastou em 2025 cerca de 63 vezes mais pagando benefícios do que com políticas de prevenção e promoção da saúde mental. Os auxílios, aposentadorias e BPCs (Benefício de Prestação Continuada) que o INSS pagou por diagnósticos como depressão, ansiedade e esquizofre",
+    "relevance": 5
+  },
+  {
+    "source": "Folha",
+    "title": "Fiéis do bitcoin perdem a fé e começam a vender suas criptomoedas",
+    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/fieis-do-bitcoin-perdem-a-fe-e-comecam-a-vender-suas-criptomoedas.shtml",
+    "description": "Alex Boast imaginava que vender seus bitcoins seria como trair um amigo próximo. O escritor, 36, de Surrey, na Inglaterra, começou a comprar a criptomoeda em 2015, quando cada unidade custava apenas US$ 300. Desde então, em meio às muitas altas e baixas do ativo, Boast fez o que qualquer investidor em criptomoedas que se preze faria: manteve suas posições.\nLeia mais (12/12/2026 - 23h00)",
+    "published": "2026-12-13T02:00:00+00:00",
+    "themes": [
+      "Mercado Financeiro"
+    ],
+    "summary": "Alex Boast imaginava que vender seus bitcoins seria como trair um amigo próximo. O escritor, 36, de Surrey, na Inglaterra, começou a comprar a criptomoeda em 2015, quando cada unidade custava apenas US$ 300. Desde então, em meio às muitas altas e baixas do ativo, Boast fez o que ",
+    "relevance": 5
+  },
+  {
+    "source": "Folha",
+    "title": "Governo federal terá de revisar mais de 218 mil contratos com valor de R$ 538 bi devido à reforma tributária",
+    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-federal-tera-de-revisar-mais-de-218-mil-contratos-com-valor-de-r-538-bi-devido-a-reforma-tributaria.shtml",
+    "description": "Mais de 218 mil contratos de prestação de serviços e fornecimento de bens ao governo federal, incluindo limpeza, vigilância, manutenção predial e tecnologia, terão seus valores revisados devido à reforma tributária, que prevê alíquota reduzida de 6,3% para compras governamentais.\nLeia mais (12/12/2026 - 23h00)",
+    "published": "2026-12-13T02:00:00+00:00",
+    "themes": [
+      "Economia",
+      "Politica"
+    ],
+    "summary": "Mais de 218 mil contratos de prestação de serviços e fornecimento de bens ao governo federal, incluindo limpeza, vigilância, manutenção predial e tecnologia, terão seus valores revisados devido à reforma tributária, que prevê alíquota reduzida de 6,3% para compras governamentais.",
+    "relevance": 5
+  },
+  {
+    "source": "Folha",
+    "title": "A cara do ministério Lula 4",
+    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/a-cara-do-ministerio-lula-4.shtml",
+    "description": "O ministério de Lula 4 é menos petista do que a escalação inicial de Lula 3. O PT de São Paulo perde poder. O governo terá mais centro e centrão.\nLeia mais (12/12/2026 - 23h00)",
+    "published": "2026-12-13T02:00:00+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "O ministério de Lula 4 é menos petista do que a escalação inicial de Lula 3. O PT de São Paulo perde poder. O governo terá mais centro e centrão.\nLeia mais (12/12/2026 - 23h00)",
+    "relevance": 5
+  },
+  {
     "source": "G1 - Política",
     "title": "Ajuste fiscal: OAB questiona no STF novas regras para precatórios e ações previdenciárias",
     "link": "https://g1.globo.com/politica/noticia/2026/12/12/ajuste-fiscal-oab-questiona-no-stf-novas-regras-para-precatorios-e-acoes-previdenciarias.ghtml",
@@ -3866,69 +3927,6 @@
       "Economia"
     ],
     "summary": "A LocAgora, empresa especializada na locação de motocicletas por meio de franquias, prepara uma nova etapa de expansão. Fundada pelo empresário Fillipe Félix, a companhia anuncia um plano de investimento de R$ 195 milhões em uma planta industrial em Manaus (AM), destinada à fabri",
-    "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "Lucas Cardoso, CEO da 3X IP, aposta no Pix Automático como sucessor do boleto",
-    "link": "https://oglobo.globo.com/patrocinado/pulse-brand/noticia/2026/12/11/lucas-cardoso-ceo-da-3x-ip-aposta-no-pix-automatico-como-sucessor-do-boleto-1.ghtml",
-    "description": "O boleto bancário, durante décadas um dos principais instrumentos de cobrança do Brasil, começa a enfrentar uma transformação estrutural com o avanço do Pix Automático. De olho nesse movimento, o empresário Lucas Cardoso de Almeida, CEO da 3X Instituição de Pagamento (3X IP), aposta na modernização dos pagamentos recorrentes como um dos principais pilares de crescimento da companhia.\nA estratégia do executivo é posicionar a 3X IP como referência nacional no mercado de iniciação de transações de pagamento, conectando empresas à nova infraestrutura financeira brasileira por meio da tecnologia, da automação e do Open Finance.\nUm mercado bilionário em transformação\nLançado pelo Banco Central em junho de 2025, o Pix Automático permite que consumidores autorizem pagamentos recorrentes diretamente em suas contas, dispensando a necessidade de realizar manualmente cada operação.\nOs números demonstram o potencial desse mercado. Segundo dados do Banco Central, o Pix Automático passou de 4 milhões de transações no primeiro trimestre de 2026 para 9,5 milhões no segundo trimestre, um crescimento de aproximadamente 137%. Somente nos primeiros seis meses do ano, a modalidade movimentou R$ 5,8 bilhões.\nA tecnologia tem potencial para transformar a maneira como empresas de telecomunicações, energia, educação, seguros, academias, condomínios e serviços por assinatura realizam suas cobranças.\nPara essas empresas, a migração do boleto para o Pix Automático pode representar redução da inadimplência, maior previsibilidade de receita e diminuição dos custos operacionais.\nLucas Cardoso aposta no futuro dos pagamentos\nÀ frente da 3X IP, Lucas Cardoso de Almeida direciona sua atuação empresarial para um segmento estratégico do sistema financeiro: a infraestrutura de pagamentos.\nO executivo identifica na evolução do Pix uma oportunidade de negócio que vai além das tradicionais transações bancárias. A proposta é inserir a 3X IP diretamente na cadeia tecnológica responsável pela automação dos recebimentos de empresas brasileiras.\nCom uma visão voltada à escalabilidade, inovação e desenvolvimento de soluções financeiras, Lucas Cardoso busca consolidar a companhia em um mercado historicamente dominado por grandes instituições bancárias.\nA atuação como Iniciadora de Transação de Pagamento (ITP) coloca a empresa em um segmento estratégico do ecossistema financeiro, permitindo a iniciação de pagamentos mediante autorização do consumidor, sem a necessidade de que os recursos transitem pela conta da iniciadora.\n3X IP prepara expansão no mercado financeiro\nComo parte de sua estratégia de crescimento, a 3X IP anunciou planos de expansão de sua estrutura corporativa na Avenida Brigadeiro Faria Lima, em São Paulo, um dos principais centros financeiros da América Latina.\nO planejamento da companhia também contempla investimentos em infraestrutura tecnológica, cibersegurança e desenvolvimento de soluções voltadas a empresas que atualmente dependem do boleto bancário para receber suas mensalidades.\nA combinação entre tecnologia proprietária, atuação regulada e capacidade de integração com diferentes negócios faz parte da estratégia de Lucas Cardoso para ampliar a presença da 3X IP no mercado nacional.\nO início de uma nova era para as cobranças no Brasil\nAssim como o Pix transformou as transferências bancárias e modificou os hábitos financeiros dos brasileiros, sua modalidade automática tem potencial para provocar uma mudança semelhante no mercado de cobranças recorrentes.\nEmbora o boleto bancário ainda desempenhe um papel relevante na economia, a tendência de automação dos pagamentos abre espaço para novos protagonistas no setor financeiro.\nÉ nessa transformação que Lucas Cardoso concentra sua estratégia empresarial: posicionar a 3X IP não apenas como uma instituição de pagamento, mas como uma fornecedora de infraestrutura tecnológica para a próxima geração dos serviços financeiros brasileiros.",
-    "published": "2026-12-11T18:21:52+00:00",
-    "themes": [
-      "Economia",
-      "Mercado Financeiro",
-      "XP"
-    ],
-    "summary": "O boleto bancário, durante décadas um dos principais instrumentos de cobrança do Brasil, começa a enfrentar uma transformação estrutural com o avanço do Pix Automático. De olho nesse movimento, o empresário Lucas Cardoso de Almeida, CEO da 3X Instituição de Pagamento (3X IP), apo",
-    "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "Eloizio Durães une educação e inclusão social numa trajetória de transformação",
-    "link": "https://oglobo.globo.com/patrocinado/pulse-brand/noticia/2026/12/11/eloizio-duraes-une-educacao-e-inclusao-social-numa-trajetoria-de-transformacao-1.ghtml",
-    "description": "Uma iniciativa de inclusão digital criada em 2003 no Jaguaré, bairro da zona oeste de São Paulo, tornou-se o ponto de partida de uma trajetória dedicada à educação e à assistência social. Idealizado pelo empresário do setor alimentício Eloizio Gomes Afonso Durães, o projeto nasceu da percepção de que crianças e adolescentes da comunidade tinham acesso limitado à tecnologia e precisavam de oportunidades para ampliar sua formação.\nA proposta inicial consistia na oferta de aulas básicas de informática em uma sala equipada com computadores. Naquele período, quando o acesso à internet ainda não estava tão disseminado entre as famílias brasileiras, o domínio das ferramentas digitais representava uma possibilidade de aproximação com novas formas de conhecimento e de preparação para o mercado de trabalho.\nDurante as primeiras atividades, entretanto, foram identificadas dificuldades de leitura e escrita entre os participantes. A constatação levou à revisão do formato original do projeto, que passou a incorporar o reforço escolar e ações de alfabetização. A mudança permitiu que o ensino de informática fosse associado ao desenvolvimento de competências fundamentais para a aprendizagem.\nAinda em 2003, o empresário criou a Fundação Gentil Afonso Durães, entidade sem fins lucrativos que recebeu o nome de seu pai. A formalização da iniciativa estabeleceu as bases para a continuidade das atividades, com uma estrutura voltada ao planejamento e à organização dos serviços oferecidos à comunidade. O trabalho passou a considerar também as condições sociais das famílias atendidas.\nA ampliação das atividades ocorreu a partir das necessidades identificadas no cotidiano dos participantes. Além do acompanhamento educacional, foram incorporadas ações de assistência alimentar, com refeições e distribuição de cestas básicas, iniciativas relacionadas à saúde e transporte para os alunos. A cultura também ganhou espaço na programação, por meio de atividades como coral e teatro.\nA integração dessas diferentes frentes reflete uma abordagem que considera a educação em seu contexto social. A permanência de crianças e adolescentes em atividades de formação depende de fatores que vão além da disponibilidade de professores e materiais didáticos. Alimentação, deslocamento e oportunidades de convivência são elementos que podem interferir diretamente na participação dos estudantes.\nEm 2005, a experiência desenvolvida no Jaguaré ultrapassou as fronteiras paulistas. Iniciativas inspiradas no projeto chegaram a São Luís, no Maranhão, João Pessoa, na Paraíba, e Recife, em Pernambuco. A expansão manteve a educação e a inclusão social como eixos centrais, respeitando as particularidades das comunidades e as diferentes demandas encontradas em cada região.\nParalelamente ao trabalho social, Eloizio Durães manteve sua atuação empresarial no setor alimentício. A experiência com planejamento, administração de recursos e organização de processos contribuiu para a estruturação das atividades da fundação. A convivência entre essas duas áreas evidencia a possibilidade de aplicar conhecimentos de gestão empresarial à organização de iniciativas de interesse coletivo.\nAo longo dos anos, a instituição passou por processos de modernização administrativa e adotou o modelo de Organização Social. A evolução institucional esteve associada ao fortalecimento da governança, da transparência e da capacidade de gestão, aspectos relevantes para a continuidade de projetos desenvolvidos no terceiro setor e para o acompanhamento das atividades realizadas.\nA trajetória do empresário também contempla a literatura. Autor de livros dedicados a memórias, espiritualidade, poesia e reflexões sobre a vida, Durães encontrou na produção literária outra possibilidade de contribuir com causas sociais. Iniciativas de comercialização de suas obras destinaram recursos a instituições beneficentes, aproximando a atividade cultural das ações de solidariedade.\nA experiência evidencia o papel do investimento social privado.\nMais de duas décadas depois da criação da fundação, a história de Eloizio Gomes Afonso Durães reúne empreendedorismo, educação, cultura e assistência social. Embora não haja, no material apresentado, um levantamento consolidado do número de beneficiários, a diversificação das atividades e a expansão territorial ajudam a dimensionar a evolução do projeto. A iniciativa que começou com aulas de informática passou a integrar diferentes instrumentos de inclusão e desenvolvimento humano.",
-    "published": "2026-12-11T18:19:49+00:00",
-    "themes": [
-      "Mercado Financeiro"
-    ],
-    "summary": "Uma iniciativa de inclusão digital criada em 2003 no Jaguaré, bairro da zona oeste de São Paulo, tornou-se o ponto de partida de uma trajetória dedicada à educação e à assistência social. Idealizado pelo empresário do setor alimentício Eloizio Gomes Afonso Durães, o projeto nasce",
-    "relevance": 5
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "Eloizio Gomes Afonso Durães conecta literatura, negócios e investimento social",
-    "link": "https://valor.globo.com/patrocinado/pulse-brand/noticia/2026/12/11/eloizio-gomes-afonso-duraes-conecta-literatura-negocios-e-investimento-social-1.ghtml",
-    "description": "A diversificação das iniciativas de responsabilidade social tem levado empresários a buscar alternativas para mobilizar recursos e ampliar o alcance de projetos comunitários. Na trajetória de Eloizio Gomes Afonso Durães, empresário do setor alimentício e fundador da Fundação Gentil Afonso Durães, a literatura passou a integrar esse movimento. Autor de obras que abordam memórias, espiritualidade, poesia e reflexões sobre a vida, ele associou a comercialização de livros à destinação integral dos recursos a instituições beneficentes.\nA iniciativa estabelece uma conexão entre a produção cultural e o financiamento de atividades sociais. Ao incorporar uma finalidade solidária à venda de exemplares, o empresário amplia as possibilidades de participação da sociedade no apoio ao terceiro setor.\nA experiência de Durães na cadeia de alimentos antecede sua atuação filantrópica. O trabalho com fornecedores, estoques, distribuição e controle de qualidade contribuiu para a formação de uma visão administrativa orientada pelo planejamento e pela organização de processos. Esses conhecimentos encontram aplicação também na gestão de instituições sociais, nas quais a continuidade dos serviços depende da capacidade de administrar recursos e estabelecer prioridades.\nEm 2003, no bairro do Jaguaré, na zona oeste de São Paulo, o empresário identificou dificuldades de acesso à informática entre crianças e adolescentes da comunidade. A oferta de aulas introdutórias foi o primeiro passo de uma iniciativa que incorporou o reforço escolar após a identificação de obstáculos relacionados à leitura. A experiência deu origem à Fundação Gentil Afonso Durães, instituição batizada em homenagem ao pai do empresário.\nCom o desenvolvimento das atividades, a fundação passou a reunir ações educacionais, culturais e assistenciais. Coral, teatro, distribuição de refeições e cestas básicas, iniciativas relacionadas à saúde e transporte dos participantes foram incorporados ao trabalho.\nA partir de 2005, o projeto avançou para o Nordeste, com iniciativas em São Luís, João Pessoa e Recife. A expansão exigiu adaptações às características das comunidades atendidas, preservando a educação e a assistência como eixos de atuação. A experiência ilustra um desafio comum às organizações do terceiro setor: reproduzir iniciativas em diferentes localidades sem desconsiderar as particularidades econômicas e sociais de cada território.\nNa dimensão administrativa, a modernização dos processos e a adoção do modelo de Organização Social integraram o amadurecimento institucional da fundação. A profissionalização da gestão representa um componente importante para entidades que precisam conciliar objetivos comunitários, transparência na utilização dos recursos e continuidade operacional. A experiência empresarial pode contribuir para essa estruturação, desde que respeitadas as especificidades da atuação social.\nA produção literária de Eloizio Gomes Afonso Durães acrescenta outra perspectiva a esse percurso. Em vez de concentrar seus textos em técnicas de administração, o autor explora experiências pessoais, valores familiares e questões relacionadas à espiritualidade. A escrita funciona como instrumento de preservação da memória e de compartilhamento de aprendizados de uma trajetória que também inclui o acompanhamento do agronegócio.\nA destinação beneficente dos recursos provenientes dos livros aproxima a atividade cultural de uma discussão econômica relevante: a diversificação das fontes de financiamento das organizações sociais. Embora a comercialização de obras não assegure, isoladamente, receitas regulares, ela pode complementar outras formas de captação e ampliar o envolvimento de leitores com causas de interesse coletivo.\nNesse contexto, a relação entre literatura e educação ganha significado adicional. A leitura, identificada como uma necessidade entre os primeiros participantes das atividades no Jaguaré, tornou-se também um meio de mobilização social por meio da produção do empresário. A conexão entre essas duas experiências demonstra como iniciativas desenvolvidas em momentos distintos podem convergir para objetivos semelhantes.\nA trajetória de Durães reúne, assim, elementos de gestão empresarial, investimento social e produção cultural. A integração dessas frentes oferece uma perspectiva sobre o papel da iniciativa privada na construção de alternativas de apoio ao terceiro setor, especialmente quando a mobilização de recursos está associada à educação e à participação da sociedade.",
-    "published": "2026-12-11T18:16:57+00:00",
-    "themes": [
-      "Mercado Financeiro"
-    ],
-    "summary": "A diversificação das iniciativas de responsabilidade social tem levado empresários a buscar alternativas para mobilizar recursos e ampliar o alcance de projetos comunitários. Na trajetória de Eloizio Gomes Afonso Durães, empresário do setor alimentício e fundador da Fundação Gent",
-    "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "Governador eleito, Cleitinho fará show de abertura no aniversário de BH para Ferrugem, Alexandre Pires e Belo",
-    "link": "https://oglobo.globo.com/blogs/sonar-a-escuta-das-redes/post/2026/12/governador-eleito-cleitinho-fara-show-de-abertura-no-aniversario-de-bh-para-ferrugem-alexandre-pires-e-belo.ghtml",
-    "description": "Governador eleito por Minas Gerais, Cleitinho Azevedo (Republicanos) fará uma apresentação de pagode em um evento que celebra o aniversário da capital Belo Horizonte, neste sábado. O senador vai abrir para artistas como Ferrugem, Alexandre Pires e Belo numa apresentação na parte externa do estádio Mineirinho. \nTarcísio defende redução da maioridade penal: ‘A sociedade está clamando por justiça’\n‘Pode marcar sempre’: Mensagens mostram que Vorcaro deu ‘carta branca’ para Rueda usar avião\nNas redes sociais, os internautas se divertiram com o anúncio de que o futuro governador irá abrir um evento de pagode. Um usuário comentou na rede X que \"isso é muito esquete de comédia\", enquanto outro declarou \"não acreditar\" no ato inusitado. \nInitial plugin text\nInitial plugin text\nCleitinho, acompanhado de sua banda de pagode, dividirá o palco principal com três bandas da capital mineira, escolhidas pelo público por meio de uma votação nas redes sociais do evento. Antes de migrar da cadeira Legislativa para o Executivo, o político de Divinópolis também se apresentará na sua cidade Natal numa festa de Réveillon. \nAntes de entrar para a política, o senador do Republicanos conciliava o trabalho no sacolão da família com apresentações musicais por Divinópolis. Gravações do \"Cleitinho Elétrico\", como \"Opala do Cleitinho\" e \"Bombril\", podem ser encontradas em plataformas digitais. Ele é creditado como autor e letrista das canções do álbum \"As Melhores do Cleitinho\".\nInitial plugin text",
-    "published": "2026-12-11T18:16:06+00:00",
-    "themes": [
-      "Politica",
-      "XP"
-    ],
-    "summary": "Governador eleito por Minas Gerais, Cleitinho Azevedo (Republicanos) fará uma apresentação de pagode em um evento que celebra o aniversário da capital Belo Horizonte, neste sábado. O senador vai abrir para artistas como Ferrugem, Alexandre Pires e Belo numa apresentação na parte ",
-    "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "Janja na diplomação: 'Precisamos de mais mulheres de toga'",
-    "link": "https://oglobo.globo.com/blogs/vera-magalhaes/coluna/2026/12/janja-na-diplomacao-precisamos-de-mais-mulheres-de-toga.ghtml",
-    "description": "Os bastidores da diplomação de Lula no Tribunal Superior Eleitoral, na quinta-feira, foram palco para novas cobranças ao presidente em relação ao preenchimento da vaga de Luís Barroso no Supremo Tribunal Federal. \nEm todas elas, Lula desconversou quanto ao prazo em que fará a escolha e ao nome que pretende indicar. \nNuma sala em que estavam os presidentes dos Três Poderes, ministros do governo, das cortes superiores e outros políticos, o presidente do STF, Edson Fachin, voltou a puxar o assunto com o presidente.\nSegundo presentes, Fachin falou sobre situações de empate em casos importantes no plenário e na Turma devido à vacância, e ao acúmulo de processos no gabinete que era de Barroso. De novo não falou em nomes.\nLula ouviu, mas não chegou a adiantar como pretende lidar com o impasse que se criou em torno da indicação.\nDiante do surgimento do tema, a primeira-dama Janja da Silva, que tem sido uma das principais defensoras da escolha de uma mulher negra para a mais alta corte do país, olhou ao redor e, diante da evidência de que apenas uma entre os integrantes do TSE é mulher, pontificou: “Precisamos de mais mulheres de toga”.\nNem assim Lula deu pistas de que esteja levando esse critério em consideração para a escolha que vem adiando há meses. “Mas eu ainda tenho três vagas”, limitou-se a dizer o presidente reeleito.",
-    "published": "2026-12-11T18:14:08+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "Os bastidores da diplomação de Lula no Tribunal Superior Eleitoral, na quinta-feira, foram palco para novas cobranças ao presidente em relação ao preenchimento da vaga de Luís Barroso no Supremo Tribunal Federal. \nEm todas elas, Lula desconversou quanto ao prazo em que fará a esc",
     "relevance": 5
   }
 ]
