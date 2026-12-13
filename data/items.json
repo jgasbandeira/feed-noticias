@@ -12,6 +12,18 @@
     "relevance": 5
   },
   {
+    "source": "Estadão",
+    "title": "São Paulo vence ranking econômico e cresce mesmo sobre base alta",
+    "link": "https://www.estadao.com.br/economia/sao-paulo-vence-ranking-economico-e-cresce-mesmo-sobre-base-alta/",
+    "description": "",
+    "published": "2026-12-13T08:30:00+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "São Paulo vence ranking econômico e cresce mesmo sobre base alta",
+    "relevance": 5
+  },
+  {
     "source": "InfoMoney",
     "title": "FIIs têm desconto maior que na pandemia; gestores veem oportunidade em 2027",
     "link": "https://www.infomoney.com.br/onde-investir/fiis-desconto-maior-que-pandemia-onde-investir-2027/",
@@ -3859,17 +3871,5 @@
         "link": "https://valor.globo.com/politica/noticia/2026/12/11/fachin-diz-que-stf-poder-deliberar-sobre-a-volta-do-financiamento-empresarial-de-campanhas-aprovado-pelo-congresso.ghtml"
       }
     ]
-  },
-  {
-    "source": "O Globo",
-    "title": "A reação na cúpula do PT à mudança de Camilo Santana na escala 6x1 na PEC do ajuste fiscal",
-    "link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/a-reacao-na-cupula-do-pt-a-mudanca-de-camilo-santana-na-escala-6x1-na-pec-do-ajuste-fiscal.ghtml",
-    "description": "A inclusão de uma emenda que alterou a escala 5x2 na PEC do ajuste fiscal, relatada por Camilo Santana (PT-CE), mobilizou o Diretório Nacional do PT no início da madrugada desta quinta-feira. Em meio à imediata reação negativa nas redes sociais à mudança no texto, o secretário nacional de Comunicação do partido, Éden Valadares, enviou uma mensagem em um grupo de WhatsApp da cúpula da legenda questionando o \"jabuti\". Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-    "published": "2026-12-11T20:22:00+00:00",
-    "themes": [
-      "Economia"
-    ],
-    "summary": "A inclusão de uma emenda que alterou a escala 5x2 na PEC do ajuste fiscal, relatada por Camilo Santana (PT-CE), mobilizou o Diretório Nacional do PT no início da madrugada desta quinta-feira. Em meio à imediata reação negativa nas redes sociais à mudança no texto, o secretário na",
-    "relevance": 5
   }
 ]
