@@ -1,5 +1,30 @@
 [
   {
+    "source": "O Globo",
+    "title": "Dino antecipa voto para manter início da jornada 5x2 em 16 de dezembro",
+    "link": "https://oglobo.globo.com/economia/noticia/2026/12/13/dino-vota-para-manter-inicio-da-jornada-5x2-em-16-de-dezembro.ghtml",
+    "description": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF), antecipou neste domingo o seu voto para manter o início da transição para a jornada de 42 horas semanais em 16 de dezembro, com dois dias de repouso remunerado. O relator propõe que, na falta de acordo coletivo, a carga horária seja distribuída em cinco jornadas de até 8h24, sem pagamento de horas extras pelos 24 minutos que excedem a oitava hora diária.\nO julgamento das ações que questionam as regras da transição para a escala 5x2 começa nesta segunda-feira, em sessão virtual, e vai até terça. O voto de Dino mantém o cronograma da emenda constitucional, que prevê a redução gradual da jornada e a garantia de dois dias de descanso semanal remunerado. \nDino afirma que a redução da jornada não pode resultar em corte salarial e propõe que, como regra, os dois dias de descanso sejam usufruídos na mesma semana, um deles preferencialmente no domingo. A negociação coletiva poderá estabelecer outra distribuição da jornada e, excepcionalmente, adiar a fruição dos repousos, desde que preserve os dois dias de descanso.\nO voto também mantém os regimes especiais de trabalho que forem compatíveis com a emenda e propõe reduzir de um ano para 180 dias o prazo para o poder público responder a pedidos de reequilíbrio de contratos administrativos. A proposta ainda será analisada pelos demais ministros do STF.\n(Em atualização)",
+    "published": "2026-12-13T20:21:07+00:00",
+    "themes": [
+      "Politica",
+      "Mercado Financeiro"
+    ],
+    "summary": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF), antecipou neste domingo o seu voto para manter o início da transição para a jornada de 42 horas semanais em 16 de dezembro, com dois dias de repouso remunerado. O relator propõe que, na falta de acordo coletivo, a carga h",
+    "relevance": 5
+  },
+  {
+    "source": "Valor Econômico",
+    "title": "Novo premiê de Israel prepara primeiro encontro com Trump",
+    "link": "https://valor.globo.com/mundo/noticia/2026/12/13/novo-premie-de-israel-prepara-primeiro-encontro-com-trump.ghtml",
+    "description": "O primeiro-ministro de Israel, Gadi Eisenkot, está fazendo os preparativos para realizar seu primeiro encontro com o presidente dos Estados Unidos, Donald Trump, disseram neste domingo pessoas com conhecimento do assunto.\nA reunião deverá ocorrer em Mar-a-Lago, clube do presidente americano em Palm Beach, na Flórida, afirmaram as fontes, que pediram para não ser identificadas antes do anúncio da viagem. Trump deverá se reunir com Eisenkot na Flórida já na semana que começa em 20 de dezembro, segundo uma autoridade americana.\nEisenkot também conversou neste domingo com a presidente da Comissão Europeia, Ursula von der Leyen, e a convidou a visitar Israel, informou o gabinete do primeiro-ministro em comunicado.\nMais cedo, o site Axios noticiou os planos para uma reunião entre Eisenkot e Trump em solo americano, citando autoridades americanas não identificadas. Não houve comentários imediatos do gabinete de Eisenkot nem da Casa Branca.\nEisenkot assumiu o poder na semana passada, após desbancar, por uma estreita margem, o veterano primeiro-ministro Benjamin Netanyahu. Trump conversou pela primeira vez por telefone com Eisenkot após as eleições inconclusivas de 27 de outubro em Israel, quando o ex-chefe das Forças Armadas foi encarregado de formar uma nova coalizão de governo.",
+    "published": "2026-12-13T20:08:47+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "O primeiro-ministro de Israel, Gadi Eisenkot, está fazendo os preparativos para realizar seu primeiro encontro com o presidente dos Estados Unidos, Donald Trump, disseram neste domingo pessoas com conhecimento do assunto.\nA reunião deverá ocorrer em Mar-a-Lago, clube do president",
+    "relevance": 5
+  },
+  {
     "source": "InfoMoney",
     "title": "Bancos se mobilizam para barrar teto de juros do cartão de crédito nos EUA",
     "link": "https://www.infomoney.com.br/mundo/bancos-se-mobilizam-para-barrar-teto-de-juros-do-cartao-de-credito-nos-eua/",
@@ -21,7 +46,13 @@
       "Politica"
     ],
     "summary": "Em meio ao racha dentro do PL, a senadora eleita Michelle Bolsonaro (PL-DF) usou as redes sociais para responder às cobranças de Flávio Bolsonaro (PL-RJ), seu enteado, sobre o apoio à candidatura de Rogério Marinho (PL-RN) à presidência do Senado. Mesmo dos Estados Unidos, Flávio",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "InfoMoney",
+        "link": "https://www.infomoney.com.br/politica/michelle-nutre-suspense-sobre-voto-na-eleicao-do-senado-mesmo-apos-cobranca-de-flavio/"
+      }
+    ]
   },
   {
     "source": "NeoFeed",
@@ -3823,29 +3854,5 @@
         "link": "https://valor.globo.com/politica/noticia/2026/12/12/alcolumbre-reconhece-senado-como-instituicao-cientifica-e-abre-caminho-para-despesas-fora-do-arcabouco.ghtml"
       }
     ]
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "Governo Lula cumprimenta futuro primeiro-ministro de Israel e diz esperar retomada do diálogo",
-    "link": "https://valor.globo.com/brasil/noticia/2026/12/11/governo-lula-cumprimenta-futuro-primeiro-ministro-de-israel-e-diz-esperar-retomada-do-dialogo.ghtml",
-    "description": "O governo do presidente Luiz Inácio Lula da Silva (PT) cumprimentou, nesta sexta-feira (10), o futuro primeiro-ministro de Israel, Gadi Eisenkot, e desejou êxito na sua gestão. Em nota, o Palácio Itamaraty disse esperar uma nova etapa das relações entre Brasil e Israel, com retomada de diálogo e cooperação entre os países.\n\"Esperamos que este momento abra uma nova etapa nas relações entre Brasil e Israel, marcada pela retomada do diálogo e pelo fortalecimento da cooperação. A presença histórica da comunidade judaica no Brasil e sua contribuição para a formação da sociedade brasileira conferem especial significado aos laços entre nossos povos\", afirmou o governo Lula, em nota.\nNa publicação, a gestão petista diz esperar, também, que o novo governo israelense se engaje de \"forma construtiva\" nos esforços por uma pacificação no Oriente Médio. Isso, segundo a nota, \"depende da implementação da solução de dois Estados, com um Estado da Palestina independente e viável, vivendo lado a lado com Israel, em paz e segurança, dentro das fronteiras de 1967, incluindo a Faixa de Gaza e a Cisjordânia, tendo Jerusalém Oriental como sua capital\".\nEm seguida, o governo brasileiro também pediu para que a nova gestão israelense adote \"medidas concretas\" para pôr fim à violência na Faixa de Gaza e na Cisjordânia, proteger a população civil e encerrar a política de assentamentos ilegais nos Territórios Palestinos Ocupados.\nNesta sexta-feira, Eisenkot conseguiu a aprovação do Parlamento de Israel para formar o novo governo do país. O ex-chefe do Estado-Maior das Forças Armadas e líder do partido Yashar será a 15ª pessoa a ocupar o cargo de primeiro-ministro e deve tomar posse em breve, em substituição a Benjamin Netanyahu.\nA chegada de Eisenkot ao poder ocorre após mais de um mês de intensas negociações entre os partidos israelenses, depois de as eleições não terem dado nem ao ex-chefe militar, de centro-direita, nem a Netanyahu maioria parlamentar para formar um governo. Em discurso antes da votação, Eisenkot prometeu “mudar a direção para a qual o país avança aceleradamente, acalmar os ânimos, iniciar a tarefa de superar as divisões e restaurar o espírito de Estado”.",
-    "published": "2026-12-11T22:55:37+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "O governo do presidente Luiz Inácio Lula da Silva (PT) cumprimentou, nesta sexta-feira (10), o futuro primeiro-ministro de Israel, Gadi Eisenkot, e desejou êxito na sua gestão. Em nota, o Palácio Itamaraty disse esperar uma nova etapa das relações entre Brasil e Israel, com retom",
-    "relevance": 5
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "STF poderá deliberar sobre a volta do financiamento empresarial de campanha eleitoral, diz Fachin",
-    "link": "https://valor.globo.com/politica/noticia/2026/12/11/fachin-diz-que-stf-poder-deliberar-sobre-a-volta-do-financiamento-empresarial-de-campanhas-aprovado-pelo-congresso.ghtml",
-    "description": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, disse nesta sexta-feira (11) que a Corte poderá deliberar sobre a volta do financiamento empresarial de campanhas eleitorais, aprovado pelo Congresso. Em 2015, a Corte proibiu a doação de empresas para candidatos nas eleições.\n\n“Esse é um universo que não tem resposta ideal”, disse, ao ser questionado sobre a volta do financiamento empresarial. Fachin lembrou que as doações empresariais foram proibidas em meio à “críticas contundentes àquela forma de financiamento, pela corrupção que gerou no Brasil”, e adotou-se o financiamento público “como uma espécie de vacina à utilização indevida dos respectivos fundos dos partidos políticos”. \nLeia também: \nRetorno de doação empresarial é retrocesso, dizem especialistas\nFachin reclama da demora de Lula para indicar ministro para o STF\nFachin diz cuidar da imagem do STF ao não colocar nada 'debaixo do tapete'\n\nEm 2015, a proibição foi feita depois de escândalos de corrupção e caixa dois como o mensalão, o petrolão e a Operação Lava-Jato. Em 2017, foi aprovado o financiamento público de campanha. \n\n“O problema é que o financiamento público aos poucos foi evidenciando ter muitas deficiências e o Congresso fez um juízo de valor no sentido de entender que as deficiências eram maiores do que as virtudes e voltou ao outro sistema”, disse Fachin. \n“Se isso for submetido ao Supremo Tribunal Federal, iremos examinar e obviamente deliberar”, afirmou o magistrado, depois de participar do encerramento do seminário internacional sobre integridade e transparência do Poder Judiciário, promovido pelo Conselho Nacional de Justiça (CNJ), em São Paulo.\n\nFachin \nAlejandro Zambrana/STF",
-    "published": "2026-12-11T22:53:52+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, disse nesta sexta-feira (11) que a Corte poderá deliberar sobre a volta do financiamento empresarial de campanhas eleitorais, aprovado pelo Congresso. Em 2015, a Corte proibiu a doação de empresas para candidatos nas e",
-    "relevance": 5
   }
 ]
