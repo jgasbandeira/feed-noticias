@@ -12,6 +12,18 @@
     "relevance": 5
   },
   {
+    "source": "Financial Times",
+    "title": "Chip-backed AI debt deals surpass $200bn",
+    "link": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1",
+    "description": "New asset class to outpace data centre debt in coming years but lenders could be exposed to risk of depreciation",
+    "published": "2026-12-13T21:00:07+00:00",
+    "themes": [
+      "Asset"
+    ],
+    "summary": "New asset class to outpace data centre debt in coming years but lenders could be exposed to risk of depreciation",
+    "relevance": 5
+  },
+  {
     "source": "Valor Econômico",
     "title": "Dino se antecipa a julgamento no STF e vota para não adiar o fim da escala 6x1",
     "link": "https://valor.globo.com/brasil/noticia/2026/12/13/dino-se-antecipa-a-julgamento-no-stf-e-vota-para-nao-adiar-o-fim-da-escala-6x1.ghtml",
@@ -3851,23 +3863,5 @@
     ],
     "summary": "O presidente nacional do Partido Liberal (PL), Valdemar Costa Neto, se reuniu, nesta sexta-feira (11), nos Estados Unidos, com o senador Flávio Bolsonaro (PL-RJ) e o ex-deputado federal Eduardo Bolsonaro. O encontro ocorreu em meio a uma crise interna na sigla, marcada por diverg",
     "relevance": 5
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "Cade abre investigação contra a Meta por restrições à oferta de serviços de IA no WhatsApp",
-    "link": "https://valor.globo.com/empresas/noticia/2026/12/11/cade-abre-investigao-contra-a-meta-por-restries-oferta-de-servios-de-ia-no-whatsapp.ghtml",
-    "description": "A área técnica do Conselho Administrativo de Defesa Econômica (Cade) instaurou nesta sexta-feira (11) um processo administrativo contra as empresas WhatsApp LLC e Facebook Serviços Online do Brasil, integrantes do grupo Meta, para apurar possíveis infrações à ordem econômica relacionadas às restrições impostas à oferta de serviços de inteligência artificial (IA) de terceiros por meio do WhatsApp.\n\nA investigação começou em dezembro de 2025, a partir de representações apresentadas pelas empresas responsáveis pelos assistentes de inteligência artificial Luzia e Zapia, após a alteração unilateral dos termos de uso da plataforma WhatsApp Business. As novas regras passaram a proibir o uso da plataforma por provedores de inteligência artificial que ofertassem essa tecnologia como funcionalidade principal de seus serviços. A Meta manteve a disponibilização de seu próprio assistente, o Meta AI, no aplicativo.\n\nDurante a investigação, a área técnica do Cade identificou indícios de que a Meta estaria utilizando sua posição dominante no mercado de aplicativos de comunicação interpessoal para favorecer sua atuação no mercado de assistentes de inteligência artificial, por meio da restrição do acesso de concorrentes a um importante canal de distribuição de seus serviços. \n\nNa investigação, a SG/Cade já havia determinado a adoção de medida preventiva para suspender as restrições introduzidas pela Meta e assegurar o restabelecimento das condições de acesso à plataforma vigentes antes da alteração contratual. A decisão foi posteriormente confirmada, por unanimidade, pelo Tribunal do Cade. \n\nA Superitendência Geral (SG)/Cade também autuou a empresa por descumprimento da medida preventiva, por causa da implementação de política de cobrança específica para provedores de inteligência artificial, cujas condições econômicas, na avaliação da SG, reproduziam os efeitos exclusionários da proibição originalmente estabelecida.  \n\nEm nota, o Cade aponta que as práticas comerciais da Meta relacionadas à oferta de serviços de inteligência artificial por meio do WhatsApp também são objeto de investigações por autoridades de defesa da concorrência em outras jurisdições, como União Europeia e Reino Unido.\n\nCom a instauração do processo administrativo, as empresas serão notificadas para apresentar suas defesas e indicar as provas que entenderem pertinentes. Ao final da instrução, a área técnica vai emitir parecer pela condenação ou pelo arquivamento do caso, que será encaminhado ao Tribunal do Cade, responsável pela decisão final.\n\nEm caso de condenação, as empresas estarão sujeitas às sanções previstas na Lei nº 12.529/2011, incluindo multas e a eventual imposição de medidas destinadas à cessação das práticas anticoncorrenciais e de seus efeitos.\n\n\nPexels",
-    "published": "2026-12-11T23:27:39+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "A área técnica do Conselho Administrativo de Defesa Econômica (Cade) instaurou nesta sexta-feira (11) um processo administrativo contra as empresas WhatsApp LLC e Facebook Serviços Online do Brasil, integrantes do grupo Meta, para apurar possíveis infrações à ordem econômica rela",
-    "relevance": 5,
-    "related": [
-      {
-        "source": "O Globo",
-        "link": "https://oglobo.globo.com/economia/tecnologia/noticia/2026/12/13/cade-abre-processo-contra-a-meta-retricoes-a-oferta-de-servicos-de-ia-no-whatsapp.ghtml"
-      }
-    ]
   }
 ]
