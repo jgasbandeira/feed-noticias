@@ -1,5 +1,17 @@
 [
   {
+    "source": "G1 - Política",
+    "title": "Governo Lula cria grupo para propor 'cultura de paz' nos estádios de futebol com torcidas organizadas",
+    "link": "https://g1.globo.com/politica/noticia/2026/12/14/governo-federal-debate-torcidas-organizadas-futebol.ghtml",
+    "description": "Torcidas durante a partida entre Palmeiras e Grêmio, pela final da Copa do Brasil de 2026, em Brasília\nRafael Ribeiro/CBF\nO governo federal oficializou nesta segunda-feira (14) a criação de um grupo de trabalho com torcidas organizadas de clubes de futebol. A missão, segundo o texto, é formular ideias que promovam a cultura de paz nos estádios do país.\nA iniciativa foi publicada no Diário Oficial da União e tem como responsável o ministro da Secretaria-Geral da Presidência, Guilherme Boulos (PT), e terá reuniões mensais nos próximos quatro meses.\n📱Baixe o app do g1 para ver notícias em tempo real e de graça\nEntre os objetivos estão debates sobre protocolos de segurança para as torcidas nos estádios, definir formas de prevenir conflitos entre os grupos rivais e avançar com a responsabilização individual de cada torcedor nos casos em que crimes sejam cometidos.\nAlém de Boulos, o grupo terá outros três integrantes do governo federal:\n1 do Ministério do Esporte\n1 do Ministério da Segurança Pública\n1 do Ministério dos Direitos Humanos e Cidadania\nEntre os representantes da sociedade civil, estão previstos 28 participantes:\n24 integrantes das direções de torcidas organizadas de todo o país\n3 representantes de coletivos de torcidas femininas e LGBT+\n1 representante da Associação Nacional das Torcidas Organizadas do Brasil (ANATORG)\nO texto define uma divisão local para os integrantes de torcidas organizadas, sendo 11 da região Sudeste, 6 do Nordeste, 4 do Sul, 2 da Norte e 1 da Centro-Oeste.\nEntre os 28 nomes, o texto define que estejam contemplados 30% de mulheres e 30% de negros para representar as torcidas organizadas brasileiras.\nTambém vão participar dos debates como convidados representantes de entidades da administração pública, como o Ministério Público, o Poder Judiciário, o Poder Legislativo, entidades de administração do desporto, universidades e especialistas, ainda de acordo com o Diário Oficial da União.",
+    "published": "2026-12-14T23:42:55+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "Torcidas durante a partida entre Palmeiras e Grêmio, pela final da Copa do Brasil de 2026, em Brasília\nRafael Ribeiro/CBF\nO governo federal oficializou nesta segunda-feira (14) a criação de um grupo de trabalho com torcidas organizadas de clubes de futebol. A missão, segundo o te",
+    "relevance": 5
+  },
+  {
     "source": "O Globo",
     "title": "AGU pede a Fachin que retire da Segunda Turma do STF julgamento sobre afastamento da cúpula da PF",
     "link": "https://oglobo.globo.com/politica/noticia/2026/12/14/agu-pede-a-fachin-que-retire-da-segunda-turma-julgamento-sobre-afastamento-da-cupula-da-pf.ghtml",
@@ -10,7 +22,13 @@
       "XP"
     ],
     "summary": "A Advocacia-Geral da União (AGU) pediu nesta segunda-feira ao presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, que retire da Segunda Turma o julgamento sobre o afastamento do diretor-geral da Polícia Federal (PF), Andrei Rodrigues, e do diretor de Inteligência",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Valor Econômico",
+        "link": "https://valor.globo.com/politica/noticia/2026/12/14/agu-quer-tirar-da-segunda-turma-do-stf-analise-sobre-afastamento-de-andrei-do-comando-da-pf.ghtml"
+      }
+    ]
   },
   {
     "source": "Valor Econômico",
@@ -4010,18 +4028,6 @@
       "Economia"
     ],
     "summary": "Empresas japonesas estão mais otimistas com suas perspectivas do que em qualquer momento desde maio de 1991; BoJ decide a taxa de juros na sexta-feira\nThe post Otimismo de empresas no Japão é o maior em 35 anos; expectativa é de de alta de juros appeared first on InfoMoney.",
-    "relevance": 5
-  },
-  {
-    "source": "Money Times",
-    "title": "Economistas projetam nova alta para inflação em 2026; confira o Focus desta segunda-feira (14)",
-    "link": "https://www.moneytimes.com.br/economistas-projetam-nova-alta-para-inflacao-em-2026-confira-o-focus-desta-segunda-feira-14-jcav/",
-    "description": "Os economistas ouvidos pelo Banco Central, voltaram a ajustar suas expectativas para a economia brasileira no Relatório Focus, nesta segunda-feira (14). Desta vez o, IPCA esperado para 2027 se manteve a 5,32%, colocando uma pausa na oitava semana consecutiva de avanço. Já para 2026, subiu, de 5,18% para 5,20%, mantendo a inflação projetada acima de [&#8230;]",
-    "published": "2026-12-14T11:39:37+00:00",
-    "themes": [
-      "Economia"
-    ],
-    "summary": "Os economistas ouvidos pelo Banco Central, voltaram a ajustar suas expectativas para a economia brasileira no Relatório Focus, nesta segunda-feira (14). Desta vez o, IPCA esperado para 2027 se manteve a 5,32%, colocando uma pausa na oitava semana consecutiva de avanço. Já para 20",
     "relevance": 5
   }
 ]
