@@ -1,5 +1,31 @@
 [
   {
+    "source": "Valor Econômico",
+    "title": "Dados de novembro da China revelam mais um mês de perda de fôlego na economia",
+    "link": "https://valor.globo.com/mundo/noticia/2026/12/14/dados-de-novembro-da-china-revelam-mais-um-mes-de-perda-de-folego-na-economia.ghtml",
+    "description": "A economia chinesa continuou a avançar em ritmos distintos em novembro, com os principais indicadores ficando abaixo das expectativas, o que aponta para mais um mês de perda de fôlego no crescimento. \nAs vendas no varejo cresceram 0,5% em novembro em relação ao mesmo mês do ano anterior, segundo dados divulgados na terça-feira. O resultado representa uma leve melhora em relação ao aumento de 0,4% registrado em outubro, mas ficou aquém da alta de 0,7% projetada por economistas em uma pesquisa do “The Wall Street Journal”. \nA produção industrial subiu 4,6% na comparação anual, desacelerando em relação ao crescimento de 4,8% observado em outubro e ficando abaixo da expectativa de um aumento de 5,0%. A taxa de desemprego urbano ficou em 5,1%, mantendo-se inalterada em relação ao mês anterior. \nO investimento em ativos fixos (termômetro da construção) permaneceu em contração, com uma queda de 8,9% nos primeiros 11 meses do ano. O número compara-se a uma retração de 8,1% registrada nos primeiros 10 meses e a uma expectativa de queda de 8,4% para o período de 11 meses. \nÉ improvável que o conjunto mais recente de dados do Departamento Nacional de Estatísticas leve a qualquer mudança na política econômica por parte de Pequim, uma vez que surge logo após os líderes chineses sinalizarem que não estão excessivamente preocupados com os obstáculos ao crescimento no curto prazo. \nDados anteriores mostraram que as exportações dispararam mais de 30% em novembro na comparação anual, colocando a China no caminho para superar o superávit comercial de US$ 1,19 trilhão registrado no ano passado e reforçando a meta oficial de crescimento do Produto Interno Bruto (PIB) para 2026.",
+    "published": "2026-12-15T02:35:01+00:00",
+    "themes": [
+      "Economia",
+      "Politica",
+      "Mercado Financeiro"
+    ],
+    "summary": "A economia chinesa continuou a avançar em ritmos distintos em novembro, com os principais indicadores ficando abaixo das expectativas, o que aponta para mais um mês de perda de fôlego no crescimento. \nAs vendas no varejo cresceram 0,5% em novembro em relação ao mesmo mês do ano a",
+    "relevance": 5
+  },
+  {
+    "source": "Poder360",
+    "title": "AGU pede que plenário do STF julgue afastamento de diretores da PF",
+    "link": "https://www.poder360.com.br/poder-justica/agu-pede-que-plenario-do-stf-julgue-afastamento-de-diretores-da-pf/",
+    "description": "Petição busca retirar análise da pauta de 3ª feira (15.dez) da 2ª Turma; órgão cita prerrogativas do presidente da República",
+    "published": "2026-12-15T02:33:00+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "Petição busca retirar análise da pauta de 3ª feira (15.dez) da 2ª Turma; órgão cita prerrogativas do presidente da República",
+    "relevance": 5
+  },
+  {
     "source": "O Globo",
     "title": "Xi diz a Macron que UE e China devem tomar 'decisão correta' em suas relações; entenda",
     "link": "https://oglobo.globo.com/mundo/noticia/2026/12/14/xi-diz-a-macron-que-ue-e-china-devem-tomar-decisao-correta-em-suas-relacoes-entenda.ghtml",
@@ -537,19 +563,6 @@
       "Economia"
     ],
     "summary": "A Vivo (VIVT3) vai pagar R$ 700 milhões em juros sobre capital próprio (JCP) aos seus acionistas, conforme decisão aprovada pelo conselho de administração da companhia. O montante corresponde a R$ 0,21943924138 por ação, antes da retenção de Imposto de Renda (IR) de 17,5%. Após o",
-    "relevance": 5
-  },
-  {
-    "source": "Money Times",
-    "title": "Ibovespa fecha em queda de 0,98% com pressão de Vale (VALE3) e bancos; dólar sobe",
-    "link": "https://www.moneytimes.com.br/ibovespa-fecha-em-queda-de-098-com-pressao-de-vale-vale3-e-bancos-dolar-sobe-davs/",
-    "description": "O Ibovespa encerrou o pregão desta segunda-feira (14) no vermelho, pressionado pela queda das ações da Vale (VALE3) e dos grandes bancos, em meio à deterioração das expectativas econômicas no Brasil. O principal índice da B3 fechou a sessão com recuo de 0,98%, aos 163.550,43 pontos. Já o dólar à vista encerrou o dia em [&#8230;]",
-    "published": "2026-12-14T21:33:01+00:00",
-    "themes": [
-      "Economia",
-      "Mercado Financeiro"
-    ],
-    "summary": "O Ibovespa encerrou o pregão desta segunda-feira (14) no vermelho, pressionado pela queda das ações da Vale (VALE3) e dos grandes bancos, em meio à deterioração das expectativas econômicas no Brasil. O principal índice da B3 fechou a sessão com recuo de 0,98%, aos 163.550,43 pont",
     "relevance": 5
   },
   {
@@ -3285,6 +3298,10 @@
       {
         "source": "O Globo",
         "link": "https://oglobo.globo.com/politica/noticia/2026/12/14/ipsos-ipec-educacao-tem-percepcao-positiva-no-governo-lula-economia-e-seguranca-sao-pontos-mais-frageis.ghtml"
+      },
+      {
+        "source": "Poder360",
+        "link": "https://www.poder360.com.br/poder-pesquisas/governo-lula-tem-avaliacao-negativa-em-8-de-9-areas-diz-ipsos-ipec/"
       }
     ]
   },
@@ -4006,19 +4023,6 @@
       "Politica"
     ],
     "summary": "Décimo terceiro: gastar, pagar dívidas ou guardar dinheiro?\nTermina nesta sexta-feira (18) o prazo para as empresas pagarem a segunda parcela do 13º salário aos trabalhadores com carteira assinada. Neste ano, o pagamento foi antecipado porque o prazo legal, 20 de dezembro, cai em",
-    "relevance": 5
-  },
-  {
-    "source": "G1 - Economia",
-    "title": "Analistas elevam projeção de inflação em 2026; estimativa de crescimento do PIB se mantém",
-    "link": "https://g1.globo.com/economia/noticia/2026/12/14/analistas-elevam-projecao-de-inflacao-e-reduzem-estimativa-de-crescimento-do-pib-em-2026.ghtml",
-    "description": "Os economistas do mercado financeiro elevaram a estimativa de inflação para 2026.  As informações fazem parte do \"Boletim Focus\", divulgado nesta segunda-feira (14) pelo Banco Central (BC), com base em pesquisa realizada na última semana com mais de 100 instituições financeiras.\nCorreção: na publicação desta reportagem, o g1 errou ao informar que a projeção do PIB para 2026 caiu. Na verdade, o índice se manteve em 1,70%  mesmo índice da semana passada.\n➡️ Para 2026, a estimativa de inflação subiu de 5,18% para 5,20%;\n➡️ Para 2027, a expectativa permaneceu em 5,32%;\n➡️ Para 2028, a previsão foi mantida em 4,02%;\n➡️ Para 2029, a estimativa permaneceu em 4%.\nDesde o início de 2025, com a adoção do sistema de meta contínua, o objetivo é manter a inflação em 3%, sendo considerada dentro da meta se variar entre 1,50% e 4,50%.\n🔎 Por que isso importa? Quanto maior a inflação, menor é o poder de compra da população — especialmente entre quem recebe salários mais baixos. Isso ocorre porque os preços sobem, enquanto os salários não acompanham esse aumento.\nAgora no g1\nProduto Interno Bruto\nPara o crescimento do Produto Interno Bruto (PIB) deste ano, o mercado financeiro manteve sua estimativa em 1,70% na semana passada.\nPara 2027, a projeção do mercado de crescimento do PIB caiu de 0,71% para 0,70%.\nCom isso, os analistas estimam desaceleração da economia neste ano e no próximo, visto que, em 2025, o PIB cresceu 2,3%, conforme divulgação oficial do Instituto Brasileiro de Geografia e Estatística (IBGE).\n➡️ O Produto Interno Bruto (PIB) é a soma de todos os bens e serviços produzidos no país e serve para medir o desempenho da economia.\n🔎Se o PIB cresce, significa que a economia vai bem e produz mais. Se o PIB cai, quer dizer que a economia está encolhendo. Entretanto, nem sempre crescimento do PIB equivale a bem-estar social.\nPara 2028, a estimativa do mercado para a expansão da economia recuou de 1,60% para 1,59%.\nEm um ano eleitoral, o governo adotou ações para estimular a economia e reduzir o endividamento da população, o que impulsiona a demanda por produtos e serviços.\nA estratégia do governo, porém, dificultou o controle da inflação. O BC tem dito claramente que uma desaceleração, ou seja, um ritmo menor de crescimento da economia, faz parte da estratégia de conter as pressões inflacionárias.\nTaxa de juros\nApós a decisão do BC de manter o juro estável em 13,75% na última semana, os analistas do mercado financeiro passaram a projetar estabilidade na taxa neste ano e corte em 2027.\nPara o fechamento de 2027, a projeção do mercado permaneceu em 13% ao ano.\nPara o fim de 2028, a estimativa dos analistas continuou em 11% ao ano.\nPara o fim de 2029, a expectativa dos analistas permaneceu em 10,5% ao ano.\nTaxa de câmbio\nO mercado financeiro manteve sua estimativa para a taxa de câmbio ao fim deste ano em R$ 5,60 por dólar.\nPara o fechamento de 2027, a projeção dos economistas dos bancos permaneceu em R$ 5,50 por dólar.\nPara o fim de 2028, a expectativa do mercado para o dólar passou de R$ 5,59 para R$ 5,60.\nJá para o fechamento de 2029, permaneceu em R$ 5,60 por dólar.",
-    "published": "2026-12-14T12:07:23+00:00",
-    "themes": [
-      "Economia",
-      "Mercado Financeiro"
-    ],
-    "summary": "Os economistas do mercado financeiro elevaram a estimativa de inflação para 2026.  As informações fazem parte do \"Boletim Focus\", divulgado nesta segunda-feira (14) pelo Banco Central (BC), com base em pesquisa realizada na última semana com mais de 100 instituições financeiras.\n",
     "relevance": 5
   }
 ]
