@@ -1,5 +1,17 @@
 [
   {
+    "source": "Financial Times",
+    "title": "China’s economic activity falters in November",
+    "link": "https://www.ft.com/content/a3722faf-93b0-4776-8f44-1104a675df3d?syn-25a6b1a6=1",
+    "description": "Slowing industrial growth and worsening investment slump point to signs of strain in export-led model",
+    "published": "2026-12-15T04:15:18+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "Slowing industrial growth and worsening investment slump point to signs of strain in export-led model",
+    "relevance": 5
+  },
+  {
     "source": "Valor Econômico",
     "title": "Vietnã fecha acordo com EUA para encomendas à Boeing e redução de tarifas",
     "link": "https://valor.globo.com/mundo/noticia/2026/12/15/vietna-fecha-acordo-com-eua-para-encomendas-a-boeing-e-reducao-de-tarifas.ghtml",
@@ -3991,19 +4003,6 @@
       "Politica"
     ],
     "summary": "A tragédia acometeu Paul Vandecar e sua esposa em sua época do ano favorita: o Natal. Conhecido como \"Papai Noel Cantor\" há 26 anos em sua comunidade, Paul perdeu seus dois cachorros e todos os seus pertences, após um incêndio atingir sua casa no estado da Geórgia, nos Estados Un",
-    "relevance": 5
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "Juros futuros iniciam sessão em alta com risco fiscal e dólar mais forte no radar",
-    "link": "https://valor.globo.com/financas/noticia/2026/12/14/juros-futuros-iniciam-sessao-em-alta-com-risco-fiscal-e-dolar-mais-forte-no-radar.ghtml",
-    "description": "Os juros futuros abrem o pregão desta segunda-feira em alta, em sessão em que o dólar volta a subir diante da pressão externa e global da moeda americana. \n\nNesta manhã, o relatório Focus não trouxe nenhuma alteração nas projeções do IPCA para o ano que vem e os dois anos seguintes. \n\nOs agentes, portanto, seguem cautelosos em relação à política monetária, em semana em que será divulgada a ata da última reunião do Comitê de Política Monetária (Copom) e o Relatório do Política Monetária (RPM). Além disso, a pauta fiscal segue no radar e pode voltar a fazer preço nos ativos.\n\nPerto das 9h40, a taxa de Depósito Interfinanceiro (DI) com vencimento para janeiro de 2028 avançava e 13,69% do ajuste de sexta-feira para 13,73%, enquanto a taxa DI para janeiro de 2029 subia de 13,75% para 13,80%. A taxa DI para janeiro de 2031, por sua vez, saía de 14,09% para 14,135%, enquanto a taxa DI para janeiro de 2037 avançava de 14,35% para 14,375%.",
-    "published": "2026-12-14T12:44:46+00:00",
-    "themes": [
-      "Economia",
-      "Politica"
-    ],
-    "summary": "Os juros futuros abrem o pregão desta segunda-feira em alta, em sessão em que o dólar volta a subir diante da pressão externa e global da moeda americana. \n\nNesta manhã, o relatório Focus não trouxe nenhuma alteração nas projeções do IPCA para o ano que vem e os dois anos seguint",
     "relevance": 5
   }
 ]
