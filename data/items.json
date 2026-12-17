@@ -12,6 +12,19 @@
     "relevance": 5
   },
   {
+    "source": "Folha",
+    "title": "Aportes no VGBL acima da isenção praticamente acabaram, diz Bradesco",
+    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/aportes-no-vgbl-acima-da-isencao-praticamente-acabaram-diz-bradesco.shtml",
+    "description": "Desde a tributação da modalidade VGBL (Vida Gerador de Benefício Livre) da previdência privada, o investimento acima do teto isento praticamente parou, mas deve retomar com a reforma tributária, segundo o Bradesco.\nLeia mais (12/17/2026 - 13h59)",
+    "published": "2026-12-17T16:59:00+00:00",
+    "themes": [
+      "Economia",
+      "XP"
+    ],
+    "summary": "Desde a tributação da modalidade VGBL (Vida Gerador de Benefício Livre) da previdência privada, o investimento acima do teto isento praticamente parou, mas deve retomar com a reforma tributária, segundo o Bradesco.\nLeia mais (12/17/2026 - 13h59)",
+    "relevance": 5
+  },
+  {
     "source": "Poder360",
     "title": "Ao vivo: STF julga ação que questiona critérios para a esterilização voluntária",
     "link": "https://www.poder360.com.br/poder-justica/ao-vivo-stf-julga-acao-que-questiona-criterios-para-a-esterilizacao-voluntaria-2/",
@@ -125,6 +138,18 @@
     "relevance": 5
   },
   {
+    "source": "Folha",
+    "title": "Google critica 'pressa' do Congresso em votações sobre IA e big techs",
+    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/tec/2026/12/google-critica-pressa-do-congresso-em-votacoes-sobre-ia-e-big-techs.shtml",
+    "description": "O Google criticou nesta quarta-feira (16) o que chama de \"pressa\" do Congresso Nacional para votar projetos que afetam o setor de tecnologia às vésperas do recesso parlamentar. A companhia diz que as medidas podem inibir investimentos no Brasil e que o novo tributo põe em risco seus acordos com veículos de imprensa.\nLeia mais (12/17/2026 - 13h13)",
+    "published": "2026-12-17T16:13:00+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "O Google criticou nesta quarta-feira (16) o que chama de \"pressa\" do Congresso Nacional para votar projetos que afetam o setor de tecnologia às vésperas do recesso parlamentar. A companhia diz que as medidas podem inibir investimentos no Brasil e que o novo tributo põe em risco s",
+    "relevance": 5
+  },
+  {
     "source": "Poder360",
     "title": "Durigan diz que Congresso barrou proposta contra supersalários",
     "link": "https://www.poder360.com.br/poder-economia/durigan-diz-que-congresso-barrou-proposta-contra-supersalarios/",
@@ -158,7 +183,13 @@
       "Economia"
     ],
     "summary": "Galípolo ironiza tese sobre juros e inflação defendida por Lara Resende",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Poder360",
+        "link": "https://www.poder360.com.br/poder-economia/galipolo-ironiza-tese-sobre-juros-e-inflacao-defendida-por-lara-resende/"
+      }
+    ]
   },
   {
     "source": "Poder360",
@@ -1745,7 +1776,13 @@
       "Mercado Financeiro"
     ],
     "summary": "As bolsas da Europa aceleraram ganhos, impulsionadas pelas ações de tecnologia e de empresas ligadas a commodities, diante de sinais de aproximação entre Washington e Pequim e de perspectivas de flexibilização das restrições americanas à exportação de chips para a China. Após o B",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Money Times",
+        "link": "https://www.moneytimes.com.br/europa-17-12-26-lils/"
+      }
+    ]
   },
   {
     "source": "O Globo",
@@ -3994,33 +4031,6 @@
       "Politica"
     ],
     "summary": "O governo de Luiz Inácio Lula da Silva (PT) prevê a revisão dos instrumentos da defesa comercial brasileira e publicará nos próximos dias consultas públicas para colher sugestões dos setores envolvidos, afirma a secretária de Comércio Exterior do Mdic (Ministério do Desenvolvimen",
-    "relevance": 5
-  },
-  {
-    "source": "Folha",
-    "title": "'Os políticos estão pressionando', diz diretor do BC em mensagem sobre o Master",
-    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/os-politicos-estao-pressionando-diz-diretor-do-bc-em-mensagem-sobre-o-master.shtml",
-    "description": "Diálogos inéditos extraídos pela Polícia Federal dos celulares apreendidos na Operação Compliance Zero mostram que o diretor de fiscalização do Banco Central, Ailton de Aquino Santos, relatou a existência de uma intensa pressão de políticos em defesa dos interesses do Banco Master, de Daniel Vorcaro. \"Os políticos estão pressionando para caralho\", escreveu o diretor.\nLeia mais (12/17/2026 - 04h00)",
-    "published": "2026-12-17T07:00:00+00:00",
-    "themes": [
-      "Economia",
-      "XP"
-    ],
-    "summary": "Diálogos inéditos extraídos pela Polícia Federal dos celulares apreendidos na Operação Compliance Zero mostram que o diretor de fiscalização do Banco Central, Ailton de Aquino Santos, relatou a existência de uma intensa pressão de políticos em defesa dos interesses do Banco Maste",
-    "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "Decisão de Fux expõe novo foco de tensão no STF e põe em xeque 'filtro' de ações criado por Fachin",
-    "link": "https://oglobo.globo.com/politica/noticia/2026/12/17/decisao-de-fux-expoe-novo-foco-de-tensao-no-stf-e-poe-em-xeque-filtro-de-acoes-criado-por-fachin.ghtml",
-    "description": "A decisão do ministro Luiz Fux, do Supremo Tribunal Federal (STF), de suspender uma determinação do colega Flávio Dino que impedia a diplomação do senador eleito Deltan Dallagnol (Novo-PR) abriu uma nova frente de tensão na Corte e colocou em xeque, nos bastidores, um mecanismo criado pelo presidente do tribunal, Edson Fachin, para evitar distorções na distribuição de processos. \nO episódio ocorre em meio ao agravamento da crise interna do Supremo, cujas divergências se acentuaram nos últimos dias com a devolução da relatoria do caso Banco Master ao ministro André Mendonça.\nReservadamente, são feitos questionamentos tanto em relação à distribuição do processo a Fux quanto à decisão do ministro de submeter o caso à Segunda Turma. Na avaliação de integrantes da Corte ouvidos pelo GLOBO, houve uma dupla inobservância das regras internas do tribunal.\nO primeiro questionamento diz respeito a uma resolução editada por Fachin em outubro deste ano, que estabeleceu uma espécie de filtro para a apresentação de petições em processos já em andamento no Supremo. A medida teve como objetivo evitar que advogados direcionassem pedidos a determinados ministros, contornando as regras de distribuição de processos.\nPelas regras estabelecidas à época, pedidos apresentados por terceiros que não integram originalmente uma ação devem passar por uma análise prévia das áreas técnicas e da presidência do Supremo. Caso não seja identificada relação direta com o processo em andamento, a petição deve dar origem a um novo procedimento, submetido às regras regulares de distribuição.\nNa avaliação desses integrantes da Corte, a petição que deu origem à decisão desta quarta-feira nem sequer deveria ter chegado ao gabinete de Fux, à luz das regras estabelecidas pela presidência. Além disso, por envolver uma discussão relacionada ao julgamento do Marco Civil da Internet, o entendimento é de que a controvérsia deveria ser submetida ao plenário do Supremo, e não a uma das turmas.\nO novo embate também alimentou críticas à atuação de Fachin na condução dos conflitos internos. Reservadamente, o presidente do Supremo é responsabilizado por não assegurar a observância das regras estabelecidas por sua própria gestão e, dessa forma, contribuir para o agravamento das divergências entre os ministros.\nA sobreposição de decisões colocou novamente sobre Fachin a pressão por uma solução institucional. \nNa noite desta quarta-feira, o presidente do Tribunal Superior Eleitoral (TSE), ministro Kassio Nunes Marques, decidiu atender a uma solicitação do presidente do STF e pautar o caso pendente sobre a elegibilidade de Dallagnol.\nCom o movimento, Fachin tenta esvaziar o enfrentamento e reforçar a competência do TSE para tratar de inelegibilidade de candidatos. Sem mencionar nominalmente os dois colegas, o presidente do STF também defendeu que a controvérsia seja solucionada por meio de uma decisão colegiada.\n— Essa ponderação (de que o TSE deve decidir a questão) não encerra qualquer juízo acerca do mérito da controvérsia. Traduz, antes, a convicção de que a colegialidade e o respeito recíproco às competências dos órgãos jurisdicionais constituem valores essenciais ao adequado funcionamento do sistema de Justiça — afirmou Fachin.\nNa manhã desta quarta-feira, Dino determinou a suspensão da diplomação de Dallagnol até que o Tribunal Superior Eleitoral (TSE) conclua o julgamento sobre o registro de candidatura do ex-procurador da Lava-Jato. Horas depois, ao analisar pedidos apresentados por Dallagnol e pelo Novo, Fux suspendeu os efeitos da decisão do colega e determinou que a Justiça Eleitoral assegurasse a realização da diplomação, prevista para esta quinta-feira.\nNa decisão, Fux sustentou que Dino havia desrespeitado uma determinação anterior de seu gabinete. O ministro também apontou uma interferência na competência da Justiça Eleitoral e afirmou que a suspensão da diplomação poderia comprometer o resultado das urnas.\nFux convocou uma sessão extraordinária do plenário virtual da Segunda Turma para que os demais integrantes do colegiado analisassem sua decisão. O julgamento, contudo, foi interrompido por um pedido de vista de Mendonça, o que mantém em vigor, por ora, a ordem que autoriza a diplomação de Dallagnol.\nA resolução editada por Fachin em outubro foi uma tentativa da presidência do Supremo de conter uma prática que vinha sendo adotada em meio às divergências internas da Corte, a de apresentação de pedidos em processos já existentes para que ministros suspendessem decisões de colegas. \nUm dos episódios que antecederam a edição da resolução de Fachin envolveu os próprios Dino e Fux. No fim de setembro, durante a campanha eleitoral, Fux suspendeu uma decisão de Dino que havia restabelecido publicações nas redes sociais sobre Nossa Senhora Aparecida. A retirada dos conteúdos havia sido determinada por Mendonça, na condição de ministro do TSE.\nNa ocasião, assim como no caso desta quarta-feira, Fux foi acionado por meio do processo sobre o Marco Civil da Internet, do qual é relator. Naquele episódio, contudo, o ministro submeteu sua decisão ao plenário do Supremo, e não à Segunda Turma. A controvérsia acabou sendo solucionada pelo plenário do TSE.",
-    "published": "2026-12-17T06:30:00+00:00",
-    "themes": [
-      "Politica",
-      "Mercado Financeiro",
-      "XP"
-    ],
-    "summary": "A decisão do ministro Luiz Fux, do Supremo Tribunal Federal (STF), de suspender uma determinação do colega Flávio Dino que impedia a diplomação do senador eleito Deltan Dallagnol (Novo-PR) abriu uma nova frente de tensão na Corte e colocou em xeque, nos bastidores, um mecanismo c",
     "relevance": 5
   }
 ]
