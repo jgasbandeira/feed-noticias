@@ -522,6 +522,10 @@
       {
         "source": "Valor Econômico",
         "link": "https://valor.globo.com/politica/noticia/2026/12/17/senado-aprova-aumento-salarial-para-servidores-de-cmara-e-defensoria-pblica-texto-vai-a-sano.ghtml"
+      },
+      {
+        "source": "Valor Econômico",
+        "link": "https://valor.globo.com/politica/noticia/2026/12/17/cmara-rejeita-mudanas-dos-senadores-e-derruba-jabutis-na-mp-do-desenrola.ghtml"
       }
     ]
   },
@@ -1068,6 +1072,18 @@
     "relevance": 5
   },
   {
+    "source": "Money Times",
+    "title": "Bolsas de Nova York fecham em alta com impulso do setor de tecnologia",
+    "link": "https://www.moneytimes.com.br/bolsas-de-nova-york-fecham-em-alta-com-impulso-do-setor-de-tecnologia-davs/",
+    "description": "As bolsas de Nova York fecharam em alta nesta quarta-feira (16), com a recuperação parcial do setor de tecnologia. O mercado acompanhou também as declarações de autoridades dos Estados Unidos, além de indicadores econômicos. O Dow Jones subiu 0,43%, aos 47.916,42 pontos. O S&#38;P 500 avançou 1,17%, a 6.974,08 pontos. Já o Nasdaq encerrou em [&#8230;]",
+    "published": "2026-12-16T22:01:37+00:00",
+    "themes": [
+      "Mercado Financeiro"
+    ],
+    "summary": "As bolsas de Nova York fecharam em alta nesta quarta-feira (16), com a recuperação parcial do setor de tecnologia. O mercado acompanhou também as declarações de autoridades dos Estados Unidos, além de indicadores econômicos. O Dow Jones subiu 0,43%, aos 47.916,42 pontos. O S&#38;",
+    "relevance": 5
+  },
+  {
     "source": "Poder360",
     "title": "Governo avalia convidar novo governo de Israel para a posse de Lula",
     "link": "https://www.poder360.com.br/poder-governo/governo-avalia-convidar-novo-governo-de-israel-para-a-posse-de-lula/",
@@ -1609,6 +1625,19 @@
       "Economia"
     ],
     "summary": "O dólar à vista encerrou a sessão desta segunda-feira (14) em alta de 0,09%, cotado a R$ 5,7774, acompanhando a valorização da moeda norte-americana no exterior. A divisa chegou a inverter o sinal ao longo do pregão, oscilando entre avanços e recuos, em um movimento de leve recup",
+    "relevance": 5
+  },
+  {
+    "source": "O Globo",
+    "title": "Nunes exonera secretário de Educação de SP, Fernando Padula, após seis anos no comando da pasta",
+    "link": "https://oglobo.globo.com/politica/noticia/2026/12/16/nunes-exonera-secretario-de-educacao-fernando-padula-apos-seis-anos-no-comando-da-pasta.ghtml",
+    "description": "O prefeito de São Paulo, Ricardo Nunes (MDB), publicou no Diário Oficial desta quarta-feira (16) a exoneração do comandante da pasta de Educação, Fernando Padula, um dos mais longevos secretários da atual gestão.\nNo posto há quase seis anos, desde o governo de Bruno Covas (PSDB) — eles eram amigos de infância —, Padula será substituído de forma temporária pelo secretário adjunto, Samuel Ralize de Godoy.\nProcurado para falar o motivo da demissão, o agora ex-secretário não retornou ao GLOBO. \nDesde sua posse, em janeiro de 2021, Padula acumulou polêmicas e maus resultados à frente da educação. Em agosto deste ano, uma reportagem do g1 mostrou que a cidade de São Paulo ficou abaixo da média nacional no principal indicador de qualidade da educação básica do país e aparece entre as capitais com pior desempenho nos anos iniciais do Ensino Fundamental.\nA capital recebeu nota 5,8 e terminou na 18ª colocação entre as capitais brasileiras analisadas. O resultado ficou abaixo da média nacional (6,1) e apenas um ponto acima de Natal (RN), que teve nota 4,8 e registrou o pior desempenho do ranking.\nNovo secretário\nSamuel Ralize de Godoy é sociólogo, mestre e doutor em Ciência Política. Ele é servidor concursado da prefeitura desde 2015. Sua posse também já foi publicada. \nAlém de Padula, outro secretário exonerado foi Rodrigo Goulart (PSD), titular da Secretaria Municipal do Desenvolvimento Econômico e Trabalho. No caso dele, que é vereador, sua saída será temporária e ocorreu para que ele reforce a base governista na Câmara, em votações previstas para o fim do ano.",
+    "published": "2026-12-16T20:16:29+00:00",
+    "themes": [
+      "Economia",
+      "Politica"
+    ],
+    "summary": "O prefeito de São Paulo, Ricardo Nunes (MDB), publicou no Diário Oficial desta quarta-feira (16) a exoneração do comandante da pasta de Educação, Fernando Padula, um dos mais longevos secretários da atual gestão.\nNo posto há quase seis anos, desde o governo de Bruno Covas (PSDB) ",
     "relevance": 5
   },
   {
@@ -3955,31 +3984,6 @@
       "Mercado Financeiro"
     ],
     "summary": "Durante décadas, a área tributária cumpriu um papel previsível nas mesas de fusões e aquisições (M&amp;A) no Brasil: olhar pelo retrovisor. A auditoria legal buscava contingências acumuladas nos últimos cinco anos, mensurava o risco de autuações e calibrava retenções de preço ou ",
-    "relevance": 5
-  },
-  {
-    "source": "Poder360",
-    "title": "Luiz Marinho diz que ainda não foi convidado para continuar no Lula 4",
-    "link": "https://www.poder360.com.br/poder-economia/luiz-marinho-diz-que-ainda-nao-foi-convidado-para-continuar-no-lula-4/",
-    "description": "Ministro do Trabalho falou também sobre o fim da 6 X 1 e disse que a escala era “cruel\", especialmente com mulheres e jovens",
-    "published": "2026-12-16T14:54:45+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "Ministro do Trabalho falou também sobre o fim da 6 X 1 e disse que a escala era “cruel\", especialmente com mulheres e jovens",
-    "relevance": 5
-  },
-  {
-    "source": "Money Times",
-    "title": "Wall Street tenta recuperar perdas e firmar alta com Micron; Fed continua no radar",
-    "link": "https://www.moneytimes.com.br/wall-street-abertura-16-12-26-lils/",
-    "description": "Os índices de Wall Street iniciam o pregão desta quarta-feira (16) em alta, na tentativa de recuperar as perdas recentes. Por volta de 11h40 (horário de Brasília), Dow Jones subia 0,04%, aos 47.726,19 pontos; S&#38;P 500 operava com alta de 0,42%, aos 6.922,57 pontos e Nasdaq tinha ganho de 0,80%, aos 23.292,887 pontos. O que [&#8230;]",
-    "published": "2026-12-16T14:54:13+00:00",
-    "themes": [
-      "Economia",
-      "Mercado Financeiro"
-    ],
-    "summary": "Os índices de Wall Street iniciam o pregão desta quarta-feira (16) em alta, na tentativa de recuperar as perdas recentes. Por volta de 11h40 (horário de Brasília), Dow Jones subia 0,04%, aos 47.726,19 pontos; S&#38;P 500 operava com alta de 0,42%, aos 6.922,57 pontos e Nasdaq tin",
     "relevance": 5
   }
 ]
