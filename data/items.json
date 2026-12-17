@@ -1,5 +1,53 @@
 [
   {
+    "source": "InfoMoney",
+    "title": "Dow Jones Futuro avança com anúncios bilionários de Samsung, Apple e Anthropic",
+    "link": "https://www.infomoney.com.br/mercados/dow-jones-futuro-avanca-com-anuncios-bilionarios-de-samsung-apple-e-anthropic/",
+    "description": "Samsung anunciou investimento de até US$ 133 bilhões nos EUA, enquanto Anthropic negocia financiamento de US$ 17 bilhões e Apple fecha parceria de US$ 8,5 bilhões com a Micron\nThe post Dow Jones Futuro avança com anúncios bilionários de Samsung, Apple e Anthropic appeared first on InfoMoney.",
+    "published": "2026-12-17T08:52:11+00:00",
+    "themes": [
+      "Mercado Financeiro"
+    ],
+    "summary": "Samsung anunciou investimento de até US$ 133 bilhões nos EUA, enquanto Anthropic negocia financiamento de US$ 17 bilhões e Apple fecha parceria de US$ 8,5 bilhões com a Micron\nThe post Dow Jones Futuro avança com anúncios bilionários de Samsung, Apple e Anthropic appeared first o",
+    "relevance": 5
+  },
+  {
+    "source": "Valor Econômico",
+    "title": "BC das Filipinas eleva juros pela 5ª reunião seguida, em 25 pontos-base",
+    "link": "https://valor.globo.com/financas/noticia/2026/12/17/bc-das-filipinas-eleva-juros-pela-5-reunio-seguida-em-25-pontos-base.ghtml",
+    "description": "O banco central das Filipinas elevou as taxas de juros pela quinta vez consecutiva neste ano, enquanto combate uma inflação que permanece nas máximas em vários anos.\n Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+    "published": "2026-12-17T08:50:00+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "O banco central das Filipinas elevou as taxas de juros pela quinta vez consecutiva neste ano, enquanto combate uma inflação que permanece nas máximas em vários anos.\n Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+    "relevance": 5
+  },
+  {
+    "source": "Valor Econômico",
+    "title": "Bolsas da Ásia encerram em alta, lideradas por ações de tecnologia",
+    "link": "https://valor.globo.com/financas/noticia/2026/12/17/bolsas-da-asia-encerram-em-alta-lideradas-por-acoes-de-tecnologia.ghtml",
+    "description": "As bolsas asiáticas operaram em sua maioria em alta nesta quinta-feira, lideradas por papéis ligados à tecnologia, após Wall Street registrar seu melhor dia nas últimas semanas. Os futuros das ações dos Estados Unidos também avançaram, enquanto os preços do petróleo subiram cerca de 2%.\n Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+    "published": "2026-12-17T08:45:21+00:00",
+    "themes": [
+      "Mercado Financeiro"
+    ],
+    "summary": "As bolsas asiáticas operaram em sua maioria em alta nesta quinta-feira, lideradas por papéis ligados à tecnologia, após Wall Street registrar seu melhor dia nas últimas semanas. Os futuros das ações dos Estados Unidos também avançaram, enquanto os preços do petróleo subiram cerca",
+    "relevance": 5
+  },
+  {
+    "source": "O Globo",
+    "title": "Lula e Marcos Pereira se reúnem para tratar do Ministério de Portos e Aeroportos",
+    "link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/lula-e-marcos-pereira-se-reunem-para-tratar-do-ministerio-de-portos-e-aeroportos.ghtml",
+    "description": "Marcos Pereira e Lula têm encontro marcado para hoje no Palácio da Alvorada para resolverem o rolo do Ministério de Portos e Aeroportos. A reunião, contudo, não consta da agenda oficial de Lula. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+    "published": "2026-12-17T08:44:12+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "Marcos Pereira e Lula têm encontro marcado para hoje no Palácio da Alvorada para resolverem o rolo do Ministério de Portos e Aeroportos. A reunião, contudo, não consta da agenda oficial de Lula. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria",
+    "relevance": 5
+  },
+  {
     "source": "Valor Econômico",
     "title": "De Leila Diniz a Glauber Rocha, Ana Maria Magalhães relembra a história cultural e política do Brasil",
     "link": "https://valor.globo.com/eu-e/noticia/2026/12/17/de-leila-diniz-a-glauber-rocha-ana-maria-magalhaes-relembra-a-historia-cultural-e-politica-do-brasil.ghtml",
@@ -2530,6 +2578,18 @@
     "relevance": 5
   },
   {
+    "source": "Financial Times",
+    "title": "Top Fed official warns of threat to financial stability from AI boom",
+    "link": "https://www.ft.com/content/23ab4256-96d2-4321-b0ef-de661412e14e?syn-25a6b1a6=1",
+    "description": "Vice-chair for supervision highlights concerns over increasingly opaque financing underpinning data centre build-out",
+    "published": "2026-12-16T21:01:39+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "Vice-chair for supervision highlights concerns over increasingly opaque financing underpinning data centre build-out",
+    "relevance": 5
+  },
+  {
     "source": "Estadão",
     "title": "Inflação alta e muito emprego compõem o quadro econômico no final de ano",
     "link": "https://www.estadao.com.br/economia/inflacao-alta-e-muito-emprego-compoem-o-quadro-economico-no-final-de-ano/",
@@ -3882,91 +3942,6 @@
       "Mercado Financeiro"
     ],
     "summary": "A B3 confirmou a inclusão das ações ordinárias do Itaú Unibanco e da Movida na segunda prévia da carteira teórica do Ibovespa, que entrará em vigor em 11 de janeiro. Segundo a bolsa, nenhuma ação foi excluída. Assim, o índice passará a ter 78 ativos de 75 empresas. \n\nOs cinco ati",
-    "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "Câmara rejeita urgência de projeto que abre margem para aumentar fundo partidário",
-    "link": "https://oglobo.globo.com/politica/noticia/2026/12/16/camara-rejeita-urgencia-de-projeto-que-abre-margem-para-aumentar-fundo-partidario.ghtml",
-    "description": "A Câmara rejeitou nesta quarta-feira um requerimento de urgência para um projeto de lei que altera a dinâmica do fundo partidário e abre margem para aumentar o valor. De autoria do líder do Republicanos, Augusto Coutinho (PE), o texto retira o fundo da alçada do Poder Judiciário e transfere para a do Poder Executivo. A votação foi simbólica, sem registro dos votantes.\nAntes do resultado, o presidente da Câmara, Hugo Motta (Republicanos-PB), disse que havia consenso entre os partidos pela rejeição. De acordo com relatos de líderes partidários, Motta avaliou que não valeria a pena enfrentar um desgaste com a aprovação da medida e articulou contra. A iniciativa enfrentava resistência popular por abrir margem por aumentar o valor de recursos públicos para campanhas.\nUm pedido de urgência acelera a tramitação de um projeto ao colocar ele direto na análise do plenário, sem passar por comissões. \nCoutinho declarou que a proposta foi apresentada a pedido do presidente do Tribunal Superior Eleitoral (TSE), ministro Nunes Marques. Segundo o deputado, o ministro levou a demanda a Hugo Motta. \nNa justificativa do projeto, o deputado diz que a mudança seria necessária para que as despesas relacionadas ao fundo partidário enfrentem menos competições de outras áreas do orçamento.\n“Desse arranjo resulta que o custeio de um ramo do Poder Judiciário e as transferências a partidos políticos, pessoas jurídicas de direito privado, disputam o mesmo espaço fiscal”, disse o autor do projeto.\nCoutinho também disse que a mudança é necessária porque, pelas regras definidas pelo arcabouço fiscal, o fundo partidário tem o orçamento mais prejudicado se dividir despesas com o Poder Judiciário, que tem um limite menor que o do Poder Executivo, além de menor flexibilidade para manejar outras despesas.\n“A regra é anterior aos limites individualizados de despesa primária instituídos pela Emenda Constitucional nº 95, de 2016 (teto de gastos), e mantidos pela Lei Complementar nº 200, de 2023 (arcabouço fiscal)”, apontou o deputado\nDe acordo com pessoas familiarizadas no assunto, o teto do Poder Judiciário vinha limitando o aumento do fundo partidário. O TSE, que também queria ter o orçamento livre para outras despesas, desejava ampliar o valor do fundo para além desse limite nas votações da Lei de Diretrizes Orçamentárias (LDO) dos últimos dois anos, que já estavam sob os limites do arcabouço fiscal.\nO arcabouço permite que os gastos públicos cresçam entre 0,6% e 2,5% acima da inflação. O objetivo de estabelecer uma banda para o avanço dos gatos é criar um mecanismo anticíclico: quando a economia estiver crescendo menos, o governo terá espaço para ampliar as despesas. Em tempos de bonança, a alta dos gastos fica mais limitada.\nA articulação do TSE para avançar com o projeto aconteceu menos de uma semana depois de o Congresso aprovar a volta do financiamento empresarial de campanhas, mas sem acabar com o financiamento público.\nA volta do financiamento empresarial de campanhas eleitorais foi incluída na proposta de emenda à Constituição (PEC) do ajuste fiscal, que foi aprovada pelo Senado e pela Câmara na semana passada.\nInicialmente havia um trecho que colocava uma trava para as doações privadas. O montante global das contribuições empresariais ficaria limitado ao equivalente a 30% do valor do fundo eleitoral de 2026, corrigido pela inflação. Neste ano, o montante foi de quase R$ 5 bilhões. Antes de aprovar a PEC, no entanto, os parlamentares derrubaram esse trecho.",
-    "published": "2026-12-16T17:31:08+00:00",
-    "themes": [
-      "Economia",
-      "Politica"
-    ],
-    "summary": "A Câmara rejeitou nesta quarta-feira um requerimento de urgência para um projeto de lei que altera a dinâmica do fundo partidário e abre margem para aumentar o valor. De autoria do líder do Republicanos, Augusto Coutinho (PE), o texto retira o fundo da alçada do Poder Judiciário ",
-    "relevance": 5,
-    "related": [
-      {
-        "source": "G1 - Política",
-        "link": "https://g1.globo.com/politica/noticia/2026/12/16/camara-rejeita-urgencia-para-projeto-que-abre-caminho-para-turbinar-fundo-partidario.ghtml"
-      }
-    ]
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "OEA e SASSMAQ: o que as certificações mudam para quem embarca no Mercosul",
-    "link": "https://valor.globo.com/patrocinado/pulse-brand/noticia/2026/12/16/oea-e-sassmaq-o-que-as-certificacoes-mudam-para-quem-embarca-no-mercosul-1.ghtml",
-    "description": "Duas certificações tratam de temas diferentes para quem embarca no Mercosul: o Operador Econômico Autorizado (OEA), da Receita Federal, e o SASSMAQ, da Associação Brasileira da Indústria Química (Abiquim).\nO Programa OEA é regido pela Instrução Normativa RFB nº 2.318, de 26 de março de 2026, que revogou a IN nº 2.154/2023 e se apoia na Lei Complementar nº 225/2026. A norma mantém duas modalidades. O OEA-Segurança (OEA-S) avalia a segurança da cadeia de suprimentos. O OEA-Conformidade (OEA-C), agora dividido em três níveis (Essencial, Qualificado e Referência), avalia o cumprimento das obrigações aduaneiras.\nO que a Receita exige e concede no OEA-Segurança\nPara certificar uma empresa, a Receita verifica critérios gerais, como histórico de cumprimento da legislação, viabilidade financeira e segurança da informação, e critérios próprios da modalidade, entre eles segurança da carga, segurança do transporte, gestão de parceiros comerciais e gestão de crises. O artigo 10 da IN lista sete benefícios específicos do OEA-S. Dois tratam diretamente do transportador: a dispensa de garantia no regime especial de trânsito aduaneiro quando ele é o beneficiário e o acesso prioritário a recintos aduaneiros e às operações de carga e descarga.\nEm julho, a Receita publicou orientações sobre o Trânsito Aduaneiro Simplificado OEA, da Portaria Coana nº 188/2026, que transportadores e depositários certificados na modalidade Segurança podem pedir para as rotas que a Receita autorizar, com o georreferenciamento das viagens transmitido pela API Argos. Para quem embarca, o efeito é indireto: o benefício é do transportador e a IN 2.318 não fixa prazo de liberação da carga.\nAcordo do Mercosul estende o reconhecimento às aduanas vizinhas\nDesde 13 de novembro de 2019, as aduanas do Brasil, da Argentina, do Paraguai e do Uruguai, e a Bolívia, que assinou o acordo quando estava em processo de adesão ao Mercosul, mantêm um Acordo de Reconhecimento Mútuo de OEA na modalidade Segurança. Cada aduana aceita a certificação concedida pelas outras e se compromete com prioridade e agilização no despacho de importação, redução e prioridade nas inspeções e prioridade no movimento transfronteiriço, condicionada à viabilidade operacional de cada ponto de fronteira e à legislação de cada país. O próprio acordo prevê que a aplicação desses benefícios seja gradual.\nSASSMAQ: avaliação privada para o transporte de químicos\nO SASSMAQ, sigla de Sistema de Avaliação de Segurança, Saúde, Meio Ambiente e Qualidade, criado pela Abiquim para empresas que prestam serviço à indústria química, não é emitido por órgão público. A entidade coordena o sistema e a avaliação fica a cargo de organismos certificadores independentes credenciados por ela. O módulo Rodoviário, lançado em 2001, examina os elementos centrais da empresa e os elementos específicos da operação. Ao final, sai um relatório técnico que o contratante usa para qualificar o fornecedor e definir planos de melhoria. Segundo a Abiquim, são cerca de 850 unidades avaliadas entre certificações e recertificações, e a certificação virou, em muitos casos, requisito para atender empresas químicas, sobretudo com produtos perigosos.\nAs certificações na Interlink\nA Interlink Cargo, transportadora com sede em Cachoeirinha (RS), filial em Uruguaiana, frota própria e mais de 30 anos no transporte rodoviário internacional, é habilitada para o transporte de produtos perigosos no Brasil e no exterior e tem certificações SASSMAQ para o transporte rodoviário nacional e internacional de cargas perigosas. A empresa tem OEA-S desde 2023, conforme a planilha Operadores Certificados pela RFB.\nLucas Vidal Cardoso, diretor comercial da Interlink, resume o efeito do OEA-S para o cliente. \"O OEA-S não dispensa a fiscalização da carga. O que muda é que as empresas OEA têm tido prioridade no ingresso. No cenário que vivemos em dezembro, com demoras para ingressar nas aduanas e Foz do Iguaçu chegando a ter mais de 1.500 veículos para ingressar, isso foi um diferencial competitivo real no tempo\", afirma.\nO que conferir nos certificados\nPara quem embarca, o ponto de partida é confirmar se o operador é certificado. No caso da transportadora, a única modalidade possível é o OEA-S, porque o OEA-C é restrito a importadores e exportadores. A Receita divulga em seu site o nome das empresas certificadas. No SASSMAQ, vale pedir o certificado e o relatório do módulo Rodoviário. Na carga química, Vidal aponta o que o relatório mostra. \"No transporte de produto químico, o cliente quer saber como o motorista foi treinado, como o veículo é inspecionado e o que acontece se houver um incidente na estrada. O SASSMAQ reúne essas respostas num relatório que ele pode consultar\", diz.\nSobre Lucas Vidal Cardoso\nLucas Vidal Cardoso é diretor comercial da Interlink Cargo, empresa gaúcha de transporte rodoviário internacional de cargas com sede em Cachoeirinha (RS).",
-    "published": "2026-12-16T17:30:13+00:00",
-    "themes": [
-      "Economia"
-    ],
-    "summary": "Duas certificações tratam de temas diferentes para quem embarca no Mercosul: o Operador Econômico Autorizado (OEA), da Receita Federal, e o SASSMAQ, da Associação Brasileira da Indústria Química (Abiquim).\nO Programa OEA é regido pela Instrução Normativa RFB nº 2.318, de 26 de ma",
-    "relevance": 5
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "Tesla busca aprovação da Califórnia para testar carros autônomos",
-    "link": "https://valor.globo.com/inovacao/noticia/2026/12/16/tesla-busca-aprovacao-da-california-para-testar-carros-autonomos.ghtml",
-    "description": "A Tesla Inc. está buscando aprovação para iniciar os testes de veículos autônomos na Califórnia, um passo fundamental no esforço da montadora para se tornar uma fornecedora dominante de robotáxis em todo o país.\nNo mês passado, a empresa solicitou ao Departamento de Veículos Motorizados (DMV) do estado uma autorização para testes de veículos autônomos, que está atualmente em análise, conforme comunicado divulgado pela agência à Bloomberg. O DMV se recusou a comentar o assunto e a Tesla não respondeu imediatamente aos pedidos de comentários.\nUm Tesla Cybercab com um motorista de segurança, à direita, no centro de São Francisco.\nDana Hull / Bloomberg\nO pedido de licenciamento, até então não divulgado, sugere que a Tesla está tomando medidas para lançar, eventualmente, um serviço de transporte autônomo por aplicativo no estado mais populoso dos EUA, o que abriria uma nova fonte de receita e aumentaria a concorrência com empresas como Waymo e Zoox. O CEO da Tesla, Elon Musk, aposta que a direção autônoma, a robótica e a inteligência artificial diferenciarão a Tesla das principais montadoras do mundo.\nÀs 11h56 da manhã de quarta-feira, em Nova York, as ações da Tesla apresentavam pouca variação.\nMusk, conhecido por fazer afirmações ousadas — e às vezes improváveis ​​—, disse a investidores em outubro que “a menos que sejamos impedidos pelos governos, o que certamente é uma possibilidade, como se estivessem tentando proteger sua indústria nacional, acho que a Tesla acabará realizando a maioria de todas as milhas de passageiros na Terra”.\nA empresa lançou recentemente o Cybercab , um carro elétrico de dois lugares projetado para ser totalmente autônomo, sem volante, pedais ou motorista humano. As corridas de táxi com o Cybercab estão disponíveis atualmente em áreas limitadas de Austin, Dallas e Miami.\nA Tesla também oferece viagens autônomas com seus veículos Model Y em um número crescente de cidades, com planos de expansão para Las Vegas e Phoenix em breve. Como a Tesla fabrica os veículos internamente, afirma que pode operar com custos menores do que empresas tradicionais de transporte por aplicativo, como a Uber Technologies Inc. ou a Lyft Inc.\nA Califórnia, conhecida por sua receptividade a novas tecnologias, tem sido um mercado crucial para a Tesla há muito tempo. A montadora atualmente possui autorização para testar veículos autônomos com um motorista de segurança humano no estado. \nApenas meia dúzia de empresas têm atualmente aprovação do Departamento de Veículos Motorizados (DMV) do estado para testar veículos autônomos sem um motorista de segurança, incluindo Nuro, Waymo e Zoox. Uma empresa deve realizar um mínimo de 50.000 milhas de testes com um motorista dentro do domínio operacional pretendido antes de solicitar uma licença para testes de veículos autônomos.",
-    "published": "2026-12-16T17:27:49+00:00",
-    "themes": [
-      "Mercado Financeiro"
-    ],
-    "summary": "A Tesla Inc. está buscando aprovação para iniciar os testes de veículos autônomos na Califórnia, um passo fundamental no esforço da montadora para se tornar uma fornecedora dominante de robotáxis em todo o país.\nNo mês passado, a empresa solicitou ao Departamento de Veículos Moto",
-    "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "Câmara aprova urgência de projeto que regulamenta IA",
-    "link": "https://oglobo.globo.com/economia/noticia/2026/12/16/camara-aprova-urgencia-de-projeto-que-regulamenta-ia.ghtml",
-    "description": "A Câmara aprovou nesta quarta-feira a urgência de um projeto de lei que regulamenta o uso da Inteligência Artificial (IA). A iniciativa ainda não teve o parecer divulgado. O relator é o deputado Aguinaldo Ribeiro (PP-PB). A urgência acelera o texto e permite ele ser votado direto em plenário, sem passar por comissões.\nO Senado aprovou o projeto em 2024 e o texto passou por dificuldades para avançar na Câmara, devido à pressão de big techs. O texto prevê a remuneração por direitos autorais. \nO projeto é de autoria do ex-presidente do Senado e atual ministro do Tribunal de Contas da União (TCU) Rodrigo Pacheco. No Senado ele foi relatado por Eduardo Gomes (PL-TO). \nO texto determina uma série de regras que devem ser seguidas pelas empresas no setor e estabelece como será feita a supervisão da tecnologia. Uma das principais novidades é a criação do Sistema Nacional de Regulação e Governança de Inteligência Artificial (SIA). \nEsse sistema seria coordenado pela Autoridade Nacional de Proteção de Dados (ANPD) e composto por outros órgãos do Poder Executivo, definidos futuramente. Caberá ao SIA estabelecer regulações posteriores e fiscalizar o cumprimento das regras.\nRepresentantes das big techs têm resistido ao projeto e tentado impedir a aprovação, principalmente pelo fato de o projeto regulamentar o pagamento de direitos autorais na internet. \nPelo texto, as autoridades irão estabelecer um ambiente regulatório para tratar da remuneração e transparência em relação a conteúdo protegido por direitos autorais utilizados no desenvolvimento de sistemas de Inteligências Artificiais disponibilizados com finalidade comercial.\nPela versão mais recente do relatório, que foi aprovada pelo Senado, há um  trecho que possibilita a chamada mineração de dados, caso isso seja feito para combater crimes. Esse processo ocorre quando larga quantidade de dados é coletada de forma automatizada para o desenvolvimento de ferramentas de IA. \nO relatório define como mineração de dados o \"processo de extração e análise com alto grau de automação de grandes quantidades de dados, realizados de forma direta nos dados primários, ou indireta a partir de outra ferramenta, a partir dos quais são extraídos padrões e correlações que gerarão informações relevantes para a pesquisa, o desenvolvimento ou a utilização de sistemas de inteligência artificial\".",
-    "published": "2026-12-16T17:24:07+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "A Câmara aprovou nesta quarta-feira a urgência de um projeto de lei que regulamenta o uso da Inteligência Artificial (IA). A iniciativa ainda não teve o parecer divulgado. O relator é o deputado Aguinaldo Ribeiro (PP-PB). A urgência acelera o texto e permite ele ser votado direto",
-    "relevance": 5,
-    "related": [
-      {
-        "source": "Valor Econômico",
-        "link": "https://valor.globo.com/politica/noticia/2026/12/16/por-298-a-145-votos-camara-aprova-requerimento-de-urgencia-para-projeto-de-lei-que-regulamenta-ia.ghtml"
-      },
-      {
-        "source": "Valor Econômico",
-        "link": "https://valor.globo.com/politica/noticia/2026/12/16/camara-aprova-projeto-que-regulamenta-negociacao-coletiva-no-servico-publico.ghtml"
-      },
-      {
-        "source": "Valor Econômico",
-        "link": "https://valor.globo.com/politica/noticia/2026/12/16/senado-aprova-texto-base-do-projeto-que-regulamenta-concorrencia-de-big-techs.ghtml"
-      },
-      {
-        "source": "Valor Econômico",
-        "link": "https://valor.globo.com/politica/noticia/2026/12/16/relator-de-projeto-que-regulamenta-ia-protocola-parecer.ghtml"
-      }
-    ]
-  },
-  {
-    "source": "G1 - Política",
-    "title": "Secretário-geral da ONU cita Tancredo Neves em último encontro com jornalistas: 'Paciência, paciência, paciência...'",
-    "link": "https://g1.globo.com/mundo/noticia/2026/12/16/secretario-geral-da-onu-cita-tancredo-neves-em-ultimo-encontro-com-jornalistas-paciencia-paciencia-paciencia.ghtml",
-    "description": "Secretário-geral da ONU, António Guterres, gesticula para o público ao ser ovacionado após último discurso no Plenário das Nações Unidas em 14 de dezembro de 2026.\nKena Betancur/AFP\nO secretário-geral da ONU, António Guterres, citou o brasileiro Tancredo Neves nesta quarta-feira (16), em seu último encontro com jornalistas no mais alto cargo da instituição.\n✅ Siga o canal de notícias internacionais do g1 no WhatsApp\nGuterres foi questionado por um jornalista sobre qual conselho daria a seu sucessor.\n\"Um político brasileiro chamado Tancredo Neves, que foi eleito presidente do Brasil durante a transição da ditadura para a democracia — infelizmente, ele faleceu antes de assumir o cargo —, foi certa vez questionado por um jornalista sobre quais seriam as 10 qualidades mais importantes de um político. Essa pergunta também poderia ser aplicada às 10 qualidades mais importantes para um secretário-geral\", respondeu o secretário-geral.\n\"A resposta dele foi: 'Não conheço 10; conheço apenas 7: paciência, paciência, paciência, paciência, paciência, paciência e paciência'\", completou.\nAgora no g1\nDespedida do cargo\nGuterres afirmou nesta quarta que o mundo passou por uma \"década de extremos\" e vive uma crise que pode acelerar.\n\"Vivemos uma década turbulenta, que eu chamaria de uma década de extremos\", afirmou o secretário-geral da ONU, destacando que os últimos anos foram marcados por:\nO maior número de conflitos desde a Segunda Guerra Mundial;\nAtaques ao direito internacional;\nOs anos mais quentes já registrados na história;\nUma pandemia que matou milhões;\nAvanço muito rápido da Inteligência Artificial, muito à frente das regras necessárias para regulamentá-la.\nGuterres também alertou que os próximos anos serão marcadas por transformações ainda mais rápidas: \"As próximas décadas farão a última parecer lenta\".\nO chefe da ONU afirmou também que o mundo enfrenta uma crise de liderança. Segundo ele, a falta de resultados da última COP demonstra a ausência de lideranças capazes de promover avanços na redução das emissões. Ele também apontou a falta de liderança para controlar os problemas relacionados à inteligência artificial.\n\"Se há um problema no mundo [atualmente], é um problema de liderança. [...] Não há liderança capaz de criar condições para fazer a lei e a paz prevalecerem sobre o uso da força\", disse.\nEle defendeu o papel da ONU e afirmou que a organização está tendo que \"fazer cada vez mais com cada vez menos recursos\", um modelo insustentável, e pediu cooperação dos países pela coexistência.\n\"Àqueles que dizem que as Nações Unidas precisam fazer mais pela paz, quero deixar claro: o caminho mais curto para a paz é parar de começar guerras, respeitar a soberania de outros países e defender o direito internacional. (...) Os conflitos estão se multiplicando, envolvendo um número cada vez maior de atores e tornando cada vez mais difíceis os esforços diplomáticos para preveni-los e solucioná-los\", afirmou.\nSobre esse assunto, Guterres aproveitou para chamar a atenção dos países do Conselho de Segurança da ONU que estão envolvidos em guerras, o que dá um mau exemplo e \"joga o mundo para uma lógica perigosa de cada um por si\". Dos cinco membros permanentes, EUA e Rússia protagonizam conflitos atualmente.\nGuterres também fez um apelo pelo financiamento da ONU como um órgão fundamental para o mundo. \"Meu mandato acaba no dia 31 de dezembro, mas a Carta da ONU é vitalícia. A existência da ONU não é uma garantia do direito internacional, mas é um dever da sociedade\", afirmou.\nGuterres deixará o cargo no dia 31, segundo confirmou um porta-voz da ONU nesta semana. A ONU está tendo eleições para novo secretário-geral, porém ainda não chegou a um consenso para substituí-lo (leia mais abaixo). Ele afirmou que um secretário-geral interino assumirá seu lugar a partir do 1º de janeiro caso não haja uma decisão no pleito até lá.\nImpasse por novo secretário-geral da ONU\nConselho de Segurança da ONU.\nJeenah Moon/ Reuters\nO Conselho de Segurança da ONU deve realizar nesta quarta-feira a 11ª votação informal para tentar chegar a um consenso sobre um candidato para liderar a organização, com o cronograma cada vez mais apertado para substituir Guterres.\nO órgão, formado por 15 membros, tem até 31 de dezembro para escolher o novo chefe da ONU quem será o sucessor de Guterres. Caso contrário, a organização ficará sem um secretário-geral, situação que ocorreu apenas uma vez em seus 81 anos de história, quando o sueco Dag Hammarskjöld morreu em um acidente aéreo, em 1961.\nA candidata dos Emirados Árabes Unidos, Lana Nusseibeh, ganhou terreno em relação à costa-riquenha Rebeca Grynspan na votação realizada no fim do mês passado. No entanto, após mais de cinco meses de votações inconclusivas, não houve sinais claros de avanços.\nOs outros candidatos são o argentino Rafael Grossi, a guianense Carolyn Rodrigues-Birkett, a equatoriana Ivonne Baki, o ugandense Olara Otunnu e o turco Feridun Sinirlioğlu.\nO futuro vencedor terá pela frente uma série de crises, incluindo cortes nas contribuições financeiras dos Estados Unidos à ONU e diversos conflitos ao redor do mundo que a organização parece cada vez mais incapaz de impedir.\nA Carta da ONU não oferece orientações oficiais sobre como proceder caso o impasse seguir para 2027, porém Guterres acredita que o Conselho de Segurança escolherá um interino para seu lugar.\nO grupo de países da América Latina e do Caribe na ONU vem defendendo que o próximo secretário-geral seja da região. O bloco afirma que conta com três candidatos fortes e que a tradição determina que a próxima liderança venha de sua região.",
-    "published": "2026-12-16T17:23:38+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "Secretário-geral da ONU, António Guterres, gesticula para o público ao ser ovacionado após último discurso no Plenário das Nações Unidas em 14 de dezembro de 2026.\nKena Betancur/AFP\nO secretário-geral da ONU, António Guterres, citou o brasileiro Tancredo Neves nesta quarta-feira ",
     "relevance": 5
   }
 ]
