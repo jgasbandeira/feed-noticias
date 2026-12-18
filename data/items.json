@@ -25,6 +25,18 @@
     "relevance": 5
   },
   {
+    "source": "Financial Times",
+    "title": "Chinese IPO applications plummet 94% in second half",
+    "link": "https://www.ft.com/content/ff0b6d85-e0b6-4619-a2f8-8f333c016b0e?syn-25a6b1a6=1",
+    "description": "Only 15 listing bids accepted for review as regulators seek to limit offerings to support markets",
+    "published": "2026-12-18T04:02:42+00:00",
+    "themes": [
+      "Mercado Financeiro"
+    ],
+    "summary": "Only 15 listing bids accepted for review as regulators seek to limit offerings to support markets",
+    "relevance": 5
+  },
+  {
     "source": "O Globo",
     "title": "Irã diz que quatro navios explodiram após colisão com minas no estreito de Ormuz",
     "link": "https://oglobo.globo.com/mundo/noticia/2026/12/18/ira-afirma-que-quatro-navios-explodiram-apos-colisao-com-minas-no-estreito-de-ormuz.ghtml",
@@ -4110,20 +4122,5 @@
         "link": "https://www.infomoney.com.br/economia/galipolo-com-pressoes-da-sociedade-ajuste-pedido-a-equipe-economica-e-impossivel/"
       }
     ]
-  },
-  {
-    "source": "G1 - Economia",
-    "title": "Encontrar solução para o BRB visa preservar clientes e credores, diz presidente do Banco Central",
-    "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/17/encontrar-solucao-para-o-brb-visa-preservar-clientes-e-credores-diz-presidente-do-banco-central.ghtml",
-    "description": "O presidente do Banco Central, Gabriel Galípolo, afirmou nesta quinta-feira (17) que encontrar soluções para o Banco Regional de Brasília (BRB) passa, primordialmente, por preservar recursos dos correntistas e credores.\nEm contraponto, Galípolo afirmou que a busca por essas soluções passam muito menos por uma questão de exposição da instituição financeira no sistema financeiro (crise que o banco pode causar se quebrar).\n\"Do ponto de vista do sistema financeiro, tem preocupação pequena do ponto de vista dos ativos. Desde o início das preocupações, reduziu ainda mais. O que enseja o desenvolvimento de diversos fatores, seja de ministros do STF, seja do acionista, o DF, é o impacto que ele tem com entes públicos\", disse Galípolo, durante café da manhã com jornalistas.\nIsso que justifica uma preocupação republicana. Celina [Leão, governadora do DF] está com empenho incansável em encontrar soluções\", prosseguiu.\nGalípolo diz que percepção de risco dos investidores ajuda a explicar juros altos no Brasil\nNesta semana, Galípolo, o ministro da Fazenda, Dario Durigan, e a governadora do Distrito Federal, Celina Leão (PP), se reuniram em Brasília em busca de uma solução para a crise do BRB. No entanto, o encontro terminou sem declarações, por volta de meio-dia. \nO BRB tem um rombo que chega a R$ 30 bilhões, segundo fontes do governo ouvidas pelo blog da jornalista Ana Flor.\nOs números foram estudados nos últimos dias por técnicos da Caixa Econômica Federal, que chegou a estudar a possibilidade de absorver o BRB, em uma tentativa de federalização para salvar a instituição que é controlada pelo governo do Distrito Federal.\nSegundo informações obtidas pelo blog, há indícios de que a gestão do banco nos últimos anos acabou por corroer as contas do banco.\nAlém das negociações com o Master, em que se tentou a compra do banco de Daniel Vorcaro pelo BRB, a gestão durante o governo do ex-governador Ibaneis Rocha (MDB) também fez altas alocações em publicidade e em formas de gerar dividendos para o GDF.\nIbaneis Rocha foi alvo nesta terça-feira (15) da 12ª fase da Operação Compliance Zero, que investiga suspeitas de fraudes financeiras envolvendo o Banco Master. A operação tem relação com a tentativa do BRB de comprar o banco de Daniel Vorcaro.\nPoliciais cumpriu 11 mandados de busca e apreensão em 4 estados contra o ex-governador e outros alvos autorizados pelo presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin.\nO presidente do Banco Central, Gabriel Galípolo, fala na Comissão de Assuntos Econômicos (CAE) do Senado Federal, no dia 19 de maio de 2026\nTV Senado/Reprodução\nEntenda a crise no BRB\nA atual crise do BRB está ligada às negociações e operações realizadas com o Banco Master.\nEm março de 2025, o banco público anunciou a intenção de comprar parte da instituição privada.\nA operação previa a compra de 49% das ações ordinárias e 100% das ações preferenciais do Master, após autorização aprovada pela Câmara Legislativa do DF.\nEm novembro do mesmo ano, o Banco Master passou a ser alvo da Operação Compliance Zero, da Polícia Federal, que investiga um esquema de fraudes financeiras.\nAs investigações avançaram e passaram a analisar também negócios realizados entre BRB e Master.\nSegundo a Polícia Federal, o banco público adquiriu ativos ligados ao Master que hoje estão sob suspeita de irregularidades.\nO banco distrital injetou R$ 16,7 bilhões no Master. Segundo a Polícia Federal, pelo menos R$ 12,2 bilhões dessas operações apresentam indícios de irregularidades.\nEm abril deste ano, uma nova fase da investigação levou à prisão do ex-presidente do BRB Paulo Henrique Costa.\nA PF afirma que ele teria permitido negócios com o Master sem lastro e sem seguir práticas adequadas de governança.\nNesta terça-feira (15), o ex-governador Ibaneis Rocha foi alvo de busca e apreensão na 12ª fase da Operação Compliance Zero, da Polícia Federal.",
-    "published": "2026-12-17T13:55:51+00:00",
-    "themes": [
-      "Economia",
-      "Politica",
-      "Mercado Financeiro",
-      "XP"
-    ],
-    "summary": "O presidente do Banco Central, Gabriel Galípolo, afirmou nesta quinta-feira (17) que encontrar soluções para o Banco Regional de Brasília (BRB) passa, primordialmente, por preservar recursos dos correntistas e credores.\nEm contraponto, Galípolo afirmou que a busca por essas soluç",
-    "relevance": 5
   }
 ]
