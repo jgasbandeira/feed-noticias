@@ -1,5 +1,17 @@
 [
   {
+    "source": "Estadão",
+    "title": "Lula quer manter um pé na canoa do ministro da Fazenda e outro na de Davi Alcolumbre",
+    "link": "https://www.estadao.com.br/economia/rogerio-werneck/lula-quer-manter-um-pe-na-canoa-do-ministro-da-fazenda-e-outro-na-de-davi-alcolumbre/",
+    "description": "",
+    "published": "2026-12-18T01:00:00+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "Lula quer manter um pé na canoa do ministro da Fazenda e outro na de Davi Alcolumbre",
+    "relevance": 5
+  },
+  {
     "source": "Poder360",
     "title": "Governo prepara nova política de data centers para 2º trimestre de 2027",
     "link": "https://www.poder360.com.br/poder-governo/governo-prepara-nova-politica-de-data-centers-para-2o-trimestre-de-2027/",
@@ -126,7 +138,13 @@
       "Politica"
     ],
     "summary": "STF forma maioria para manter início da reforma tributária em 1º de janeiro",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "InfoMoney",
+        "link": "https://www.infomoney.com.br/politica/stf-forma-maioria-para-manter-inicio-da-reforma-tributaria-em-1o-de-janeiro/"
+      }
+    ]
   },
   {
     "source": "Valor Econômico",
@@ -4095,18 +4113,6 @@
       "Politica"
     ],
     "summary": "O mercado de trabalho segue aquecido, mas alguns indicadores continuam a apresentar sinais de arrefecimento na margem, segundo avaliação do Banco Central (BC) no Relatório de Política Monetária (RPM) do quarto trimestre, divulgado nesta quinta-feira (17).\nSegundo dados da Pesquis",
-    "relevance": 5
-  },
-  {
-    "source": "Money Times",
-    "title": "Relator apresenta parecer do Orçamento 2027, que deve ser votado nesta quinta (17)",
-    "link": "https://www.moneytimes.com.br/relator-apresenta-parecer-do-orcamento-2027-que-deve-ser-votado-nesta-quinta-17-jcav/",
-    "description": "O senador Eduardo Braga (MDB-AM), relator do Orçamento de 2027 no Congresso Nacional, apresentou o relatório final da peça orçamentária com R$ 68,9 bilhões em emendas parlamentares para o ano que vem. O valor, caso seja aprovado, será o maior gasto dispensado aos recursos indicados por deputados e senadores na história. O Congresso acabou de [&#8230;]",
-    "published": "2026-12-17T13:07:43+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "O senador Eduardo Braga (MDB-AM), relator do Orçamento de 2027 no Congresso Nacional, apresentou o relatório final da peça orçamentária com R$ 68,9 bilhões em emendas parlamentares para o ano que vem. O valor, caso seja aprovado, será o maior gasto dispensado aos recursos indicad",
     "relevance": 5
   }
 ]
