@@ -1,5 +1,36 @@
 [
   {
+    "source": "G1 - Política",
+    "title": "Congresso aprova LDO de 2027 com proteção a agências reguladoras e sistema para acompanhar emendas",
+    "link": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-aprova-ldo-de-2027-com-protecao-a-agencias-reguladoras-e-sistema-para-acompanhar-emendas.ghtml",
+    "description": "O Congresso Nacional aprovou nesta quinta-feira (17) a Lei de Diretrizes Orçamentárias (LDO) de 2027 em sessão conjunta do Senado Federal e da Câmara dos Deputados.\nA LDO é a lei que define as metas, prioridades e regras fiscais que orientam a elaboração do orçamento público do ano seguinte para o governo federal.\nO texto prevê uma proteção às despesas e ao orçamento das agências reguladoras (como Anvisa e Aneel), da Embrapa (Empresa Brasileira de Pesquisa Agropecuária) e da defesa agropecuária, inclusas no projeto pelo relator, senador Eduardo Gomes (PL-TO).\nDurante o debate na Comissão Mista de Orçamento (CMO), o PT tentou proteger o orçamento das universidades e institutos federais. Mas o colegiado negou o pedido, o que, na prática, vai possibilitar bloqueios no orçamento das instituições no ano que vem.\nAgora no g1\nEmendas parlamentares\nInicialmente, Gomes também havia proibido o governo de bloquear gastos com emendas de bancada e individuais em 2027 em seu relatório na CMO, recursos bilionários indicados por deputados e senadores no orçamento federal, principalmente para seus redutos eleitorais.  \nNo entanto, recuou depois de críticas do deputado Lindbergh Farias (PT-RJ), e apresentou uma nova versão de seu parecer.\nAinda na linha das emendas, Gomes incluiu em seu texto a obrigação do Poder Executivo divulgar os motivos que impediram o envio de emendas para um determinado local ou projeto. Essa seria uma forma de evitar que o governo federal parasse o pagamento de emendas sem uma justificativa válida.\n\"Deverão ser divulgados, entre outros elementos, a identificação da emenda, de seu autor e do beneficiário indicado, o valor alcançado pelo impedimento, a descrição de seu motivo, o fundamento legal ou normativo invocado e as datas de registro e, quando for o caso, de superação do impedimento, de remanejamento ou de nova indicação\", diz o parecer. \nSenado e Câmara devem começar analisar novo pacote de ajuste fiscal na quarta (9)\nJornal Nacional/ Reprodução",
+    "published": "2026-12-18T01:38:50+00:00",
+    "themes": [
+      "Economia",
+      "Politica"
+    ],
+    "summary": "O Congresso Nacional aprovou nesta quinta-feira (17) a Lei de Diretrizes Orçamentárias (LDO) de 2027 em sessão conjunta do Senado Federal e da Câmara dos Deputados.\nA LDO é a lei que define as metas, prioridades e regras fiscais que orientam a elaboração do orçamento público do a",
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Valor Econômico",
+        "link": "https://valor.globo.com/politica/noticia/2026/12/17/congresso-aprova-pldo-2027-com-meta-de-supervit-de-r-7322-bi-texto-vai-a-sano.ghtml"
+      }
+    ]
+  },
+  {
+    "source": "Estadão",
+    "title": "LDO: Congresso blinda fundo partidário, garante emendas para derrotados e flexibiliza ajuste fiscal",
+    "link": "https://www.estadao.com.br/economia/ldo-congresso-blinda-fundo-partidario-garante-emendas-para-derrotados-e-flexibiliza-ajuste-fiscal/",
+    "description": "",
+    "published": "2026-12-18T01:35:25+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "LDO: Congresso blinda fundo partidário, garante emendas para derrotados e flexibiliza ajuste fiscal",
+    "relevance": 5
+  },
+  {
     "source": "Estadão",
     "title": "Lula quer manter um pé na canoa do ministro da Fazenda e outro na de Davi Alcolumbre",
     "link": "https://www.estadao.com.br/economia/rogerio-werneck/lula-quer-manter-um-pe-na-canoa-do-ministro-da-fazenda-e-outro-na-de-davi-alcolumbre/",
@@ -1834,7 +1865,13 @@
       "Politica"
     ],
     "summary": "A Comissão Mista de Orçamento (CMO) aprovou nesta quinta-feira o relatório final do Projeto de Lei Orçamentária Anual (Ploa) de 2027, que prevê R$ 68,7 bilhões em emendas parlamentares e um superávit primário de R$ 108,5 bilhões para fins de cumprimento da meta fiscal, R$ 35,3 bi",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "G1 - Política",
+        "link": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-aprova-orcamento-de-2027-com-recorde-de-r-687-bilhoes-em-emendas-e-recursos-sob-influencia-de-parlamentares.ghtml"
+      }
+    ]
   },
   {
     "source": "Valor Econômico",
@@ -1945,6 +1982,10 @@
       {
         "source": "InfoMoney",
         "link": "https://www.infomoney.com.br/politica/comissao-aprova-orcamento-de-2027-com-superavit-de-r-438-bi-e-r-687-bi-em-emendas/"
+      },
+      {
+        "source": "Valor Econômico",
+        "link": "https://valor.globo.com/politica/noticia/2026/12/17/congresso-aprova-ploa-2027-com-r-687-bilhes-para-emendas-parlamentares.ghtml"
       }
     ]
   },
@@ -2106,6 +2147,18 @@
       "Politica"
     ],
     "summary": "O médico Drauzio Varella entrou na Justiça de São Paulo contra a Meta, dona do Facebook, do Instagram e do WhatsApp, pela veiculação de golpes que simulam a sua imagem e voz com inteligência artificial nas plataformas. O oncologista pede que a empresa impeça a aprovação de novos ",
+    "relevance": 5
+  },
+  {
+    "source": "Financial Times",
+    "title": "AI’s next frontier is the factory floor",
+    "link": "https://www.ft.com/content/f52c7fca-9a64-40e5-a237-71c60d5e36ba?syn-25a6b1a6=1",
+    "description": "Intelligent robots could boost manufacturing, alleviate labour shortages and strengthen economic security",
+    "published": "2026-12-17T17:00:20+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "Intelligent robots could boost manufacturing, alleviate labour shortages and strengthen economic security",
     "relevance": 5
   },
   {
@@ -4056,63 +4109,6 @@
       "Mercado Financeiro"
     ],
     "summary": "Em um subúrbio pacato a 50 quilômetros de Boston, logo na mesma rua de edifícios industriais cinzentos, a Moderna Inc. e a Merck & Co. estão lançando um dos esforços mais audaciosos de todos os tempos para combater o câncer.\nA fábrica de alta tecnologia das empresas, esculpida em",
-    "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "Relator do Orçamento prevê R$ 68 bilhões em emendas em 2027, 37,6% maior que neste ano",
-    "link": "https://oglobo.globo.com/economia/noticia/2026/12/17/relator-do-orcamento-preve-r-68-bilhoes-em-emendas-em-2027-376percent-maior-que-neste-ano.ghtml",
-    "description": "O relator-geral do Orçamento de 2027, senador Eduardo Braga (MDB-AM), apresentou parecer que prevê R$ 68,7 bilhões para atender a emendas parlamentares. O montante não considera a redução de 10% nessas despesas estabelecida pelo pacote de ajuste fiscal aprovado pelo Congresso. A aplicação do corte ficará para o próximo ano, durante a execução do Orçamento, segundo ele.\nO Orçamento de 2027 deve ser votado nesta quinta-feira no Congresso Nacional e, durante a tramitação, o valor pode mudar. Se confirmado, o montante será 37,6% maior que o reservado para emendas neste ano e o maior valor indicado por deputados e senadores na História. \nDo total, R$ 57,4 bilhões correspondem às emendas individuais de deputados e senadores, de bancadas estaduais e de comissões da Câmara e do Senado. \nOutros R$ 11,3 bilhões foram incluídos na proposta a partir de indicações de bancadas e comissões, mas serão contabilizados como despesas do Poder Executivo, que terá a prerrogativa de gerir e executar esses recursos. \nEmbora os parlamentares tenham influenciado a destinação dessas verbas durante a elaboração do Orçamento, essa parcela adicional ficará sob gestão exclusiva do governo federal e não estará sujeita aos limites específicos das emendas de bancada e de comissão. \nOs recursos estão distribuídos da seguinte forma, de acordo com a classificação utilizada no Orçamento: \nEmendas individuais — R$ 28,5 bilhões: indicadas individualmente por deputados e senadores, são de execução obrigatória. Metade dos recursos deve ser destinada à saúde. \nEmendas de bancada — R$ 16,3 bilhões: apresentadas conjuntamente pelos parlamentares de cada estado e do Distrito Federal, também são de execução obrigatória. \nEmendas de comissão — R$ 12,7 bilhões: apresentadas pelas comissões permanentes da Câmara e do Senado, não têm a mesma garantia de execução obrigatória das duas modalidades anteriores. \nDespesas não obrigatórias do Executivo — R$ 11,3 bilhões: recursos incluídos no Orçamento por meio de emendas parlamentares, mas cuja gestão cabe exclusivamente ao governo federal. Incluem despesas dos ministérios e ações do Programa de Aceleração do Crescimento (PAC). \nCorte nas emendas \nNo parecer, Braga reconhece que o aumento da dívida pública em relação ao Produto Interno Bruto (PIB) entre 2024 e 2025 aciona os mecanismos previstos na emenda constitucional do ajuste fiscal — aprovada na semana passada. Entre as medidas estão a redução de 10% no valor global das emendas parlamentares e a limitação do crescimento das despesas públicas acima da inflação a 1,8% ao ano, ante os atuais 2,5%. \nO relator, contudo, não incorporou essas restrições à peça orçamentária. Segundo Braga, a definição do montante que poderá ser efetivamente executado em 2027 deverá considerar tanto as novas regras fiscais quanto as limitações impostas pelo Supremo Tribunal Federal (STF) ao crescimento das emendas parlamentares. \nO parecer não esclarece se a redução de 10% incidirá também sobre os R$ 11,3 bilhões contabilizados como despesas do Executivo. \nA pedido do próprio governo, o relator promoveu um corte de R$ 15,5 bilhões nas despesas não obrigatórias do Executivo. O parecer também incorporou uma redução de R$ 15 bilhões na previsão de gastos com benefícios previdenciários. \nDo lado das receitas, o Congresso ampliou em R$ 31,5 bilhões a estimativa líquida de arrecadação para o próximo ano. Com as mudanças, o parecer prevê um superávit primário de R$ 108,5 bilhões para fins de cumprimento da meta fiscal, estabelecida em R$ 73,2 bilhões.",
-    "published": "2026-12-17T13:09:01+00:00",
-    "themes": [
-      "Economia",
-      "Politica",
-      "Mercado Financeiro"
-    ],
-    "summary": "O relator-geral do Orçamento de 2027, senador Eduardo Braga (MDB-AM), apresentou parecer que prevê R$ 68,7 bilhões para atender a emendas parlamentares. O montante não considera a redução de 10% nessas despesas estabelecida pelo pacote de ajuste fiscal aprovado pelo Congresso. A ",
-    "relevance": 5,
-    "related": [
-      {
-        "source": "G1 - Política",
-        "link": "https://g1.globo.com/politica/noticia/2026/12/17/relator-do-orcamento-propoe-recorde-de-r-687-bilhoes-emendas-parlamentares.ghtml"
-      },
-      {
-        "source": "Valor Econômico",
-        "link": "https://valor.globo.com/politica/noticia/2026/12/17/relatorio-final-do-orcamento-preve-r-687-bilhoes-em-emendas-parlamentares-para-2027.ghtml"
-      },
-      {
-        "source": "Folha",
-        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/congresso-amplia-previsao-de-receitas-em-r-31-bi-no-orcamento-de-2027-e-emendas-vao-a-r-69-bi.shtml"
-      },
-      {
-        "source": "Valor Econômico",
-        "link": "https://valor.globo.com/politica/noticia/2026/12/17/relatorio-do-orcamento-2027-preve-r-13-bilhoes-para-investimentos-estruturantes.ghtml"
-      }
-    ]
-  },
-  {
-    "source": "G1 - Política",
-    "title": "Quem é Márcio Elias Rosa, anunciado como novo ministro da Defesa do próximo mandato de Lula",
-    "link": "https://g1.globo.com/politica/noticia/2026/12/17/quem-e-marcio-elias-rosa-anunciado-como-novo-ministro-da-defesa-do-proximo-mandato-de-lula.ghtml",
-    "description": "Márcio Fernando Elias Rosa, atual ministro do Desenvolvimento, Indústria, Comércio e Serviços (MDIC)\nDesenvolvimento, Indústria, Comércio e Serviços / Divulgação\nO governo do presidente Lula anunciou nesta quinta-feira (17) que Márcio Elias Rosa será o próximo ministro da Defesa. \nMárcio Elias Rosa comanda o Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC) desde abril deste ano, quando assumiu o cargo no lugar do vice-presidente Geraldo Alckmin (PSB).\nAntes, era secretário-executivo da pasta, função que exercia desde o início do atual governo Lula, em janeiro de 2023.\nAgora no g1\nCarreira\nRosa é advogado, professor e procurador de Justiça aposentado. Tem mestrado e doutorado em Direito do Estado pela Pontifícia Universidade Católica de São Paulo (PUC-SP).\nIngressou no Ministério Público de São Paulo em 1986 e foi procurador-geral de Justiça do estado entre 2012 e 2016, por dois mandatos consecutivos.\nEntre 2016 e 2018, foi secretário de Justiça e da Defesa da Cidadania de São Paulo, durante a gestão de Alckmin no governo estadual.\nEm 2022, integrou a equipe de transição do governo Lula.\n- Esta reportagem está em atualização.",
-    "published": "2026-12-17T13:08:30+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "Márcio Fernando Elias Rosa, atual ministro do Desenvolvimento, Indústria, Comércio e Serviços (MDIC)\nDesenvolvimento, Indústria, Comércio e Serviços / Divulgação\nO governo do presidente Lula anunciou nesta quinta-feira (17) que Márcio Elias Rosa será o próximo ministro da Defesa.",
-    "relevance": 5
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "BC diz que mercado de trabalho segue aquecido, mas há indicadores com sinais de arrefecimento na margem",
-    "link": "https://valor.globo.com/brasil/noticia/2026/12/17/bc-diz-que-mercado-de-trabalho-segue-aquecido-mas-ha-indicadores-com-sinais-de-arrefecimento-na-margem.ghtml",
-    "description": "O mercado de trabalho segue aquecido, mas alguns indicadores continuam a apresentar sinais de arrefecimento na margem, segundo avaliação do Banco Central (BC) no Relatório de Política Monetária (RPM) do quarto trimestre, divulgado nesta quinta-feira (17).\nSegundo dados da Pesquisa Nacional por Amostra de Domicílios Contínua (PNAD Contínua), a taxa de desocupação atingiu 5,5% no trimestre encerrado em outubro, mesmo patamar do trimestre anterior. O indicador está apenas 0,2 ponto percentual acima do mínimo histórico, registrado em março.\nNo último trimestre, a população ocupada e a força de trabalho ficaram estáveis, após crescerem cerca de 0,2% nos dois períodos anteriores. A população ocupada formal avançou 0,4%, apesar do pequeno recuo no número de empregados com carteira assinada. Segundo o BC, a taxa de participação na força de trabalho caiu 0,1 ponto percentual, para 62,1%, e permanece abaixo dos níveis observados em meados de 2022 e antes da pandemia.\nA geração de empregos com carteira assinada desacelerou de forma disseminada, afirma o BC. Conforme dados do Novo Cadastro Geral de Empregados e Desempregados (Novo Caged), dessazonalizados pela autoridade monetária, foram criados, em média, 33 mil empregos por mês no trimestre encerrado em outubro, abaixo dos resultados dos trimestres anteriores, que já mostravam sinais de arrefecimento.\n“A desaceleração foi disseminada entre as atividades, com concentração de empregos gerados no setor de serviços, enquanto comércio, indústria e agropecuária fecharam vagas”, explica o relatório.\nNo acumulado do ano até outubro, o saldo de empregos gerados chegou a 1,2 milhão, o menor para o período desde 2021 e 540 mil abaixo do registrado no mesmo intervalo de 2025.\nAinda com base nos dados do Novo Caged, o BC diz que a participação de saídas voluntárias no total de desligamentos, indicador que pode sinalizar o aquecimento do mercado de trabalho, recuou pelo segundo trimestre consecutivo, mas permanece em patamar elevado.\nA renda das famílias também avançou em meio à elevação dos rendimentos do trabalho e dos benefícios sociais. Após queda de 0,7% no período anterior, a estimativa da Renda Nacional Disponível Bruta das Famílias (RNDBF), que inclui outras fontes de renda além dos rendimentos do trabalho, cresceu 1,3% em termos reais no trimestre encerrado em outubro.\nSegundo o BC, contribuíram para a alta da renda das famílias o aumento dos rendimentos do trabalho, influenciado pelo crescimento do rendimento médio apurado pela PNAD Contínua, e o reajuste dos benefícios do programa Bolsa Família.\n\n\nPixabay",
-    "published": "2026-12-17T13:08:09+00:00",
-    "themes": [
-      "Economia",
-      "Politica"
-    ],
-    "summary": "O mercado de trabalho segue aquecido, mas alguns indicadores continuam a apresentar sinais de arrefecimento na margem, segundo avaliação do Banco Central (BC) no Relatório de Política Monetária (RPM) do quarto trimestre, divulgado nesta quinta-feira (17).\nSegundo dados da Pesquis",
     "relevance": 5
   }
 ]
