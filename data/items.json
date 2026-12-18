@@ -1,5 +1,17 @@
 [
   {
+    "source": "Money Times",
+    "title": "OMC estabelece painel para examinar sobretaxas impostas pelos EUA a produtos brasileiros",
+    "link": "https://www.moneytimes.com.br/omc-estabelece-painel-para-examinar-sobretaxas-impostas-pelos-eua-a-produtos-brasileiros-fets/",
+    "description": "O Órgão de Solução de Controvérsias da Organização Mundial do Comércio (OMC) estabeleceu, a pedido do Brasil, painel para examinar sobretaxas impostas pelos Estados Unidos (EUA) a produtos brasileiros, segundo comunicado divulgado pelo Ministério das Relações Exteriores nesta quinta-feira (17). O estabelecimento se deu com base em duas investigações ao amparo da Seção 301 da [&#8230;]",
+    "published": "2026-12-18T08:24:00+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "O Órgão de Solução de Controvérsias da Organização Mundial do Comércio (OMC) estabeleceu, a pedido do Brasil, painel para examinar sobretaxas impostas pelos Estados Unidos (EUA) a produtos brasileiros, segundo comunicado divulgado pelo Ministério das Relações Exteriores nesta qui",
+    "relevance": 5
+  },
+  {
     "source": "Poder360",
     "title": "Inflação no Japão tem alta anual de 2,6% em novembro",
     "link": "https://www.poder360.com.br/poder-internacional/inflacao-no-japao-tem-alta-anual-de-26-em-novembro/",
@@ -580,7 +592,13 @@
       "Politica"
     ],
     "summary": "De saída do Ministério da Fazenda, o ministro Dario Durigan diz que teria feito um ajuste fiscal mais cedo e com mais força, mas afirma que esbarrou em lobbies privados e resistências da esquerda. \"Não foi possível, não porque a gente não tentou. Temos no Brasil privilégios ocult",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Poder360",
+        "link": "https://www.poder360.com.br/poder-economia/ajuste-deveria-ter-sido-mais-rapido-e-com-mais-forca-diz-durigan/"
+      }
+    ]
   },
   {
     "source": "Folha",
@@ -641,6 +659,18 @@
       "Economia"
     ],
     "summary": "A possibilidade de cruzar o país sem depender dos horários dos voos comerciais faz parte da rotina de alguns dos nomes mais conhecidos do entretenimento brasileiro. Gusttavo Lima, Neymar Jr., Virginia Fonseca, Zé Felipe e Zezé Di Camargo estão entre as celebridades que têm aerona",
+    "relevance": 5
+  },
+  {
+    "source": "Financial Times",
+    "title": "Momentum vs volatility vs fundamentals",
+    "link": "https://www.ft.com/content/ce85d2ed-2e51-4f15-acfc-b39474a0832a?syn-25a6b1a6=1",
+    "description": "Plus, the BoE’s real inflation target",
+    "published": "2026-12-18T06:30:02+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "Plus, the BoE’s real inflation target",
     "relevance": 5
   },
   {
@@ -1933,7 +1963,13 @@
       "Economia"
     ],
     "summary": "O presidente dos Estados Unidos, Donald Trump, afirmou nesta quinta-feira que, até o momento, está decepcionado com a atuação do presidente do Federal Reserve (Fed), Kevin Warsh, e disse que taxas de juros mais baixas poderiam ajudar o governo a pagar sua dívida mais rapidamente.",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Money Times",
+        "link": "https://www.moneytimes.com.br/trump-se-diz-decepcionado-com-warsh-no-fed-e-afirma-que-cortes-nos-juros-poderiam-ajudar-a-pagar-divida-fets/"
+      }
+    ]
   },
   {
     "source": "G1 - Economia",
@@ -4070,38 +4106,6 @@
       {
         "source": "O Globo",
         "link": "https://oglobo.globo.com/economia/noticia/2026/12/17/governo-deve-fechar-o-ano-com-deficit-de-ate-r-60-bilhoes-dentro-da-meta-fiscal-diz-ministro-da-fazenda.ghtml"
-      }
-    ]
-  },
-  {
-    "source": "O Globo",
-    "title": "Lula confirma Padilha na Saúde e inicia série de nomeações de ministros do PT",
-    "link": "https://oglobo.globo.com/politica/noticia/2026/12/17/lula-confirma-padilha-na-saude-e-governo-chega-a-quatro-ministros-anunciados.ghtml",
-    "description": "O presidente Luiz Inácio Lula da Silva confirmou nesta quinta-feira que o ministro da Saúde, Alexandre Padilha, permanecerá no comando da pasta no quarto mandato. O anúncio foi feito durante cerimônia de entrega da Medalha Oswaldo Cruz e de homenagem aos 15 anos da Força Nacional do SUS no Palácio do Planalto. \n— Eu não preciso dizer a vocês que Padilha vai continuar sendo ministro da Saúde — anunciou Lula.\nO ministro agradeceu o convite e afirmou seu compromisso com a promoção de uma \"revolução\" tecnológica no SUS e com a redução do tempo de espera da população por atendimento na rede pública de saúde.\n— Com muita honra e enorme gratidão, aceitei o convite do presidente Lula e serei, pela terceira vez, ministro da Saúde do Brasil. Presidente, trabalharei cada dia dos quatro anos do seu novo governo pela sua obsessão: uma revolução tecnológica no SUS que reduza o tempo que nosso povo espera nas filas de estados e municípios — disse Padilha.\nAlém de Padilha, já foram confirmados como ministros o vice-presidente Geraldo Alckmin (Segurança Pública); Luiz Carlos Trabuco (Fazenda); Márcio Elias Rosa (Defesa). \nA escolha de Padilha inicia uma série de nomeações de nomes do PT que devem ocorrer nos próximos dias. São cotados para a Esplanada, por exemplo, o atual ministro da Secretaria-Geral, Guilherme Boulos, que vai se filiar ao partido; e os deputados Reginaldo Lopes, Paulo Pimenta e Gleisi Hoffmann.\nEsta é a terceira vez que Padilha assume a Saúde, ele foi ministro pela primeira vez no governo de Dilma Rousseff e retornou à pasta em março de 2025, em substituição a Nísia Trindade, com a missão de reduzir as filas por atendimento especializado no Sistema Único de Saúde (SUS) e transformar as ações da pasta em uma das principais vitrines do governo Lula.\nDesde então, uma das principais apostas de sua gestão tem sido o programa Agora Tem Especialistas, que busca ampliar a oferta de consultas, exames e cirurgias, inclusive por meio de parcerias com hospitais e clínicas da rede privada.\nPassagem na articulação política\nMédico e deputado federal pelo PT de São Paulo, Padilha está em sua segunda passagem pelo Ministério da Saúde. Ele comandou a pasta entre 2011 e 2014, durante o primeiro governo de Dilma Rousseff, quando foi lançado o programa Mais Médicos, criado para suprir a escassez de profissionais nas cidades do interior e nas periferias dos grandes centros urbanos.\nNo terceiro mandato de Lula, Padilha assumiu inicialmente a Secretaria de Relações Institucionais, responsável pela articulação política do governo com o Congresso Nacional. Deixou o cargo em março de 2025, quando Lula promoveu mudanças no primeiro escalão do governo. Ele já havia ocupado o mesmo posto no governo Dilma, entre setembro de 2009 e dezembro de 2010.\nÀ época, a escolha de Padilha para a Saúde foi motivada pela insatisfação do presidente com a velocidade das entregas da pasta e com a divulgação das iniciativas do governo à população. Lula também buscava melhorar a interlocução do ministério com os parlamentares.",
-    "published": "2026-12-17T15:25:04+00:00",
-    "themes": [
-      "Politica",
-      "Mercado Financeiro"
-    ],
-    "summary": "O presidente Luiz Inácio Lula da Silva confirmou nesta quinta-feira que o ministro da Saúde, Alexandre Padilha, permanecerá no comando da pasta no quarto mandato. O anúncio foi feito durante cerimônia de entrega da Medalha Oswaldo Cruz e de homenagem aos 15 anos da Força Nacional",
-    "relevance": 5
-  },
-  {
-    "source": "Folha",
-    "title": "Sem subsídio a combustíveis, contas do governo ficariam no azul, diz Durigan",
-    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/sem-subsidio-a-combustiveis-contas-do-governo-ficariam-no-azul-diz-durigan.shtml",
-    "description": "O ministro da Fazenda, Dario Durigan, afirmou nesta quinta-feira (17) que as contas do governo federal registrariam superávit primário em 2026 se não fosse o gasto com subsídios aos combustíveis. Segundo ele, a expectativa é que o resultado primário efetivo do governo termine o ano com déficit de aproximadamente 0,4% do PIB (Produto Interno Bruto), cerca de R$ 55 bilhões.\nLeia mais (12/17/2026 - 12h25)",
-    "published": "2026-12-17T15:25:00+00:00",
-    "themes": [
-      "Economia",
-      "Politica"
-    ],
-    "summary": "O ministro da Fazenda, Dario Durigan, afirmou nesta quinta-feira (17) que as contas do governo federal registrariam superávit primário em 2026 se não fosse o gasto com subsídios aos combustíveis. Segundo ele, a expectativa é que o resultado primário efetivo do governo termine o a",
-    "relevance": 5,
-    "related": [
-      {
-        "source": "Poder360",
-        "link": "https://www.poder360.com.br/poder-energia/subsidio-a-combustiveis-custara-cerca-de-r-60-bilhoes-diz-durigan/"
       }
     ]
   }
