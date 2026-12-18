@@ -1,6 +1,152 @@
 [
   {
     "source": "Money Times",
+    "title": "Bolsas da Ásia fecham majoritariamente em alta, mas projeções da Micron limitam ganhos",
+    "link": "https://www.moneytimes.com.br/bolsas-da-asia-fecham-majoritariamente-em-alta-mas-projecoes-da-micron-limitam-ganhos-fets/",
+    "description": "As bolsas asiáticas fecharam majoritariamente em alta nesta sexta-feira (18), mas perderam força ao longo do pregão. A disparada das ações de tecnologia nos Estados Unidos ontem impulsionou os mercados da região, mas as projeções da Micron, divulgadas após o fechamento em Nova York, limitaram os ganhos. Em Tóquio, o Nikkei 225 subiu 1,20%, aos [&#8230;]",
+    "published": "2026-12-18T09:23:01+00:00",
+    "themes": [
+      "Mercado Financeiro"
+    ],
+    "summary": "As bolsas asiáticas fecharam majoritariamente em alta nesta sexta-feira (18), mas perderam força ao longo do pregão. A disparada das ações de tecnologia nos Estados Unidos ontem impulsionou os mercados da região, mas as projeções da Micron, divulgadas após o fechamento em Nova Yo",
+    "relevance": 5
+  },
+  {
+    "source": "InfoMoney",
+    "title": "Arrecadação, confiança nos EUA, juros no Japão e mais destaques desta sexta",
+    "link": "https://www.infomoney.com.br/mercados/arrecadacao-confianca-eua-juros-japao-agenda-18122026/",
+    "description": "InfoMoney reúne as principais informações que devem movimentar os mercados nesta sexta-feira (18)\nThe post Arrecadação, confiança nos EUA, juros no Japão e mais destaques desta sexta appeared first on InfoMoney.",
+    "published": "2026-12-18T09:22:26+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "InfoMoney reúne as principais informações que devem movimentar os mercados nesta sexta-feira (18)\nThe post Arrecadação, confiança nos EUA, juros no Japão e mais destaques desta sexta appeared first on InfoMoney.",
+    "relevance": 5
+  },
+  {
+    "source": "Poder360",
+    "title": "Saiba quais ações estão na pauta da Câmara nesta 6ª feira",
+    "link": "https://www.poder360.com.br/poder-congresso/saiba-quais-acoes-estao-na-pauta-da-camara-nesta-6a-feira/",
+    "description": "Deputados analisam projeto que estabelece regras para o desenvolvimento e o uso da inteligência artificial",
+    "published": "2026-12-18T09:15:53+00:00",
+    "themes": [
+      "Mercado Financeiro"
+    ],
+    "summary": "Deputados analisam projeto que estabelece regras para o desenvolvimento e o uso da inteligência artificial",
+    "relevance": 5
+  },
+  {
+    "source": "Poder360",
+    "title": "Plenário do STF: saiba quais ações estão na pauta desta 6ª feira",
+    "link": "https://www.poder360.com.br/poder-justica/plenario-do-stf-saiba-quais-acoes-estao-na-pauta-desta-6a-feira-9/",
+    "description": "Supremo realiza sessão extraordinária de encerramento dos trabalhos de 2026; plenário virtual analisa ação sobre propaganda eleitoral",
+    "published": "2026-12-18T09:15:26+00:00",
+    "themes": [
+      "Politica",
+      "Mercado Financeiro"
+    ],
+    "summary": "Supremo realiza sessão extraordinária de encerramento dos trabalhos de 2026; plenário virtual analisa ação sobre propaganda eleitoral",
+    "relevance": 5
+  },
+  {
+    "source": "InfoMoney",
+    "title": "Futuros de Nova York caem após projeção da Micron decepcionar investidores",
+    "link": "https://www.infomoney.com.br/mercados/futuros-de-nova-york-caem-apos-projecao-da-micron-decepcionar-investidores/",
+    "description": "As ações da Micron recuaram mais de 7% nas negociações após o pregão regular\nThe post Futuros de Nova York caem após projeção da Micron decepcionar investidores appeared first on InfoMoney.",
+    "published": "2026-12-18T09:09:04+00:00",
+    "themes": [
+      "Mercado Financeiro"
+    ],
+    "summary": "As ações da Micron recuaram mais de 7% nas negociações após o pregão regular\nThe post Futuros de Nova York caem após projeção da Micron decepcionar investidores appeared first on InfoMoney.",
+    "relevance": 5
+  },
+  {
+    "source": "Poder360",
+    "title": "Saiba quais indicadores saem nesta 6ª feira",
+    "link": "https://www.poder360.com.br/poder-economia/saiba-quais-indicadores-saem-nesta-6a-feira-3/",
+    "description": "Banco Central divulga dados do setor externo brasileiro; Japão, Reino Unido, Rússia, Canadá e Argentina também publicam indicadores",
+    "published": "2026-12-18T09:00:36+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "Banco Central divulga dados do setor externo brasileiro; Japão, Reino Unido, Rússia, Canadá e Argentina também publicam indicadores",
+    "relevance": 5
+  },
+  {
+    "source": "Poder360",
+    "title": "STF é desaprovado por 58% e aprovado por 28%, diz PoderData",
+    "link": "https://www.poder360.com.br/poderdata/stf-e-desaprovado-por-58-e-aprovado-por-28-diz-poderdata/",
+    "description": "Trabalho do Supremo é desaprovado por 87% dos eleitores de Flávio Bolsonaro e aprovado por 54% dos que votaram em Lula",
+    "published": "2026-12-18T09:00:24+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "Trabalho do Supremo é desaprovado por 87% dos eleitores de Flávio Bolsonaro e aprovado por 54% dos que votaram em Lula",
+    "relevance": 5
+  },
+  {
+    "source": "Valor Econômico",
+    "title": "Falta de currículos qualificados afetou contratações em 2026",
+    "link": "https://valor.globo.com/carreira/noticia/2026/12/18/falta-de-curriculos-qualificados-afetou-contratacoes-em-2026.ghtml",
+    "description": "Em 2026, o ritmo de admissões de funcionários nas empresas foi influenciado pela dificuldade de encontrar currículos qualificados, apontada por 50% dos empregadores, seguida pela incerteza no cenário econômico (27,8%), restrições orçamentárias e redução de custos (19,1%). Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+    "published": "2026-12-18T09:00:01+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "Em 2026, o ritmo de admissões de funcionários nas empresas foi influenciado pela dificuldade de encontrar currículos qualificados, apontada por 50% dos empregadores, seguida pela incerteza no cenário econômico (27,8%), restrições orçamentárias e redução de custos (19,1%). Matéria",
+    "relevance": 5
+  },
+  {
+    "source": "Valor Econômico",
+    "title": "As novas dimensões da insegurança digital",
+    "link": "https://valor.globo.com/inovacao/coluna/as-novas-dimensoes-da-inseguranca-digital.ghtml",
+    "description": "A invasão da plataforma de computação em nuvem que abriga sistemas logísticos e militares da Força Aérea dos Estados Unidos, revelada no final de novembro, mostrou que nem mesmo as instituições mais poderosas do planeta estão imunes às ameaças da era digital.\nAs fragilidades de uma sociedade cada vez mais dependente da tecnologia já vinham sendo expostas por uma série de episódios. Só na Europa e apenas no mês de novembro, ataques atingiram o órgão responsável pela administração de aposentadorias e benefícios sociais no Reino Unido, unidades do serviço nacional de sangue da França e a Equinor, uma das maiores fornecedoras de gás natural do continente. Antes disso, haviam ganhado ampla repercussão as ofensivas contra sistemas de refrigeração que provocaram o descarte de grandes quantidades de alimentos em supermercados europeus.\nNo Brasil, a incidência desses ataques tem sido particularmente elevada. Entre os alvos recentes estão o Porto de Santos, o Tesouro Nacional e a Caixa Vida e Previdência, que teve expostos dados de 7,6 milhões de clientes ativos. Cálculos baseados nos levantamentos mensais da Check Point Research mostram que, entre julho e outubro de 2026, as organizações monitoradas no País registraram, em média, cerca de 4,1 mil tentativas de ataque por semana, número 41% superior ao do mesmo período de 2025 e 62% acima da média mundial.\nO que estaria por trás dessa crescente vulnerabilidade?\nEm parte, a explicação está no aumento da conectividade. A possibilidade de monitorar e operar equipamentos à distância eleva a eficiência e reduz custos, mas também amplia as vias de acesso para invasores, sobretudo quando os dispositivos estão desatualizados ou as conexões remotas são mal protegidas. As consequências podem ir muito além dos prejuízos às organizações diretamente atingidas. Em setores como energia, saúde, telecomunicações e defesa, o comprometimento de sistemas essenciais pode desencadear efeitos em cadeia, afetando a segurança nacional e o cotidiano das pessoas.\nDois fatores podem agravar esse quadro, como já apontava o relatório Global Cybersecurity Outlook 2026, divulgado em janeiro pelo Fórum Econômico Mundial, fruto de uma pesquisa que reuniu 804 participantes de 92 países, entre executivos, acadêmicos e representantes do setor público e da sociedade civil.\nO primeiro deles é o acirramento das tensões internacionais. Segundo o levantamento, a geopolítica era o que mais pesava na definição das estratégias de redução de riscos cibernéticos. Das organizações pesquisadas, 64% levavam em conta a possibilidade de sofrer ataques motivados por interesses de outros países. Grupos vinculados a governos estrangeiros podem explorar falhas de segurança para espionar, sabotar ou desestabilizar nações rivais. Essas operações podem integrar estratégias de guerra híbrida, que combinam diferentes instrumentos para enfraquecer adversários sem necessariamente recorrer ao confronto militar direto. O governo francês, por exemplo, atribuiu os ataques contra sistemas de refrigeração de estabelecimentos comerciais do país à Guarda Revolucionária iraniana.\nEsse risco ultrapassa a esfera governamental. Empresas alheias a disputas internacionais podem ser visadas pela importância que têm para a economia ou o abastecimento da população. Nesse contexto, ganha relevância a “soberania cibernética”, que passa também pela capacidade dos Estados de proteger sistemas essenciais contra interferências externas e preservar seu funcionamento diante de ataques – tarefa que é dificultada pelo caráter transnacional das infraestruturas digitais e pela dependência de fornecedores estrangeiros, circunstâncias que podem limitar a autonomia dos países na prevenção de incidentes e na recuperação dos sistemas atingidos.\nO segundo fator é a expansão da IA, apontada por 94% dos entrevistados pelo Fórum Econômico Mundial como a principal força de transformação da cibersegurança em 2026.\nPor um lado, essa tecnologia fortalece os mecanismos de defesa, aprimorando a detecção de ameaças e acelerando a resposta a incidentes. Entre as organizações pesquisadas, 77% já recorriam à IA para fins de cibersegurança. Por outro lado, os invasores também dela se beneficiam. Ao facilitar o desenvolvimento de programas maliciosos e a elaboração de mensagens fraudulentas cada vez mais convincentes, a IA generativa reduz as barreiras técnicas e financeiras à prática de crimes digitais. Segundo estudo divulgado pela IBM em julho, um quarto das violações deliberadas de dados examinadas envolveu o uso de IA, proporção 56% superior à registrada no ano anterior.\nA disseminação dos agentes autônomos de IA amplia ainda mais a capacidade ofensiva dos atacantes, permitindo automatizar etapas das operações e multiplicar as tentativas de invasão. Em novembro, pesquisadores do Google e da Mandiant documentaram, pela primeira vez, ataques em que esses agentes exploraram falhas de segurança sem intervenção humana. No mesmo mês, autoridades suíças confirmaram cinco ataques envolvendo agentes de IA contra empresas e operadores de infraestruturas críticas. A possibilidade de realizar ofensivas mais rápidas, a custos menores e em maior escala reduz o tempo disponível para que as organizações identifiquem e corrijam pontos fracos em seus sistemas.\nO avanço das ameaças exige combinar novas tecnologias de defesa com práticas básicas de segurança, como a atualização de softwares e a adoção de planos de contingência. Torna necessária também uma maior cooperação entre empresas e governos, inclusive em âmbito internacional. Em um mundo interconectado, no qual falhas localizadas podem ter repercussões globais, a segurança digital deve ser uma responsabilidade compartilhada.\n*Eduardo Felipe Matias é duas vezes ganhador do Prêmio Jabuti e sócio da área empresarial de Elias, Matias Advogados",
+    "published": "2026-12-18T09:00:00+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "A invasão da plataforma de computação em nuvem que abriga sistemas logísticos e militares da Força Aérea dos Estados Unidos, revelada no final de novembro, mostrou que nem mesmo as instituições mais poderosas do planeta estão imunes às ameaças da era digital.\nAs fragilidades de u",
+    "relevance": 5
+  },
+  {
+    "source": "Money Times",
+    "title": "Tempo real: Ibovespa encerra a semana com decisão de juros do Japão em foco",
+    "link": "https://www.moneytimes.com.br/tempo-real-ibovespa-18-12-26-lils/",
+    "description": "Resumo: O Ibovespa (IBOV) fica à mercê do exterior, com os investidores reagindo à decisão sobre juros no Japão. Destaques: Confira os principais temas do Ibovespa e dos mercados em tempo real:",
+    "published": "2026-12-18T09:00:00+00:00",
+    "themes": [
+      "Economia",
+      "Mercado Financeiro"
+    ],
+    "summary": "Resumo: O Ibovespa (IBOV) fica à mercê do exterior, com os investidores reagindo à decisão sobre juros no Japão. Destaques: Confira os principais temas do Ibovespa e dos mercados em tempo real:",
+    "relevance": 5
+  },
+  {
+    "source": "Folha",
+    "title": "Fechamento de 300 lojas da Casas Bahia coloca R$ 7,5 bi em vendas em disputa, diz XP",
+    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/fechamento-de-300-lojas-da-casas-bahia-coloca-r-75-bi-em-vendas-em-disputa-diz-xp.shtml",
+    "description": "O fechamento de mais de 300 lojas da Casas Bahia este ano coloca cerca de R$ 7,5 bilhões em valor bruto de vendas (GMV, na sigla em inglês) em disputa para as demais varejistas no país.\nLeia mais (12/18/2026 - 06h00)",
+    "published": "2026-12-18T09:00:00+00:00",
+    "themes": [
+      "XP"
+    ],
+    "summary": "O fechamento de mais de 300 lojas da Casas Bahia este ano coloca cerca de R$ 7,5 bilhões em valor bruto de vendas (GMV, na sigla em inglês) em disputa para as demais varejistas no país.\nLeia mais (12/18/2026 - 06h00)",
+    "relevance": 5
+  },
+  {
+    "source": "O Globo",
+    "title": "Lula joga com o tempo na negociação com o Republicanos",
+    "link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/lula-joga-com-o-tempo-na-negociacao-com-o-republicanos.ghtml",
+    "description": "Lula vai fechar a semana sem desatar o nó da escolha do ministro de Portos e Aeroportos. \nJá se reuniu na semana passada com Marcos Pereira. Não chegaram a um acordo sobre nomes. Ficaram de conversar novamente. A semana acabou, o novo encontro não aconteceu. E a negociação está parada.\nÉ o jeito Lula de negociar. Ele joga com o tempo.\nNeste sentido, nada de novo. Nada que o presidente do Republicanos não saiba como funciona essa engrenagem.",
+    "published": "2026-12-18T08:53:00+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "Lula vai fechar a semana sem desatar o nó da escolha do ministro de Portos e Aeroportos. \nJá se reuniu na semana passada com Marcos Pereira. Não chegaram a um acordo sobre nomes. Ficaram de conversar novamente. A semana acabou, o novo encontro não aconteceu. E a negociação está p",
+    "relevance": 5
+  },
+  {
+    "source": "Money Times",
     "title": "OMC estabelece painel para examinar sobretaxas impostas pelos EUA a produtos brasileiros",
     "link": "https://www.moneytimes.com.br/omc-estabelece-painel-para-examinar-sobretaxas-impostas-pelos-eua-a-produtos-brasileiros-fets/",
     "description": "O Órgão de Solução de Controvérsias da Organização Mundial do Comércio (OMC) estabeleceu, a pedido do Brasil, painel para examinar sobretaxas impostas pelos Estados Unidos (EUA) a produtos brasileiros, segundo comunicado divulgado pelo Ministério das Relações Exteriores nesta quinta-feira (17). O estabelecimento se deu com base em duas investigações ao amparo da Seção 301 da [&#8230;]",
@@ -440,6 +586,18 @@
       "Economia"
     ],
     "summary": "Fiscal compromete 2027\nA herança fiscal deixada pelo governo Lula - marcada pela falta de equilíbrio nas contas públicas e por um avanço de mais de 12% na dívida pública nesta gestão, que alcançou R$ 11,3 trilhões em outubro - tende a cobrar seu preço no crescimento econômico de ",
+    "relevance": 5
+  },
+  {
+    "source": "Valor Econômico",
+    "title": "Filiação de Erika Hilton e Boulos no PT abre disputa na esquerda sobre 2028 em SP",
+    "link": "https://valor.globo.com/politica/noticia/2026/12/18/filiacao-de-erika-hilton-e-boulos-no-pt-abre-disputa-na-esquerda-sobre-2028-em-sp.ghtml",
+    "description": "Lula reúne-se com Erika Hilton para acertar filiação da deputada ao PT\nRicardo Stuckert/Presidência\nA filiação do ministro Guilherme Boulos (Secretaria-Geral da Presidência) e da deputada federal Erika Hilton (SP) no PT, nesta sexta-feira (18), pelas mãos do presidente Luiz Inácio Lula da Silva, abre a disputa na esquerda sobre a eleição para a Prefeitura de São Paulo em 2028.\nRecém-saídos do Psol, Erika e Boulos terão influência sobre a escolha do candidato petista que disputará a próxima eleição municipal paulistana e já são cotados como pré-candidatos, mas deverão enfrentar resistência de parte do PT.  \nA entrada dos dois ex-integrantes do Psol no PT será feita em um grande no Sindicato dos Metalúrgicos do ABC, em São Bernardo do Campo, com a presença de Lula, da ex-presidente Dilma Rousseff e do presidente nacional do PT, Edinho Silva. A escolha do local, berço político do presidente, indica o simbolismo e o peso que o presidente pretende dar à chegada dos novos filiados. O PT receberá deputados federais, estaduais e vereadores que estavam no Psol.\nErika tornou-se a mulher mais bem votada da história da Câmara nestas eleições e foi reeleita com 1,59 milhão de votos — 618,3 mil  na capital paulista. Em 2020, foi primeira mulher trans eleita para a Câmara Municipal de São Paulo, com a maior votação para a Casa, depois de atuar como co-parlamentar na Assembleia Legislativa paulista pela Bancada Ativista.\nA parlamentar tem falado sobre sua pretensão de concorrer à Prefeitura de São Paulo em 2028 e, apesar de o Psol ter oferecido espaço e apoio para disputar a próxima eleição municipal, Erika decidiu mudar para o PT, sigla com maior estrutura, recursos e tempo de televisão. A deputada negociou com Lula na quinta-feira (17), em reunião em Brasília,  os termos de sua filiação, com o espaço que deverá ter no PT, em São Paulo e a eventual candidatura à prefeitura.\n“A chegada ao partido é para fortalecer as bases, para fazer a disputa da sociedade e fortalecer o governo Lula 4”, afirmou Erika ao Valor.  “Não abordei a questão da candidatura em 2028 porque achei que poderia ser um pouco precoce, meio prematuro levar esse tema para aquele momento. Claro que nós temos os nossos próprios interesses pessoais, particulares, mas eu não queria que parecesse que isso estava condicionado [à filiação ao PT], disse a parlamentar. “É um processo que vai sendo construído ao longo do tempo.”\nBoulos foi o deputado mais bem votado de São Paulo em 2022 e foi para o segundo turno nas duas disputas à prefeitura paulistana que concorreu, em 2020 e 2024. O ministro decidiu não concorrer a um novo mandato para continuar no ministério, e atuou no núcleo duro da campanha à reeleição de Lula. O ex-coordenador do MTST defendeu uma federação do Psol com o PT, mas seu grupo político foi derrotado no partido em março. Depois das eleições, articulou a saída de seu grupo político na legenda, chamado de “Revolução Solidária” do Psol.\nLideranças petistas avaliam que Boulos ganhou ainda mais a confiança do presidente nas eleições e poderá ter seu apoio, se quiser concorrer novamente à prefeitura. O ministro é cotado também para a sucessão presidencial, em 2030.  \nO PT de São Paulo, no entanto, já trabalha com outros nomes para 2028, como o ministro da Saúde, Alexandre Padilha, que foi confirmado para o governo Lula 4 na quinta-feira. Petistas que defendem a renovação das lideranças do partido citam a vereadora e deputada federal eleita Luna Zarattini, que integrou a campanha de reeleição de Lula e atuou no diálogo com os jovens. Dirigentes, no entanto, não descartam eventual candidatura do ex-prefeito e ex-ministro Fernando Haddad, mas essa possibilidade é vista com mais resistência tanto pelo ex-ministro como por lideranças petistas.\nA articulação de uma candidatura própria do PT em 2028 abre uma disputa também com outros partidos do campo da centro-esquerda. O PSB, que conseguiu se federar ao PDT, trabalha, neste momento, com a pré-candidatura da deputada  Tabata Amaral, dirigente nacional do partido. A deputada concorreu na eleição municipal passada e ficou em quarto lugar.\nOutro nome cotado no PSB é o da ex-ministra Simone Tebet. Lula articulou a troca partidária de Tebet do MDB para o PSB e a mudança do domicílio eleitoral do Mato Grosso do Sul para São Paulo, para que a ex-ministra do Planejamento concorresse ao Senado na chapa liderada por Fernando Haddad nestas eleições. Tebet não conseguiu se eleger e já disse a aliados que não voltará para o primeiro escalão do governo. \nA centro-esquerda tenta se articular desde já para a sucessão do prefeito Ricardo Nunes (MDB). Em seu segundo mandato, o prefeito tem dado indicações de que poderá escolher o secretário Fabrício Cobra (Subprefeituras) ou o ex-secretário Sidney Cruz, eleito deputado federal pelo MDB. \nO vice-prefeito Mello Araújo (PL), crítico de Nunes e indicado pelo ex-presidente Jair Bolsonaro (PL) para o cargo, também é cotado para a disputa. Outro nome ventilado pelo PL é o do vereador e deputado federal eleito Lucas Pavanato. Nomeado como secretário de Justiça do governador Tarcísio de Freitas, Ricardo Salles (Novo) também é citado por lideranças da direita como pré-candidato em 2028.",
+    "published": "2026-12-18T08:00:00+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "Lula reúne-se com Erika Hilton para acertar filiação da deputada ao PT\nRicardo Stuckert/Presidência\nA filiação do ministro Guilherme Boulos (Secretaria-Geral da Presidência) e da deputada federal Erika Hilton (SP) no PT, nesta sexta-feira (18), pelas mãos do presidente Luiz Ináci",
     "relevance": 5
   },
   {
@@ -3266,7 +3424,13 @@
       "Mercado Financeiro"
     ],
     "summary": "Enquanto muitas empresas recorrem a empréstimos emergenciais de curto prazo, pagando juros elevados que corroem a margem operacional, uma parcela mais estruturada do mercado consegue captar recursos subsidiados e de fomento com condições muito mais favoráveis.\nA diferença entre p",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Valor Econômico",
+        "link": "https://valor.globo.com/inovacao/coluna/o-que-eu-precisei-desapegar-para-continuar-crescendo.ghtml"
+      }
+    ]
   },
   {
     "source": "Valor Econômico",
@@ -3903,209 +4067,6 @@
       {
         "source": "Money Times",
         "link": "https://www.moneytimes.com.br/moraes-inicia-revisao-de-penas-de-condenados-pelo-8-de-janeiro-lmrs/"
-      }
-    ]
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "Indicações para o BC serão ‘nomes técnicos’, mas ficarão para 2027, diz Durigan",
-    "link": "https://valor.globo.com/financas/noticia/2026/12/17/indicacoes-para-o-bc-serao-nomes-tecnicos-mas-ficarao-para-2027-diz-durigan.ghtml",
-    "description": "O governo deve indicar nomes \"técnicos\" para as duas diretorias vagas do Banco Central, mas os nomes não devem seguir este ano para o Senado, disse há pouco o ministro da Fazenda, Dario Durigan, durante café da manhã com a imprensa. \n\nEle comentou ter defendido o envio dos nomes na atual composição na casa legislativa, com perfil mais favorável ao governo. Porém, isso não será possível por causa da quantidade de assuntos sobre a mesa do presidente Luiz Inácio Lula da Silva.  \n\nDurigan avaliou que o governo não deverá ter dificuldade em aprovar os nomes no ano que vem, ainda que a oposição seja mais forte no Senado. \"É um tema que o ministro Trabuco, com sua habilidade, vai tratar na CAE [Comissão de Assuntos Econômicos]\", comentou. Os nomes que estão sobre a mesa são técnicos, acrescentou. \n\nO ministro se disse incomodado pelas lacunas nas diretorias de agências reguladoras, não só o Banco Central, mas também Comissão de Valores Econômicos e Cade, entre outros.",
-    "published": "2026-12-17T15:37:50+00:00",
-    "themes": [
-      "Economia",
-      "Politica"
-    ],
-    "summary": "O governo deve indicar nomes \"técnicos\" para as duas diretorias vagas do Banco Central, mas os nomes não devem seguir este ano para o Senado, disse há pouco o ministro da Fazenda, Dario Durigan, durante café da manhã com a imprensa. \n\nEle comentou ter defendido o envio dos nomes ",
-    "relevance": 5
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "GTA VI domina rankings de consoles em novembro e lidera lançamentos do ano em receita",
-    "link": "https://valor.globo.com/empresas/noticia/2026/12/17/gta-vi-domina-rankings-de-consoles-em-novembro-e-lidera-lancamentos-do-ano-em-receita.ghtml",
-    "description": "O lançamento de “Grand Theft Auto VI” dominou o mercado de consoles no mês de novembro e levou o título direto ao primeiro lugar nos rankings de usuários ativos mensais e de receita, além de colocá-lo na liderança entre os lançamentos do ano em faturamento no acumulado de 2026 até agora.\n\nDe acordo com relatório da consultoria holandesa Newzoo divugado hoje, a estreia do jogo não trouxe surpresas ao assumir o topo das tabelas de consoles, embora os analistas não detalhem os dados apresentados e também nem mostrem os números absolutos de receita ou jogadores.\n\nNos consoles, com base no rastreamento de 37 grandes mercados de jogos em seis regiões para usuários e nos seis principais mercados ocidentais (EUA, Reino Unido, França, Itália, Alemanha e Espanha) para receita, a chegada de GTA VI empurrou todos os demais títulos do Top 10 uma posição para baixo.\n\nCom isso, “Fortnite” ficou em segundo lugar, “Roblox” em terceiro, “Call of Duty HQ” em quarto e “Grand Theft Auto V” em quinto, seguidos por “Minecraft” (6º), “Rocket League” (7º), “EA Sports FC 27” (8º), “EA Sports FC 26” (9º) e “Tom Clancy’s Rainbow Six Siege” (10º).\n\nNa receita de consoles em novembro, o novo “GTA” estreou diretamente na primeira posição, à frente de “EA Sports FC 27” e “Fortnite”, enquanto “The Legend of Zelda: Ocarina of Time” entrou direto em quarto lugar após seu lançamento em 5 de novembro como exclusivo do Switch 2.\n\nJá nos PCs, onde “GTA VI” ainda não tem data de lançamento prevista, “Fortnite” assumiu a liderança tanto em usuários quanto em receita no mês de novembro, impulsionado pela mini-temporada de “Treasure Hunters” e pela colaboração com “One Piece”, segundo a consultoria.\n\n“Grand Theft Auto VI” foi lançado pela Rockstar Games, estúdio inglês controlado pela Take-Two Interactive, em 19 de novembro, após sucessivos adiamentos e forte expectativa do mercado, encerrando um hiato de mais de uma década desde “Grand Theft Auto V”.\n\nO jogo chegou sem edição oficial anunciada para PC no lançamento e impulsionou as ações e projeções financeiras da Take-Two para o ano fiscal de 2027, em meio a estimativas de mercado e relatos de vendas e engajamento recordes logo nas primeiras semanas.\n\nGTA VI\nDivulgação",
-    "published": "2026-12-17T15:36:45+00:00",
-    "themes": [
-      "Economia",
-      "Mercado Financeiro"
-    ],
-    "summary": "O lançamento de “Grand Theft Auto VI” dominou o mercado de consoles no mês de novembro e levou o título direto ao primeiro lugar nos rankings de usuários ativos mensais e de receita, além de colocá-lo na liderança entre os lançamentos do ano em faturamento no acumulado de 2026 at",
-    "relevance": 5
-  },
-  {
-    "source": "Poder360",
-    "title": "Durigan diz que governo demorou a cortar gastos",
-    "link": "https://www.poder360.com.br/poder-economia/durigan-diz-que-governo-demorou-a-cortar-gastos/",
-    "description": "Ministro da Fazenda cita discussão sobre a Previdência entre as medidas estruturais que não conseguiu implementar",
-    "published": "2026-12-17T15:35:19+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "Ministro da Fazenda cita discussão sobre a Previdência entre as medidas estruturais que não conseguiu implementar",
-    "relevance": 5
-  },
-  {
-    "source": "InfoMoney",
-    "title": "Magalu (MGLU3): XP prevê lucro maior nos próximos anos, mas mantém avaliação neutra",
-    "link": "https://www.infomoney.com.br/mercados/magalu-mglu3-xp-preve-lucro-maior-nos-proximos-anos-mas-mantem-avaliacao-neutra/",
-    "description": "Cenário macroeconômico ainda representa um obstáculo, com crescimento econômico próximo da estagnação em 2027, juros elevados e consumidores pressionados pelo endividamento\nThe post Magalu (MGLU3): XP prevê lucro maior nos próximos anos, mas mantém avaliação neutra appeared first on InfoMoney.",
-    "published": "2026-12-17T15:34:19+00:00",
-    "themes": [
-      "Economia",
-      "XP"
-    ],
-    "summary": "Cenário macroeconômico ainda representa um obstáculo, com crescimento econômico próximo da estagnação em 2027, juros elevados e consumidores pressionados pelo endividamento\nThe post Magalu (MGLU3): XP prevê lucro maior nos próximos anos, mas mantém avaliação neutra appeared first",
-    "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "Ministro da Fazenda diz que projeto de aumento do teto do Simples pode causar perda de arrecadação até R$ 100 bi por ano",
-    "link": "https://oglobo.globo.com/economia/noticia/2026/12/17/ministro-da-fazenda-diz-que-projeto-de-aumento-do-teto-do-simples-pode-causar-perda-de-arrecadacao-ate-r-100-bi-por-ano.ghtml",
-    "description": "O ministro da Fazenda, Dario Durigan, afirmou nesta quinta-feira que o projeto de lei que eleva o teto de faturamento do Simples Nacional, em tramitação no Congresso, pode provocar uma perda de arrecadação de até R$ 100 bilhões por ano para a União, estados e municípios.\nDurigan disse que o projeto é inconstitucional caso seja aprovado sem uma fonte de compensação para a perda de arrecadação. O governo tenta barrar a votação do texto nesta quinta-feira. Apesar da resistência, líderes partidários decidiram, em reunião nesta quarta-feira, que a proposta deve ser votada ainda nesta semana.\nO relator do projeto, deputado Jorge Goetten (Republicanos-SC), deve propor um aumento do limite de faturamento anual para adesão ao regime tributário simplificado dos atuais R$ 4,8 milhões para R$ 7 milhões, com uma transição de três anos.\nEm café com jornalistas no Ministério da Fazenda nesta quinta-feira, Durigan explicou que a estimativa de R$ 100 bilhões considera o impacto ao fim do período de transição, sem levar em conta eventuais medidas de compensação.\n— A gente tem discutido várias compensações, então o número tem variado. Mas, no fim do processo, com o teto aumentado, chegaria a até R$ 100 bilhões de impacto, incluindo estados e municípios — afirmou.\nO ministro disse que seguirá ao longo do dia nas negociações com os parlamentares para tentar evitar a votação da proposta.\n— O país não consegue assimilar um impacto desse tamanho e nem deveria (...) Eu sou contra a votação do projeto do Simples e vou seguir hoje, durante o dia, pedindo para que se olhe isso com muito cuidado — afirmou.\nDurigan citou a emenda constitucional do ajuste fiscal, promulgada pelo Congresso na última sexta-feira, que prevê a nulidade de medidas que impliquem renúncia de receita sem a devida compensação. O ministro sinalizou que o governo poderá recorrer ao Supremo Tribunal Federal (STF) contra propostas aprovadas nessas condições.\n— O projeto do Simples é inconstitucional, caso aprovado sem compensação, sem estudo de impacto. Nós vamos certamente proteger o Tesouro — disse.\nSuper-ricos no Simples\nCriado para facilitar o pagamento de tributos por micro e pequenas empresas, o Simples Nacional reúne impostos federais, estaduais e municipais em uma única guia de recolhimento, com alíquotas que variam de acordo com o faturamento e a atividade econômica.\nDurigan afirmou que a ampliação do regime pode beneficiar contribuintes de alta renda que utilizam o modelo para reduzir o pagamento de impostos.\n— No Simples Nacional tem muito abuso. Tem muito super-rico que abre empresa do Simples para pagar menos tributo. Então, nós também não queremos isso — afirmou.\nO ministro argumentou ainda que o aumento do teto pode desestimular o crescimento das empresas, que teriam um incentivo para limitar o faturamento e evitar a migração para regimes com uma carga tributária maior.\n— Simplesmente aumentar o teto do Simples é você dizer, inclusive para quem não quer fazer o correto, que ele tem um incentivo para ficar com a empresa naquele tamanho, independentemente da lógica econômica, do ganho de eficiência que ele pode ter — disse.",
-    "published": "2026-12-17T15:29:35+00:00",
-    "themes": [
-      "Economia",
-      "Politica"
-    ],
-    "summary": "O ministro da Fazenda, Dario Durigan, afirmou nesta quinta-feira que o projeto de lei que eleva o teto de faturamento do Simples Nacional, em tramitação no Congresso, pode provocar uma perda de arrecadação de até R$ 100 bilhões por ano para a União, estados e municípios.\nDurigan ",
-    "relevance": 5
-  },
-  {
-    "source": "Poder360",
-    "title": "Banco Central Europeu eleva juros da zona do euro para 2,75%",
-    "link": "https://www.poder360.com.br/poder-internacional/banco-central-europeu-eleva-juros-da-zona-do-euro-para-275/",
-    "description": "Autoridade monetária aumenta taxa em 0,25 ponto percentual e revisa para cima as projeções de inflação para 2027",
-    "published": "2026-12-17T15:28:53+00:00",
-    "themes": [
-      "Economia"
-    ],
-    "summary": "Autoridade monetária aumenta taxa em 0,25 ponto percentual e revisa para cima as projeções de inflação para 2027",
-    "relevance": 5
-  },
-  {
-    "source": "G1 - Política",
-    "title": "STF tem 6 votos para aprovar proposta que barra votação de 'pautas-bomba' pelo Congresso",
-    "link": "https://g1.globo.com/politica/noticia/2026/12/17/stf-tem-maioria-para-aprovar-proposta-que-barra-votacao-de-pautas-bomba-pelo-congresso.ghtml",
-    "description": "Sessão do STF realizada em 10/12/2026\nLuiz Silveira/STF\nO Supremo Tribunal Federal (STF) já tem seis votos votos para aprovar uma súmula vinculante com objetivo de combater as chamadas \"pautas-bomba\" no Congresso. A maioria da Corte votou nesse sentido, mas para a orientação passar a valer são necessários oito votos.\nOs ministros votaram para fixar que a Corte tem entendimento consolidado de que são inconstitucionais leis ou atos normativos que criem ou alterem despesas obrigatórias, ou ainda que impliquem renúncia de receitas, sem que sejam acompanhadas da estimativa de impacto orçamentário e financeiro, e ainda de medidas compensatórias durante a aprovação da proposta — essas são as chamadas \"pautas-bomba\". \n🔎Uma súmula vinculante funciona como uma regra para uniformizar e formalizar o entendimento do STF sobre determinado tema na Justiça, servindo de base para decisões futuras em todas as instâncias do Poder Judiciário.\nO caso está sendo julgado no plenário virtual da Corte, em que os ministros podem depositar suas manifestações eletronicamente, até sexta-feira (18).  A proposta foi apresentada pelo ministro Gilmar Mendes. \nAgora no g1\nO relator da proposta é o presidente do STF, ministro Edson Fachin, que destacou que o legislador precisa compatibilizar as escolhas políticas com a sustentabilidade orçamentária.\n“A jurisprudência do Tribunal, portanto, alcançou elevado grau de uniformidade. Consolidou‐se não apenas o entendimento de que o art. 113 do ADCT possui incidência sobre todos os entes federativos, mas também o entendimento de que sua inobservância configura vício formal de constitucionalidade apto a comprometer a validade do ato normativo editado sem a correspondente estimativa de impacto orçamentário e financeiro”.\nAlém de Fachin e Gilmar, votaram a favor da proposta: Flávio Dino, Cármen Lúcia, Cristiano Zanim e Dias Toffoli. Faltam quatro votos. \nCom a aprovação, o entendimento da Corte precisa ser seguido por outras instâncias da Justiça e deve ser observado pela administração pública.",
-    "published": "2026-12-17T15:27:49+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "Sessão do STF realizada em 10/12/2026\nLuiz Silveira/STF\nO Supremo Tribunal Federal (STF) já tem seis votos votos para aprovar uma súmula vinculante com objetivo de combater as chamadas \"pautas-bomba\" no Congresso. A maioria da Corte votou nesse sentido, mas para a orientação pass",
-    "relevance": 5,
-    "related": [
-      {
-        "source": "O Globo",
-        "link": "https://oglobo.globo.com/economia/noticia/2026/12/17/stf-forma-maioria-por-proposta-que-veta-pautas-bombas-no-congresso.ghtml"
-      },
-      {
-        "source": "Valor Econômico",
-        "link": "https://valor.globo.com/politica/noticia/2026/12/17/stf-tem-6-a-0-para-aprovar-proposta-contra-pautas-bomba.ghtml"
-      }
-    ]
-  },
-  {
-    "source": "O Globo",
-    "title": "Governo propõe separar dívidas do BRB e usar Fundo Constitucional do DF como garantia para socorro financeiro",
-    "link": "https://oglobo.globo.com/economia/noticia/2026/12/17/governo-propoe-separar-dividas-do-brb-e-usar-fundo-constitucional-do-df-como-garantia-para-socorro-financeiro.ghtml",
-    "description": "O governo do presidente Luiz Inácio Lula da Silva deve apresentar nesta quinta-feira ao Supremo Tribunal Federal (STF) uma proposta de acordo para viabilizar a recuperação do Banco de Brasília (BRB). Segundo o ministro da Fazenda, Dario Durigan, a alternativa será uma segregação patrimonial dos passivos do banco estatal, com uso do Fundo Constitucional do Distrito Federal (FCDF) como garantia. Na prática, parte das obrigações sairia do balanço do BRB e passaria a ser responsabilidade do governo distrital.\nA proposta será levada a uma reunião com o ministro Luiz Fux, relator do processo sobre o BRB no STF, com a participação da governadora do Distrito Federal, Celina Leão (PP), do futuro ministro da Fazenda, Luiz Carlos Trabuco, e do presidente do Banco Central (BC), Gabriel Galípolo.\nEm café com jornalistas no Ministério da Fazenda, Durigan afirmou que o governo do Distrito Federal (GDF) ficará responsável por parte dos passivos do BRB relacionados às operações com o Banco Master. Pela proposta, o banco continua sob controle do governo distrital.\n— Parte dos passivos que hoje drenam a capacidade do BRB de seguir como banco viável seria segregada, e o GDF vai cuidar desse passivo. Parte do passivo ligado ao Master, que há uma necessidade de recuperação, seria segregada, e o BRB continuaria na mão do GDF como banco estatal — afirmou Durigan.\nSegundo o ministro, a operação deve transferir a obrigação de devolver cerca de R$ 24 bilhões em depósitos judiciais, valores de processos que ficam sob a guarda do banco até a decisão da Justiça, para uma estrutura ainda em definição. Uma das possibilidades é a criação de um fundo ou de uma empresa pública para administrar esses compromissos. A decisão caberá ao governo distrital.\nAlém do FCDF, Durigan afirmou que poderão ser usados recursos do Fundo de Participação dos Estados (FPE) e do Fundo de Participação dos Municípios (FPM) para cobrir as obrigações retiradas do balanço do BRB. A ideia é aproveitar o crescimento natural dos repasses desses fundos ao Distrito Federal nos próximos anos. O ministro afirmou, no entanto, que ainda não está definido como esses recursos serão usados.\n— O GDF vai usar os fundos constitucionais para arcar com isso. Como exatamente? Não sei. A ver. Mas isso precisa sair do BRB, senão o BRB vai morrer — afirmou.\nSegundo Durigan, a devolução dos depósitos judiciais pode se estender por décadas, a depender do andamento dos processos, o que permitiria ao governo distrital usar os recursos dos fundos aos poucos.\n— Não é tudo para o ano que vem, não. Até porque o Fundo Constitucional do DF é em torno de R$ 30 bilhões. Não tem condições de pegar o fundo inteiro e arcar com isso — disse.\nO FCDF é o repasse anual da União que custeia a segurança pública do DF e parte das despesas com saúde e educação. Para 2027, o GDF estima R$ 30,3 bilhões.\nO ministro contou que discutiu com Lula, na quarta-feira, a possibilidade de editar uma medida provisória (MP) para dar segurança jurídica à operação e regulamentar o uso desses recursos depois que o acordo for formalizado no Supremo.\nDurigan afirmou que a Caixa Econômica Federal poderá ajudar a operacionalizar os pagamentos, a partir de informações do Tesouro Nacional sobre a evolução dos repasses ao Distrito Federal.\n— Os detalhes disso não vou avançar, mas sinalizo que esse é o sentido e vamos apresentar isso hoje ao Supremo. De modo que a Caixa pode ajudar nessa operação, sem capitalização da Caixa — afirmou.\nTambém está em discussão a participação do Fundo Garantidor de Créditos (FGC), que poderia abrir uma linha de crédito para manter o BRB funcionando enquanto o acordo é implementado.\n— Se tiver FGC, é para ter linha de liquidez para que o banco sobreviva nesse meio tempo, enquanto essas operações são estruturadas — disse.\nA proposta prevê ainda, segundo o ministro, que eventuais recursos recuperados sejam destinados ao GDF para ajudar a cobrir as obrigações assumidas na operação.\nDurigan atribuiu a responsabilidade pela crise à gestão do ex-governador Ibaneis Rocha (MDB) e à antiga direção do BRB e voltou a descartar a federalização do banco.\n— Quem causou o problema é que tem que lidar com a solução. O ônus do problema não pode ser nacionalizado — afirmou.\nIbaneis tem negado irregularidades e afirma que sempre atuou com base em recomendações técnicas do banco. \nApós reunião com Durigan, a governadora do Distrito Federal, Celina Leão (PP), afirmou que espera que o acordo seja homologado por Fux ainda nesta quinta-feira. Segundo ela, houve consenso entre todas as partes envolvidas na negociação e o BRB continuará 100% público.\n— Não é um acordo em divergência, é um acordo em que há uma convergência de todos os atores. E o que eu posso antecipar é que 100% dos depósitos judiciais estão garantidos, os correntistas sem prejuízo de ninguém, o banco continua público — afirmou.\nSegundo Celina, a Advocacia-Geral da União (AGU) e a Procuradoria-Geral do Distrito Federal ficarão responsáveis por formalizar o pedido de homologação do acordo junto ao Supremo. A governadora evitou antecipar detalhes da negociação antes da manifestação de Fux.\n— Isso estará em poucos minutos na mesa do ministro Fux, que é o relator da ação que nós iniciamos. Para que no dia de hoje ainda a gente tenha uma resposta por parte do Judiciário — disse.\nCarteiras do Master\nA crise do BRB se arrasta desde que o banco comprou carteiras de crédito do Banco Master que, segundo o BC, continham créditos inexistentes. As operações ocorreram em meio às negociações para a compra do banco privado pela estatal, anunciada em março de 2025 e barrada pelo BC em setembro daquele ano. Dois meses depois, o BC liquidou o Master.\nParte das carteiras adquiridas pelo BRB foi substituída por outros ativos após a identificação de irregularidades. A troca, no entanto, não foi suficiente para evitar as perdas, já que parte desses ativos apresentava baixa liquidez ou dificuldades de avaliação.\nEm maio, Fux homologou um acordo para uma operação de crédito de até R$ 6,5 bilhões, com recursos do FGC, para capitalizar o banco, mas a operação não foi concluída. Na semana passada, a Câmara Legislativa do Distrito Federal aprovou uma autorização para a privatização ou a federalização do BRB. Uma das alternativas em discussão era a compra do banco pela Caixa, descartada por Durigan na segunda-feira.\nA gestão dos depósitos judiciais é um ponto-chave na recuperação do BRB, que tem nesses recursos uma de suas principais fontes de financiamento. Em novembro, Fux negou um pedido de prorrogação do contrato da estatal com o Tribunal de Justiça da Bahia (TJBA). A transferência dos recursos para a Caixa, no entanto, foi suspensa por decisão do Conselho Nacional de Justiça (CNJ), que estabeleceu um período de transição de 180 dias.",
-    "published": "2026-12-17T15:26:05+00:00",
-    "themes": [
-      "Economia",
-      "Politica",
-      "XP"
-    ],
-    "summary": "O governo do presidente Luiz Inácio Lula da Silva deve apresentar nesta quinta-feira ao Supremo Tribunal Federal (STF) uma proposta de acordo para viabilizar a recuperação do Banco de Brasília (BRB). Segundo o ministro da Fazenda, Dario Durigan, a alternativa será uma segregação ",
-    "relevance": 5
-  },
-  {
-    "source": "G1 - Política",
-    "title": "Quem é Alexandre Padilha, ministro da Saúde que permanecerá no cargo no próximo mandato",
-    "link": "https://g1.globo.com/politica/noticia/2026/12/17/quem-e-alexandre-padilha-ministro-da-saude-que-permanecera-no-cargo-no-proximo-mandato.ghtml",
-    "description": "O governo Luiz Inácio Lula da Silva (PT) anunciou que o atual ministro da Saúde, Alexandre Padilha, permanece no cargo no próximo mandato, a partir de janeiro de 2027. \nMédico infectologista, Padilha tem 55 anos e é filiado ao PT. Ele assumiu o Ministério da Saúde em março de 2025, no lugar de Nísia Trindade. \nÉ a segunda vez que Padilha comanda a pasta: ele também foi ministro da Saúde durante o governo de Dilma Rousseff (PT), entre 2011 e 2014 (relembre mais abaixo). \nPadilha é casado e pai de quatro filhos. Antes de ingressar na política, trabalhou como médico e pesquisador, com atuação na área de doenças infecciosas e medicina tropical.\nGovernos do PT\nA carreira de Padilha no governo federal começou em 2004, quando assumiu a direção nacional de Saúde Indígena da Fundação Nacional de Saúde (Funasa). Em 2005, passou a integrar a Secretaria de Assuntos Federativos da Presidência da República, onde atuou na articulação entre o governo federal e estados e municípios.\nEm 2009, foi nomeado ministro-chefe da Secretaria de Relações Institucionais do governo Lula, cargo que ocupou até 2010. No ano seguinte, assumiu o Ministério da Saúde no governo de Dilma Rousseff (PT), onde permaneceu até 2014.\nDurante sua primeira gestão à frente da Saúde, foi responsável pelo lançamento do programa Mais Médicos, em 2013, com o objetivo de ampliar a oferta de profissionais em regiões com dificuldade de acesso a serviços de saúde.\nDepois de deixar o governo federal, Padilha atuou na Prefeitura de São Paulo durante a gestão de Fernando Haddad (PT). Foi secretário municipal de Relações Governamentais e, posteriormente, secretário municipal da Saúde, entre 2015 e 2016.\nEm 2018, foi eleito deputado federal por São Paulo. Reeleito em 2022, licenciou-se do mandato para assumir, em janeiro de 2023, o Ministério das Relações Institucionais no terceiro governo Lula. Na função, ficou responsável pela articulação política do Executivo com o Congresso Nacional.\nEm fevereiro de 2025, Lula anunciou Padilha para substituir Nísia Trindade no Ministério da Saúde. Ele tomou posse em 10 de março daquele ano e permanece no cargo.",
-    "published": "2026-12-17T15:25:45+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "O governo Luiz Inácio Lula da Silva (PT) anunciou que o atual ministro da Saúde, Alexandre Padilha, permanece no cargo no próximo mandato, a partir de janeiro de 2027. \nMédico infectologista, Padilha tem 55 anos e é filiado ao PT. Ele assumiu o Ministério da Saúde em março de 202",
-    "relevance": 5
-  },
-  {
-    "source": "Poder360",
-    "title": "Durigan vê impacto de até R$ 100 bi com ampliação do Simples",
-    "link": "https://www.poder360.com.br/poder-economia/durigan-ve-impacto-de-ate-r-100-bi-com-ampliacao-do-simples/",
-    "description": "Ministro é contra aumento do limite de faturamento do regime tributário e defende uma reforma ampla da tributação das empresas",
-    "published": "2026-12-17T15:25:27+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "Ministro é contra aumento do limite de faturamento do regime tributário e defende uma reforma ampla da tributação das empresas",
-    "relevance": 5,
-    "related": [
-      {
-        "source": "G1 - Economia",
-        "link": "https://g1.globo.com/politica/noticia/2026/12/17/teto-simples-nacional-durigan-estima-impacto-de-ate-r-100-bilhoes-com-ampliacao-do-limite-de-faturamento.ghtml"
-      },
-      {
-        "source": "InfoMoney",
-        "link": "https://www.infomoney.com.br/politica/durigan-projeto-que-aumenta-teto-do-simples-pode-ter-impacto-de-r-100-bilhoes-ano/"
-      },
-      {
-        "source": "Valor Econômico",
-        "link": "https://valor.globo.com/brasil/noticia/2026/12/17/durigan-diz-que-impacto-da-ampliacao-do-simples-pode-chegar-a-r-100-bi-a-partir-de-2029.ghtml"
-      },
-      {
-        "source": "Folha",
-        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/ampliacao-do-simples-pode-ter-impacto-de-r-100-bi-a-partir-de-2029-diz-durigan.shtml"
-      }
-    ]
-  },
-  {
-    "source": "Poder360",
-    "title": "União nega federalização do BRB e leva acordo ao STF",
-    "link": "https://www.poder360.com.br/poder-economia/uniao-nega-federalizacao-do-brb-e-leva-acordo-ao-stf/",
-    "description": "Proposta estima segregar R$ 24 bilhões em depósitos judiciais; Caixa e Tesouro darão apoio operacional, sem assumir o passivo",
-    "published": "2026-12-17T15:25:18+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "Proposta estima segregar R$ 24 bilhões em depósitos judiciais; Caixa e Tesouro darão apoio operacional, sem assumir o passivo",
-    "relevance": 5
-  },
-  {
-    "source": "G1 - Política",
-    "title": "Lula confirma Alexandre Padilha como ministro da Saúde no próximo mandato",
-    "link": "https://g1.globo.com/politica/noticia/2026/12/17/lula-confirma-alexandre-padilha-como-ministro-da-saude-no-proximo-mandato.ghtml",
-    "description": "O ministro da Saúde, Alexandre Padilha (PT).\nRafael Nascimento/MS\nO presidente Luiz Inácio Lula da Silva (PT) anunciou nesta quinta-feira (17) que o atual ministro da Saúde, Alexandre Padilha, permanece no cargo no próximo mandato, a partir de janeiro de 2027. \n\"Eu não preciso dizer para você que o Padilha vai continuar sendo o ministro da Saúde\", afirmou Lula. \nO anúncio ocorreu durante a Cerimônia de entrega da Medalha Oswaldo Cruz e de homenagem aos 15 anos da Força Nacional do SUS. Na ocasião, o petista também tornou permanente a Força Nacional do SUS.\nA informação foi antecipada nesta manhã pelo blog do Gerson Camarotti, no g1. \nPadilha é médico e assumiu a pasta em março de 2025, após deixar a Secretaria de Relações Institucionais — pasta responsável pela articulação entre o governo e o Congresso (relembre mais abaixo). \nAgora no g1\nCom isso, ele é o quarto ministro anunciado pelo presidente Lula para o próximo mandato. Mais cedo, o governo confirmou que Márcio Elias Rosa, atual ministro do Desenvolvimento, Indústria e Comércio, assumirá a pasta da Defesa. \nO executivo Luiz Carlos Trabuco será o próximo ministro da Fazenda, e Geraldo Alckmin vai comandar o Ministério da Segurança Pública. \nQuem é Alexandre Padilha \nPadilha é médico, professor universitário e político filiado ao PT. Ele ocupa o cargo de ministro da Saúde no terceiro governo do presidente Luiz Inácio Lula da Silva (PT). \nAo longo da carreira, também foi ministro das Relações Institucionais, ministro da Saúde no governo Dilma Rousseff e deputado federal por São Paulo.\nÀ frente do Ministério da Saúde durante o governo Dilma, Padilha participou da criação do programa Mais Médicos, lançado em 2013 para ampliar a presença de profissionais de saúde em regiões com dificuldade de atendimento. \nEm 2018, foi eleito deputado federal por São Paulo, com mandato iniciado em 2019. Foi reeleito em 2022, mas se licenciou do cargo para voltar ao governo federal.\nEm janeiro de 2023, Padilha voltou ao primeiro escalão do governo Lula como ministro da Secretaria de Relações Institucionais, responsável pela articulação política do Executivo com o Congresso Nacional, partidos e governos estaduais e municipais.\nEm fevereiro de 2025, deixou a articulação política e foi anunciado para substituir Nísia Trindade no Ministério da Saúde. Tomou posse em 10 de março de 2025, reassumindo uma pasta que já havia comandado por quatro anos durante o governo Dilma.",
-    "published": "2026-12-17T15:25:12+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "O ministro da Saúde, Alexandre Padilha (PT).\nRafael Nascimento/MS\nO presidente Luiz Inácio Lula da Silva (PT) anunciou nesta quinta-feira (17) que o atual ministro da Saúde, Alexandre Padilha, permanece no cargo no próximo mandato, a partir de janeiro de 2027. \n\"Eu não preciso di",
-    "relevance": 5,
-    "related": [
-      {
-        "source": "O Globo",
-        "link": "https://oglobo.globo.com/politica/noticia/2026/12/17/lula-diz-que-esta-com-99percent-do-ministerio-pronto-para-o-quarto-mandato.ghtml"
-      }
-    ]
-  },
-  {
-    "source": "G1 - Economia",
-    "title": "Governo deve fechar 2026 com déficit de até R$ 60 bilhões, estima Durigan",
-    "link": "https://g1.globo.com/economia/noticia/2026/12/17/governo-deve-fechar-2026-com-deficit-de-ate-r-60-bilhoes-estima-durigan.ghtml",
-    "description": "Dario Durigan, atual ministro da Fazenda, participa de coletiva sobre o novo ajuste fiscal.\nWashington Costa/MF\nO ministro da Fazenda, Dario Durigan, estima que as contas do governo federal vão fechar 2026 com déficit primário entre R$ 50 bilhões e R$ 60 bilhões, o equivalente a aproximadamente 0,4% do Produto Interno Bruto (PIB).\nSegundo o ministro, o resultado foi pressionado principalmente pelas despesas com subvenções aos combustíveis, adotadas para amenizar os efeitos da guerra no Oriente Médio sobre os preços no Brasil.\nEm café com jornalistas nesta quinta-feira (17), Durigan afirmou que, sem os gastos com essas medidas, o governo poderia encerrar o ano com resultado primário zerado ou até mesmo com superávit.\nDurigan diz que atual equipe econômica trabalha para concluir pacote de medidas para enviar ainda em 2026 ao Congresso\nAo longo de 2026, as subvenções aos combustíveis somaram cerca de R$ 60 bilhões, segundo o ministro. O valor ainda não inclui as despesas de dezembro.\n“Estruturalmente, quando você tira a guerra, a gente teria resultado muito mais próximo do zero, talvez positivo”, afirmou.\nA estimativa considera o resultado primário efetivo das contas públicas, que inclui despesas que ficam fora do cálculo da meta fiscal. O resultado primário corresponde à diferença entre as receitas e as despesas do governo, sem considerar o pagamento dos juros da dívida pública.\nPerspectiva para 2027\nDurigan afirmou que o governo espera começar a registrar resultados primários positivos a partir de 2027. Segundo ele, a trajetória de ajuste fiscal deverá continuar nos próximos anos, com controle do crescimento das despesas públicas.\nO ministro disse que, com as medidas aprovadas, as despesas poderão crescer até 1,8% acima da inflação ao longo dos próximos quatro anos. O objetivo é estabilizar a dívida pública e criar condições para que ela entre em trajetória de queda.\nNa avaliação de Durigan, se o próximo governo mantiver o esforço fiscal realizado pela atual administração, o país poderá avançar no controle do endividamento. Ele também afirmou que as metas estabelecidas na Lei de Diretrizes Orçamentárias (LDO) deverão ser perseguidas.\nO ministro disse ainda que a continuidade do ajuste poderá aproximar o Brasil do grau de investimento. “É um desafio, mas estamos próximos”, resumiu.",
-    "published": "2026-12-17T15:25:08+00:00",
-    "themes": [
-      "Economia",
-      "Politica"
-    ],
-    "summary": "Dario Durigan, atual ministro da Fazenda, participa de coletiva sobre o novo ajuste fiscal.\nWashington Costa/MF\nO ministro da Fazenda, Dario Durigan, estima que as contas do governo federal vão fechar 2026 com déficit primário entre R$ 50 bilhões e R$ 60 bilhões, o equivalente a ",
-    "relevance": 5,
-    "related": [
-      {
-        "source": "O Globo",
-        "link": "https://oglobo.globo.com/economia/noticia/2026/12/17/governo-deve-fechar-o-ano-com-deficit-de-ate-r-60-bilhoes-dentro-da-meta-fiscal-diz-ministro-da-fazenda.ghtml"
       }
     ]
   }
