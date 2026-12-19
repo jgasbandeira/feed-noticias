@@ -1,5 +1,29 @@
 [
   {
+    "source": "Poder360",
+    "title": "Padre Kelmon ironiza choro de Soraya Thronicke em despedida do Senado",
+    "link": "https://www.poder360.com.br/poder-gente/padre-kelmon-ironiza-choro-de-soraya-thronicke-em-despedida-do-senado/",
+    "description": "Embate do religioso com senadora marcou debate nas eleições presenciais de 2022",
+    "published": "2026-12-19T19:29:17+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "Embate do religioso com senadora marcou debate nas eleições presenciais de 2022",
+    "relevance": 5
+  },
+  {
+    "source": "Poder360",
+    "title": "Ministro aposentado do TCU é preso por perseguir mulher após conflito",
+    "link": "https://www.poder360.com.br/poder-justica/ministro-aposentado-do-tcu-e-preso-por-perseguir-mulher-apos-conflito/",
+    "description": "André Luís de Carvalho teria filmado e ameaçado frequentadora de um parque de cães em Brasília, depois de divergências sobre as regras de circulação dos pets; foi liberado após pagar fiança",
+    "published": "2026-12-19T19:25:42+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "André Luís de Carvalho teria filmado e ameaçado frequentadora de um parque de cães em Brasília, depois de divergências sobre as regras de circulação dos pets; foi liberado após pagar fiança",
+    "relevance": 5
+  },
+  {
     "source": "Folha",
     "title": "Governo vai pedir ao STF adiamento por 2 meses de nova etapa da reforma tributária",
     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-vai-pedir-ao-stf-adiamento-por-2-meses-de-nova-etapa-da-reforma-tributaria.shtml",
@@ -10,7 +34,17 @@
       "Politica"
     ],
     "summary": "O Ministério da Fazenda prepara uma proposta para adiar o início da reforma tributária por dois meses, apurou a Folha com um integrante do governo que trabalha na construção do texto. O acordo deve ser levado ao STF (Supremo Tribunal Federal) na segunda-feira (21).\nLeia mais (12/",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Estadão",
+        "link": "https://www.estadao.com.br/economia/fazenda-aceita-acordo-e-pede-ao-stf-para-adiar-inicio-da-reforma-tributaria-para-marco-de-2027/"
+      },
+      {
+        "source": "Valor Econômico",
+        "link": "https://valor.globo.com/legislacao/noticia/2026/12/19/fazenda-acolhe-pedido-de-associaes-para-propor-ao-stf-adiamento-para-maro-do-incio-de-testes-da-reforma-tributria.ghtml"
+      }
+    ]
   },
   {
     "source": "G1 - Economia",
@@ -32,6 +66,10 @@
       {
         "source": "Poder360",
         "link": "https://www.poder360.com.br/poder-economia/governo-propoe-adiar-cobranca-da-reforma-tributaria-para-marco/"
+      },
+      {
+        "source": "Poder360",
+        "link": "https://www.poder360.com.br/poder-economia/confederacoes-elogiam-governo-por-propor-adiar-reforma-tributaria/"
       }
     ]
   },
@@ -906,7 +944,13 @@
       "Economia"
     ],
     "summary": "Ricardo Alban fala em uma prorrogação de, ao menos, 4 a 6 meses para haver uma “transição tranquila”",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "InfoMoney",
+        "link": "https://www.infomoney.com.br/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco/"
+      }
+    ]
   },
   {
     "source": "O Globo",
@@ -3985,30 +4029,6 @@
       "Economia"
     ],
     "summary": "A Casa Branca preparará um relatório sobre a diretora do Federal Reserve (Fed) Lisa Cook, que será analisado em breve pelo presidente dos Estados Unidos, Donald Trump, após uma audiência realizada na Casa Branca no início desta semana, afirmou nesta sexta-feira o assessor econômi",
-    "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "Taxação de dividendos para compensar isenção do IR arrecada até novembro apenas um quarto do previsto inicialmente",
-    "link": "https://oglobo.globo.com/economia/noticia/2026/12/18/taxacao-de-dividendos-para-compensar-isencao-do-ir-arrecada-ate-novembro-apenas-um-quarto-do-previsto-inicialmente.ghtml",
-    "description": "A nova tributação de lucros e dividendos, criada para compensar a isenção do Imposto de Renda (IR) para quem recebe até R$ 5 mil por mês, rendeu até novembro apenas um quarto da arrecadação inicialmente prevista pelo governo para 2026. Segundo dados divulgados nesta sexta-feira pela Receita Federal, a cobrança somou R$ 7,4 bilhões, ante uma estimativa original de R$ 29,9 bilhões para o ano.\nA expectativa de arrecadação com a medida já foi reduzida duas vezes pela Receita Federal ao longo do ano. Em julho, o Fisco passou a projetar uma receita de R$ 17,2 bilhões. Em setembro, a estimativa foi novamente revisada para baixo, para R$ 10,5 bilhões, valor mantido em novembro.\nA tributação de lucros e dividendos entrou em vigor em janeiro deste ano e foi instituída para compensar a perda de arrecadação com a ampliação da faixa de isenção do IR para quem ganha até R$ 5 mil por mês e a redução do imposto para trabalhadores com renda mensal de até R$ 7.350. \nO governo calcula que vai deixar de arrecadar R$ 28 bilhões neste ano com a medida. Como compensação, foi estabelecida uma cobrança de 10% sobre os lucros e dividendos superiores a R$ 50 mil mensais. A alíquota também passou a incidir sobre dividendos remetidos ao exterior, independentemente do valor.\nDos R$ 7,4 bilhões arrecadados neste ano, R$ 4,7 bilhões correspondem à tributação de dividendos pagos no Brasil. Outros R$ 2,7 bilhões são da cobrança sobre remessas ao exterior.\nInicialmente, a Receita Federal estimava arrecadar R$ 23,76 bilhões com a tributação da alta renda no país e outros R$ 6,18 bilhões com os dividendos remetidos ao exterior.\nSegundo o chefe do Centro de Estudos Tributários e Aduaneiros da Receita Federal, Claudemir Malaquias, parte da arrecadação abaixo do esperado é explicada pela mudança na estratégia de remuneração dos acionistas pelas empresas, que passaram a optar pelo pagamento de juros sobre capital próprio (JCP) em vez da distribuição de dividendos.\n— As empresas optaram por distribuir seus resultados não como dividendos, que estariam sujeitos à cobrança de 10% acima de R$ 50 mil mensais, mas optaram por distribuir com juros sobre capital próprio. Isso ajuda a explicar um pouco a redução da arrecadação dos dividendos inicialmente projetada — afirmou Malaquias.\nO balanço da arrecadação total com a tributação, no entanto, só será concluído em 2027, após a entrega das declarações do Imposto de Renda referentes aos rendimentos deste ano. Isso porque a legislação também estabeleceu uma tributação mínima, com alíquota de até 10%, para contribuintes com renda anual superior a R$ 600 mil. \n— A consolidação do desempenho de toda a medida vai ser feita após a declaração pelos sócios das suas declarações de pessoas físicas, e aí sim a gente completa toda a análise, verificando as estimativas que foram feitas e o desempenho que foi efetivamente verificado na arrecadação — disse Malaquias.\nAs estimativas de arrecadação da Receita Federal foram questionadas ao longo do ano pelo Tribunal de Contas da União (TCU). A área técnica do tribunal apontou a falta de detalhamento das premissas e das memórias de cálculo utilizadas pelo Fisco, além do risco de a receita prevista não se concretizar.",
-    "published": "2026-12-18T15:32:34+00:00",
-    "themes": [
-      "Economia"
-    ],
-    "summary": "A nova tributação de lucros e dividendos, criada para compensar a isenção do Imposto de Renda (IR) para quem recebe até R$ 5 mil por mês, rendeu até novembro apenas um quarto da arrecadação inicialmente prevista pelo governo para 2026. Segundo dados divulgados nesta sexta-feira p",
-    "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "Mpox: SP ampliará vacinação em dezembro; saiba quem receberá as doses",
-    "link": "https://oglobo.globo.com/saude/noticia/2026/12/18/mpox-sp-ampliara-vacinacao-em-dezembro-saiba-quem-recebera-as-doses.ghtml",
-    "description": "O governo de São Paulo vacinará 3 mil pessoas contra  mpox neste mês de dezembro. Isso será possível porque, em reunião realizada hoje com o Ministério da Saúde, o governo federal comprometeu-se a entregar o dobro de doses previstas para o mês. Parte das doses chegaram a São Paulo ontem. A outra metade das aplicações chegará logo após o Natal. A vacinação para mpox, vale lembrar, acontece por meio de duas aplicações com intervalo de 28 dias entre elas.\nMpox: com a 2ª morte confirmada em SP, tire todas as dúvidas sobre a infecção, vacina, transmissão e sintomas\nA estratégia de vacinação manterá como grupo prioritário as pessoas vivendo com HIV/aids (PVHA) com contagem de linfócitos T-CD4+ inferior a 200 células/mm³. Além deles poderão receber as doses PVHA com CD4 acima de 200, usuários da profilaxia pré-exposição ao HIV (PrEP) e profissionais de laboratório, que manipulam amostras de mpox e pessoas de 18 a 49 anos após exposição de médio ou alto risco a casos suspeitos, prováveis ou confirmados.\nRegiane de Paula,  coordenadora da Vigilância em Saúde do estado de SP, afirmou que a pasta estadual tem mantido reuniões com a prefeitura de SP para organizar a distribuição das doses. A ideia é que haja uma centralização das aplicações em locais como o Instituto de Infectologia Emílio Ribas e mais o Centro de Referência e Treinamento IST/Aids-SP (CRT), entre outros serviços da região em SP.\nA especialista diz, inclusive, que vê uma dinâmica de redução de casos do surto, que já matou duas pessoas em São Paulo e infectou outras 971 ao longo do ano. A visão inicial é de que os casos estão perdendo força.\n— A partir de agora, podendo vacinar mais pessoas, 3 mil pessoas, a gente vai diminuindo cada vez mais a possibilidade de que esse vírus se transmita para a população. A gente tende a ter uma diminuição de casos (depois disso). E representantes do Hospital Emílio Ribas disseram em uma reunião que lá já chegou a ocorrer mais de 20 pacientes internados, mas que agora eles estão com o total de 3 pacientes internados — afirmou.",
-    "published": "2026-12-18T15:30:23+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "O governo de São Paulo vacinará 3 mil pessoas contra  mpox neste mês de dezembro. Isso será possível porque, em reunião realizada hoje com o Ministério da Saúde, o governo federal comprometeu-se a entregar o dobro de doses previstas para o mês. Parte das doses chegaram a São Paul",
     "relevance": 5
   }
 ]
