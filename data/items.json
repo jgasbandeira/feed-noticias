@@ -1,6 +1,18 @@
 [
   {
     "source": "Poder360",
+    "title": "Rede privativa do governo é avaliada para posse e novo ministério",
+    "link": "https://www.poder360.com.br/poder-governo/rede-privativa-do-governo-e-avaliada-para-posse-e-novo-ministerio/",
+    "description": "Sistema de comunicação da administração federal é apresentado a Alckmin e integrará forças em 5 de janeiro",
+    "published": "2026-12-19T10:00:47+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "Sistema de comunicação da administração federal é apresentado a Alckmin e integrará forças em 5 de janeiro",
+    "relevance": 5
+  },
+  {
+    "source": "Poder360",
     "title": "Câmara avança com projeto de piso de R$ 6.500 para farmacêuticos",
     "link": "https://www.poder360.com.br/poder-congresso/camara-avanca-com-projeto-de-piso-de-r-6-500-para-farmaceuticos/",
     "description": "Projeto estabelece adicional de 10% para responsáveis técnicos e reajuste anual pela inflação; texto segue para o Senado",
@@ -3955,24 +3967,5 @@
     ],
     "summary": "Os juros elevados e a pressão sobre o orçamento das famílias brasileiras abrem espaço para transformar o crédito consignado em alternativa de financiamento. Segundo dados do Banco Central (BC), o saldo das operações destinadas a servidores públicos atingiu R$ 392,4 bilhões em out",
     "relevance": 5
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "Ibovespa recua em meio à liquidez reduzida e cautela no Brasil e no exterior",
-    "link": "https://valor.globo.com/financas/noticia/2026/12/18/ibovespa-recua-em-meio-a-liquidez-reduzida-e-cautela-no-brasil-e-no-exterior.ghtml",
-    "description": "O Ibovespa recua nesta sexta-feira, após a alta da véspera, em meio à cautela dos investidores no Brasil e no exterior. A maior parte das ações opera em queda, com os papéis da Vale pressionando o índice, enquanto os de empresas mais expostas à economia doméstica lideram as perdas. \n\nA poucos dias do Natal, a liquidez reduzida se soma à persistente desconfiança com a trajetória das contas públicas. Assim, os investidores repercutem a aprovação pelo Congresso do Orçamento de 2027, que prevê um volume recorde de R$ 68,7 bilhões em emendas parlamentares, quase R$ 8 bilhões a mais do que neste ano. \n\nPor volta das 10h30, o Ibovespa caía 0,70%, aos 163.873 pontos, com a mínima de 163.746 pontos. No mesmo horário, o futuro do S&amp;P 500 cedia 0,25% e o Stoxx 600 ganhava 0,50%. O volume financeiro projetado para o índice era de R$ 13,3 bilhões. \n\nAs ações ordinárias da Vale caíam 1,23% e, liderando as perdas Tenda ON recuava 3,34% e CSN ON perdia 2,99%, em meio à notícia de que está negociando com bancos um empréstimo na faixa entre R$ 5 bilhões e R$ 6 bilhões, segundo a Bloomberg.",
-    "published": "2026-12-18T13:39:42+00:00",
-    "themes": [
-      "Economia",
-      "Mercado Financeiro"
-    ],
-    "summary": "O Ibovespa recua nesta sexta-feira, após a alta da véspera, em meio à cautela dos investidores no Brasil e no exterior. A maior parte das ações opera em queda, com os papéis da Vale pressionando o índice, enquanto os de empresas mais expostas à economia doméstica lideram as perda",
-    "relevance": 5,
-    "related": [
-      {
-        "source": "InfoMoney",
-        "link": "https://www.infomoney.com.br/mercados/cautela-com-fiscal-no-brasil-e-tambem-no-exterior-o-que-faz-ibovespa-registrar-queda/"
-      }
-    ]
   }
 ]
