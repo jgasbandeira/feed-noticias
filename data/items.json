@@ -238,7 +238,17 @@
       "Politica"
     ],
     "summary": "Ministro do Planejamento diz que relatório não considera medidas de ajuste fiscal já aprovadas, contento “uma série de equívocos”",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Money Times",
+        "link": "https://www.moneytimes.com.br/moretti-rebate-projecoes-do-ifi-e-ve-chance-de-superavit-de-r-80-bi-em-2027/"
+      },
+      {
+        "source": "Estadão",
+        "link": "https://www.estadao.com.br/economia/bruno-moretti-defende-superavit-fiscal-e-rebate-previsoes-do-ifi/"
+      }
+    ]
   },
   {
     "source": "Poder360",
@@ -915,7 +925,13 @@
       "Economia"
     ],
     "summary": "O presidente dos Estados Unidos, Donald Trump, ameaçou na sexta-feira retirar as tropas americanas da Coreia do Sul se Seul não pagar mais pela presença delas e zerar o superávit comercial com o país, intensificando a pressão sobre uma aliada estratégica antes de uma reunião bila",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "InfoMoney",
+        "link": "https://www.infomoney.com.br/mundo/trump-ameaca-retirar-tropas-da-coreia-do-sul-e-indica-reuniao-com-kim-jong-un-em-2027/"
+      }
+    ]
   },
   {
     "source": "Valor Econômico",
