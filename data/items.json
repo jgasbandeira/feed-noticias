@@ -1,5 +1,44 @@
 [
   {
+    "source": "Valor Econômico",
+    "title": "Sarney continua na UTI e tem quadro clínico estável, segundo boletim",
+    "link": "https://valor.globo.com/politica/noticia/2026/12/19/sarney-continua-na-uti-e-est-clinicamente-estvel-segundo-boletim.ghtml",
+    "description": "O ex-presidente José Sarney permanece internado e com situação estável neste sábado (19), segundo boletim do hospital Sírio-Libanês, em São Paulo. Sarney, de 96 anos, está na unidade de terapia intensiva (UTI) para o tratamento de um quadro de broncopneumonia e infecção no trato urinário. Não há previsão de alta.\n\nO paciente, segundo o comunicado, “encontra-se clinicamente estável” e sob os cuidados dos médicos Roberto Kalil Filho, David Uip e Raul Cutait.\nJosé Sarney em imagem de 2025\nImagem Valor Econômico\n\n\nO ex-ministro Sarney Filho, filho do ex-presidente, afirmou em entrevista ao G1 na sexta-feira (18) que o pai estava consciente e apresentava melhora no quadro de saúde, mas disse se tratar de “um quadro delicado de uma pessoa de 96 anos”. O boletim médico deste sábado indica que a situação continua como no dia anterior.\n\nO ex-presidente foi transferido na madrugada de sexta de São Luís, no Maranhão, para a capital paulista, poucos dias depois de passar por uma outra internação. Ele havia recebido alta médica do UDI Hospital, da Rede D’Or, em São Luís, na segunda-feira (14), após cinco dias de tratamento de uma infecção urinária e permanecia sob cuidados em casa. \n\nA nova internação, na manhã de quinta-feira (17), foi comunicada por Roseana Sarney, filha do ex-presidente, em publicação nas redes sociais. “Meu pai foi reinternado com um quadro de insuficiência cardíaca e pneumonia. Está sob cuidados médicos, e graças a Deus, está melhorando. Não vou dizer que está bem, mas está melhor”, disse a deputada federal.",
+    "published": "2026-12-19T20:19:14+00:00",
+    "themes": [
+      "Economia",
+      "Politica"
+    ],
+    "summary": "O ex-presidente José Sarney permanece internado e com situação estável neste sábado (19), segundo boletim do hospital Sírio-Libanês, em São Paulo. Sarney, de 96 anos, está na unidade de terapia intensiva (UTI) para o tratamento de um quadro de broncopneumonia e infecção no trato ",
+    "relevance": 5
+  },
+  {
+    "source": "Valor Econômico",
+    "title": "Prazo adicional para reforma tributária pode ser usado para ampla campanha de informação, diz Appy",
+    "link": "https://valor.globo.com/brasil/noticia/2026/12/19/prazo-adicional-para-reforma-tributria-pode-ser-usado-para-ampla-campanha-de-informao-diz-appy.ghtml",
+    "description": "O acordo entre governo e entidades empresariais para adiar por dois meses a implementação da reforma tributária é positivo, diz Bernard Appy, sócio da E1 Economia e ex-secretário extraordinário da reforma tributária. Ele já vinha defendendo como “prudente” o  prolongamento do período de testes da reforma tributária, sob pena de colocar em risco o andamento da mudança.  \nLeia mais: \nFazenda acolhe pedido de associações para propor ao STF adiamento do início de testes da reforma tributária\n“Isso vai permitir evitar uma boa parte dos potenciais problemas que poderiam ocorrer caso o prazo seja mantido em primeiro  de janeiro”, diz. Para ele, é importante que o prazo de dois meses seja aproveitado para uma “ampla campanha” de informação reunindo  entidades empresariais, com  participação do governo.  \nAppy frisa ainda que é importante deixar claro que o acordo depende da homologação do Supremo Tribunal Federal (STF). Enquanto isso não acontecer, continua valendo o prazo de primeiro de janeiro.  Segundo ele, algumas empresas, inclusive de grande porte, ainda não estão de fato preparadas para emitir os documentos fiscais eletrônicos no âmbito da reforma tributária e  muitas ainda não chegaram a testar adequadamente sua integração com o sistema de apuração. Além disso, diz, parte importante dos contribuintes de menor porte não está adequadamente esclarecida sobre como agir.\nPara Appy, seria muito importante, nesse prazo adicional, haver uma campanha de informação ampla, direcionada, sobretudo, aos contribuintes de menor porte, para que possam se preparar para o início da reforma. “A campanha poderia, eventualmente, reunir entidades de representação empresarial, mas a participação do governo é importante.”",
+    "published": "2026-12-19T20:04:51+00:00",
+    "themes": [
+      "Economia",
+      "Politica"
+    ],
+    "summary": "O acordo entre governo e entidades empresariais para adiar por dois meses a implementação da reforma tributária é positivo, diz Bernard Appy, sócio da E1 Economia e ex-secretário extraordinário da reforma tributária. Ele já vinha defendendo como “prudente” o  prolongamento do per",
+    "relevance": 5
+  },
+  {
+    "source": "Estadão",
+    "title": "A elevação das expectativas de inflação desafia a política monetária",
+    "link": "https://www.estadao.com.br/economia/alexandre-schwartsman/a-elevacao-das-expectativas-de-inflacao-desafia-a-politica-monetaria/",
+    "description": "",
+    "published": "2026-12-19T20:00:00+00:00",
+    "themes": [
+      "Economia",
+      "Politica"
+    ],
+    "summary": "A elevação das expectativas de inflação desafia a política monetária",
+    "relevance": 5
+  },
+  {
     "source": "G1 - Economia",
     "title": "Reforma tributária: entenda o que são CBS e IBS e o que muda em 2027",
     "link": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-entenda-o-que-sao-cbs-e-ibs.ghtml",
@@ -82,6 +121,10 @@
       {
         "source": "Valor Econômico",
         "link": "https://valor.globo.com/legislacao/noticia/2026/12/19/fazenda-acolhe-pedido-de-associaes-para-propor-ao-stf-adiamento-para-maro-do-incio-de-testes-da-reforma-tributria.ghtml"
+      },
+      {
+        "source": "Estadão",
+        "link": "https://www.estadao.com.br/economia/quais-argumentos-as-empresas-usaram-para-convencer-o-governo-a-adiar-a-reforma-tributaria/"
       }
     ]
   },
@@ -3992,43 +4035,6 @@
       "Mercado Financeiro"
     ],
     "summary": "O saldo positivo dos investidores estrangeiros na bolsa brasileira neste ano encolheu quase 74% desde o fim de outubro, na esteira do resultado das eleições, de R$ 35,5 bilhões para R$ 9,3 bilhões. Só em dezembro, as retiradas líquidas já somam R$ 17,2 bilhões, segundo dados da B",
-    "relevance": 5
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "Tarifas de energia elétrica subiram, em média, 9,3% em 2026, aponta Aneel",
-    "link": "https://valor.globo.com/brasil/noticia/2026/12/18/tarifas-de-energia-eltrica-subiram-em-mdia-93-pontos-percentuais-em-2026-aponta-aneel.ghtml",
-    "description": "As tarifas de energia elétrica subiram, em média, 9,3% em 2026, informou a Agência Nacional de Energia Elétrica (Aneel) nesta sexta-feira (18). O aumento superou a inflação projetada pelo Banco Central para o ano, de 5,2%, medida pelo Índice Nacional de Preços ao Consumidor Amplo (IPCA), mas ficou ligeiramente abaixo da última estimativa da agência reguladora, de 9,4%, divulgada em setembro.\n\nAo longo do ano, a Aneel revisou para cima as projeções de aumento médio das tarifas de energia elétrica. Em junho, a agência elevou a estimativa de 8% para 8,6% e, em setembro, para 9,4%. O balanço foi divulgado por meio do boletim InfoTarifas, publicação trimestral da agência que detalha a evolução histórica e os principais impactos dos componentes das tarifas.\n\nSegundo a Aneel, os principais fatores que pressionaram as tarifas neste ano foram o aumento dos custos da Conta de Desenvolvimento Energético (CDE), fundo setorial que financia subsídios ao setor elétrico, que somaram R$ 57,4 bilhões entre dezembro de 2025 e novembro de 2026, e os gastos das distribuidoras com a compra de energia.\n\nEntre os fatores que contribuíram para conter a alta das tarifas estão a devolução de créditos tributários de PIS/Cofins aos consumidores e a destinação dos recursos provenientes da repactuação das obrigações relativas ao pagamento pelo Uso de Bem Público (UBP) das usinas hidrelétricas. Cada uma dessas medidas reduziu em 2 pontos percentuais o efeito tarifário médio nacional.\n\nOs montantes de devolução de créditos de PIS/Cofins, contudo, ficaram abaixo do inicialmente previsto pela agência reguladora.\n\nJá a repactuação do UBP, uma espécie de royalty pago pelas geradoras de energia à União pelo direito de explorar o potencial de geração hidráulica dos rios brasileiros, viabilizou o repasse de R$ 5,5 bilhões às distribuidoras localizadas nas áreas de abrangência da Superintendência do Desenvolvimento da Amazônia (Sudam) e da Superintendência do Desenvolvimento do Nordeste (Sudene).\n\nConforme previsto em lei, os recursos arrecadados são destinados à CDE e utilizados para reduzir os impactos tarifários sobre os consumidores do mercado regulado, como os residenciais, atendidos pelas distribuidoras elegíveis.\n\n\nminka2507/Pixabay",
-    "published": "2026-12-18T15:46:39+00:00",
-    "themes": [
-      "Economia"
-    ],
-    "summary": "As tarifas de energia elétrica subiram, em média, 9,3% em 2026, informou a Agência Nacional de Energia Elétrica (Aneel) nesta sexta-feira (18). O aumento superou a inflação projetada pelo Banco Central para o ano, de 5,2%, medida pelo Índice Nacional de Preços ao Consumidor Amplo",
-    "relevance": 5
-  },
-  {
-    "source": "G1 - Política",
-    "title": "Lula sanciona lei que amplia incentivos fiscais e beneficia catadores de recicláveis",
-    "link": "https://g1.globo.com/politica/noticia/2026/12/18/lula-sanciona-projeto-de-lei-que-preve-isencao-de-impostos-para-catadores.ghtml",
-    "description": "O presidente Luiz Inácio Lula da Silva (PT) sancionou nesta sexta-feira (18) uma lei que amplia os benefícios fiscais para catadores de materiais recicláveis e empresas que compram esses produtos. \nA medida busca incentivar a reciclagem e aumentar a renda de trabalhadores que vivem da coleta de resíduos.\nO presidente assinou a sanção durante o evento \"Natal dos Catadores\", que é organizado pela Associação Nacional dos Catadores em São Paulo. Lula mantém a tradição de se encontrar com a categoria desde 2003.\nO futuro ministro da Fazenda, Luiz Carlos Trabuco, também participa do evento.\n\"Essa manifestação de hoje aqui, não só de catadoras e catadores, mas companheiros de entidade, nao é só ato de entrega de lei, o que estamos fazendo aqui é dando para voces a possibilidade de virarem cidadãos e cidadãs de primeira classe nesse país\", disse o petista.\nAgora no g1\nCom a nova regra, empresas que compram materiais recicláveis poderão ter mais vantagens na hora de pagar impostos. Já os catadores que trabalham por conta própria terão benefícios tributários nas atividades de coleta e venda dos materiais.\nA lei também prevê mudanças na cobrança de impostos sobre a compra e a venda de resíduos sólidos. A ideia é facilitar a negociação entre catadores, cooperativas e empresas, tornando a compra de materiais recicláveis mais atrativa para a indústria.\nAlém da sanção, o governo anunciou R$ 274 milhões em investimentos e novos programas para fortalecer a reciclagem no país, apoiar cooperativas e melhorar as condições de trabalho dos catadores.\nLula e Janja durante \"Natal dos Catadores\" em 2026\nRicardo Stuckert / PR\nPopulação em situação de rua\nDurante o discurso no evento, Lula disse que é preciso discutir o que fazer para dar condições de moradia às pessoas em situação de rua. \n\"Eu acho que temos que discutir definitivamente o que fazer como acabar com os moradores de rua dando oportunidade para estudar, trabalhar, voltarem a ter vida muito normal com suas famílias ou constituir família. Não quero que o filho de voces seja catador de material reciclável. Quero que o filho de voces entre na universidade, seja doutor e ajude vocês\", afirmou. \n\"É esse passo gigante que temos que dar. Como transforma cooperativa em empresas para dar passo profissional. É esse passo, Boulos, que temos que pensar daqui pra frente\", prosseguiu.",
-    "published": "2026-12-18T15:45:25+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "O presidente Luiz Inácio Lula da Silva (PT) sancionou nesta sexta-feira (18) uma lei que amplia os benefícios fiscais para catadores de materiais recicláveis e empresas que compram esses produtos. \nA medida busca incentivar a reciclagem e aumentar a renda de trabalhadores que viv",
-    "relevance": 5
-  },
-  {
-    "source": "NeoFeed",
-    "title": "As empresas brasileiras estão perdendo fôlego para carregar suas dívidas",
-    "link": "https://neofeed.com.br/negocios/as-empresas-brasileiras-estao-perdendo-folego-para-carregar-suas-dividas/",
-    "description": "Os juros altos seguem pesando no balanço das empresas endividadas. Um relatório da XP &#8211; que analisou os resultados do terceiro trimestre de 94 empresas que emitem dívida &#8211; mostra que em cerca de metade delas a despesa financeira cresceu em relação ao Ebitda na comparação com um ano antes. Das 94 empresas, 19 fecharam [&#8230;]\nO post As empresas brasileiras estão perdendo fôlego para carregar suas dívidas apareceu primeiro em NeoFeed.",
-    "published": "2026-12-18T15:40:25+00:00",
-    "themes": [
-      "Economia",
-      "XP"
-    ],
-    "summary": "Os juros altos seguem pesando no balanço das empresas endividadas. Um relatório da XP &#8211; que analisou os resultados do terceiro trimestre de 94 empresas que emitem dívida &#8211; mostra que em cerca de metade delas a despesa financeira cresceu em relação ao Ebitda na compara",
     "relevance": 5
   }
 ]
