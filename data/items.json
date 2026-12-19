@@ -24,6 +24,18 @@
     "relevance": 5
   },
   {
+    "source": "Estadão",
+    "title": "Adiamento da reforma tributária alivia empresas, mas gera dúvidas constitucionais, diz tributarista",
+    "link": "https://www.estadao.com.br/economia/adiamento-da-reforma-tributaria-alivia-empresas-mas-gera-duvidas-constitucionais-diz-tributarista/",
+    "description": "",
+    "published": "2026-12-19T21:12:22+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "Adiamento da reforma tributária alivia empresas, mas gera dúvidas constitucionais, diz tributarista",
+    "relevance": 5
+  },
+  {
     "source": "Folha",
     "title": "Governo Lula publica medida provisória que regulamenta acordo para socorrer BRB",
     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/governo-lula-publica-medida-provisoria-que-regulamenta-acordo-para-socorrer-brb.shtml",
@@ -2607,7 +2619,13 @@
       "Politica"
     ],
     "summary": "O ministro do Supremo Tribunal Federal (STF) Luiz Fux homologou nesta sexta-feira (18) o acordo entre os governos federal e do Distrito Federal (GDF) para socorrer o Banco de Brasília (BRB). A proposta foi apresentada ontem ao ministro.\n\nO arranjo prevê a criação, pelo GDF, de um",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "O Globo",
+        "link": "https://oglobo.globo.com/economia/noticia/2026/12/19/lula-publica-mp-para-viabilizar-acordo-de-socorro-ao-brb-homologado-pelo-stf.ghtml"
+      }
+    ]
   },
   {
     "source": "O Globo",
@@ -4036,19 +4054,6 @@
       "Politica"
     ],
     "summary": "Federação representa estudantes e egressos de cursos como administração pública, gestão pública e políticas públicas",
-    "relevance": 5
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "Dólar ‘casado’ tem leve piora e sinaliza saída de capital nesta sexta",
-    "link": "https://valor.globo.com/financas/noticia/2026/12/18/dolar-casado-tem-leve-piora-e-sinaliza-saida-de-capital-nesta-sexta.ghtml",
-    "description": "O dólar “casado”, termômetro da liquidez do mercado de câmbio, piorou levemente ao longo da manhã desta sexta-feira, dando indicações de saída de capital do país, no último dia antes da semana do Natal. O dólar casado é a diferença em pontos entre a cotação do dólar futuro e a cotação do dólar à vista.\n\nPela manhã, o dólar casado era negociado a 9,2 pontos, e agora está em 8,8 pontos. Com isso, o spread da taxa extraída do casado em relação à taxa efetiva dos Fed funds está em torno de 1,52 ponto percentual. \n\nApesar da piora do casado hoje, a saída neste fim de ano está menos intensa até agora, com menos pressão sobre o câmbio. O dólar à vista, por sua vez, segue hoje em queda de 0,05%, a R$ 5,6742. O euro comercial recua 0,55%, a R$ 6,0559. No exterior, o índice DXY, que mede a força do dólar contra uma cesta de seis moedas de mercados desenvolvidos, avançava 0,37%, aos 106,441 pontos.\n\nNo mercado de ações, o Ibovespa recuava 0,40%, aos 164.360 pontos, enquanto em Nova York o Dow Jones avançava 1,02%, o S&amp;P 500 tinha alta de 0,75% e o Nasdaq subia 0,70%.\n\nNo mercado de juros, a taxa de Depósito Interfinanceiro (DI) com vencimento para janeiro de 2031 subia de 13,755% para 13,78%. No exterior, o rendimento do título do Tesouro americano de dez anos operava estável, a 4,986%.\n\n\nAP Photo/Mark Lennihan",
-    "published": "2026-12-18T15:58:13+00:00",
-    "themes": [
-      "Economia",
-      "Mercado Financeiro"
-    ],
-    "summary": "O dólar “casado”, termômetro da liquidez do mercado de câmbio, piorou levemente ao longo da manhã desta sexta-feira, dando indicações de saída de capital do país, no último dia antes da semana do Natal. O dólar casado é a diferença em pontos entre a cotação do dólar futuro e a co",
     "relevance": 5
   }
 ]
