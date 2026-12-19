@@ -1,5 +1,17 @@
 [
   {
+    "source": "Folha",
+    "title": "Ex-CEO da GE preso na Lava Jato e solto pelo STF diz que pensou em se matar: 'não acredito na Justiça'",
+    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/ex-ceo-da-ge-preso-na-lava-jato-e-solto-pelo-stf-diz-que-pensou-em-se-matar-nao-acredito-na-justica.shtml",
+    "description": "\"Gostei do seu tênis.\"\nLeia mais (12/18/2026 - 23h00)",
+    "published": "2026-12-19T02:00:00+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "\"Gostei do seu tênis.\"\nLeia mais (12/18/2026 - 23h00)",
+    "relevance": 5
+  },
+  {
     "source": "Valor Econômico",
     "title": "Lula anuncia Alencar Santana (PT-SP) como líder do governo na Câmara",
     "link": "https://valor.globo.com/politica/noticia/2026/12/18/lula-anuncia-alencar-santana-pt-sp-como-lder-do-governo-da-cmara.ghtml",
@@ -823,6 +835,18 @@
         "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/18/irmaos-da-pod-protagonizam-disputa-no-shark-tank-brasil-1.ghtml"
       }
     ]
+  },
+  {
+    "source": "O Globo",
+    "title": "Pesquisador do Google pede demissão e alerta para 'Chernobyl de IA', diz jornal",
+    "link": "https://oglobo.globo.com/economia/tecnologia/noticia/2026/12/18/pesquisador-do-google-pede-demissao-e-alerta-para-ia-de-chernobyl-diz-jornal.ghtml",
+    "description": "Neel Nanda um dos principais pesquisadores da divisão de inteligência artificial de elite do Google pediu demissão, alertando que o setor pode provocar um “Chernobyl da IA”, informou nesta sexta-feira o jornal britânico The Guardian, segundo o qual, ele acredita que o setor está avançando rápido demais e corre o risco de perder a capacidade de monitorar como os modelos de IA funcionam.\n— O que deveria deixar a indústria mais preocupada é que vamos causar algum Chernobyl de IA — disse ele ao jornal. — Algum tipo de incidente grande e dramático que fará a opinião pública e os órgãos reguladores se voltarem, de forma contundente, ainda mais contra eles.\nLíder da equipe de interpretabilidade mecanística do Google DeepMind e cientista pesquisador sênior, Neel deixou a gigante da tecnologia na sexta-feira. Ele havia ingressado em 2023. Seu trabalho era voltado ao campo da interpretabilidade, termo abrangente que designa os estudos sobre como os modelos de IA funcionam — algo que até mesmo as principais empresas do setor admitem não compreender plenamente.\nAo contrário do software convencional, no qual programadores conseguem rastrear ações até as instruções dadas, as modernas redes neurais desenvolvem, por meio de treinamento, complexas estruturas internas. Isso dificulta a verificação de como essas redes decidiram algo. A interpretabilidade mecanística busca rastrear esses processos internos, ao identificar as estruturas matemáticas e os algoritmos que os sistemas de IA desenvolvem durante o treinamento.\nNanda, que se formou em Matemática na Universidade de Cambridge em 2020, dedica-se a esse campo de pesquisa.\nDe acordo como The Guardian, Neel Nanda pediu demissão por temer que o setor de inteligência artificial estivesse desenvolvendo essa tecnologia em um ritmo tão acelerado que seus modelos ultrapassassem os mecanismos de segurança existentes, dando origem a sistemas perigosos, como agentes autônomos de IA que agissem fora de controle e cujos objetivos não estivessem alinhados aos interesses da humanidade.\nEm um post no X, ele disse que que é preciso \"urgentemente\" de um ritmo mais controlado, acrescentando queos governos agem em uma escala de tempo mais lento do que o desenvolvimento da IA.\nNeel Nanda no X\nReprodução\n\"Precisamos urgentemente de um ritmo mais controlado. Os governos agem em uma escala de tempo muito mais lenta do que o desenvolvimento da IA. Se atingirmos a auto-melhoria recursiva, pode haver muito pouco tempo de aviso antes que as coisas fujam do controle. Se esperarmos até que seja óbvio que o risco é iminente, será tarde demais. Não sei quanto tempo ainda temos.\"\nPost de Neel Nanda no X\nReprodução\n— Estou pedindo demissão porque acredito que todo o setor está fazendo algo extremamente arriscado, às claras, diante dos olhos de todos, mas o mundo ainda não reagiu de maneira suficientemente contundente — afirmou ele ao jornal. \nO Google se recusou a comentar a saída de Neel Nanda ou suas afirmações sobre os riscos do desenvolvimento da IA, segundo o The Guardian.\nNanda anunciou no X que vai trabalhar na Model Evaluation & Threat Research (Metr), empresa especializada na avaliação de riscos relacionados à inteligência artificial. A Metr colabora com empresas do setor na investigação de incidentes e com órgãos governamentais. Ele ressalta que, apesar de alertar para os riscos, ainda vê vantagens na IA: só defende desacelerar o ritmo de desenvolvimento da tecnologia.",
+    "published": "2026-12-18T20:48:31+00:00",
+    "themes": [
+      "Mercado Financeiro"
+    ],
+    "summary": "Neel Nanda um dos principais pesquisadores da divisão de inteligência artificial de elite do Google pediu demissão, alertando que o setor pode provocar um “Chernobyl da IA”, informou nesta sexta-feira o jornal britânico The Guardian, segundo o qual, ele acredita que o setor está ",
+    "relevance": 5
   },
   {
     "source": "Valor Econômico",
@@ -4001,41 +4025,5 @@
     ],
     "summary": "O presidente da Argentina, Javier Milei, fez críticas interpretadas como indiretas ao presidente Luiz Inácio Lula da Silva durante um discurso nesta quinta-feira, no America Business Forum, em Miami, nos Estados Unidos. Sem mencionar o brasileiro pelo nome, o argentino atacou pol",
     "relevance": 5
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "Nova estrutura de ações da Raízen começa a ser negociada na B3 nesta sexta",
-    "link": "https://valor.globo.com/empresas/noticia/2026/12/18/nova-estrutura-de-acoes-da-raizen-comeca-a-ser-negociada-na-b3-nesta-sexta.ghtml",
-    "description": "A Raízen informou que tem início nesta sexta-feira (8) as negociações de suas ações no novo formato após a realização do aumento de capital dentro do seu processo de recuperação extrajudicial.\n\nAs ações ordinárias (ON) serão negociadas sob o código “RAIZ53”, enquanto as preferenciais Classe A (PNA) terão o código “RAIZ55” e as Units, compostas por uma ação ON e uma PNA, terão o código “RAIZ44”.\n\nA companhia lembra que os papéis seguem o fator de cotação, com cada negociação ocorrendo em lotes de 100 ações, sem alterar a quantidade de ações ou Units detidas pelos acionistas.\n\nVictor Moriyama/Bloomberg",
-    "published": "2026-12-18T12:15:02+00:00",
-    "themes": [
-      "Mercado Financeiro"
-    ],
-    "summary": "A Raízen informou que tem início nesta sexta-feira (8) as negociações de suas ações no novo formato após a realização do aumento de capital dentro do seu processo de recuperação extrajudicial.\n\nAs ações ordinárias (ON) serão negociadas sob o código “RAIZ53”, enquanto as preferenc",
-    "relevance": 5
-  },
-  {
-    "source": "G1 - Economia",
-    "title": "Dólar abre em leve alta, com dados do setor externo e quadro fiscal no radar",
-    "link": "https://g1.globo.com/economia/noticia/2026/12/18/dolar-ibovespa.ghtml",
-    "description": "Entenda o que faz o preço do dólar subir ou cair\n1%a  9, referente  que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos sinais sobre a força da economia americana e ajudar os investidores a calibrar suas apostas para os juros no país.\nO dólar abriu a sessão desta sexta-feira (18) em leve alta, com avanço de 0,06% perto das 9h15, cotado a R$ 5,6803. Já as negociações do Ibovespa, principal índice da bolsa brasileira, começam às 10h.\nO Banco Central divulga nesta sexta-feira as estatísticas do setor externo. No exterior, o foco fica com o saldo em transações correntes nos Estados Unidos e com os dados de sentimento do consumidor da Universidade de Michigan. O cenário fiscal brasileiro também fica no radar, após o Congresso ter aprovado a Lei de Diretrizes Orçamentárias (LDO) para 2027.\n🗒️ Tem alguma sugestão de reportagem? Envie para o g1\n▶️ As contas externas brasileiras registraram déficit de US$ 4,4 bilhões em novembro, ante US$ 3,4 bilhões um ano antes, segundo o Banco Central (BC). Isso significa que o país gastou mais dólares do que recebeu em suas transações com o exterior. Por outro lado, os investimentos diretos no Brasil, destinados a atividades produtivas, somaram US$ 11,3 bilhões.\n▶️ Ainda no Brasil, o Congresso aprovou, na noite de ontem, a LDO de 2027. O texto prevê uma proteção às despesas e ao orçamento das agências reguladoras, da Embrapa e da defesa agropecuária. (entenda mais abaixo)\n🔎 A LDO as metas, prioridades e regras fiscais que orientam a elaboração do orçamento público do ano seguinte para o governo federal.\n▶️ No exterior, o BC do Japão elevou a taxa de juros ao maior patamar em 31 anos, para 1,5%. A alta já era esperada pelo mercado, e vem como uma tentativa de conter a inflação no país. Na agenda, destaque para a divulgação do saldo em transações correntes dos Estados Unidos e do sentimento do consumidor da Universidade de Michigan. \nVeja abaixo mais detalhes sobre o dia nos mercados.\n💲Dólar\nAcumulado da semana: -1,27%;\nAcumulado do mês: +1,96%;\nAcumulado do ano: +3,43%.\n📈Ibovespa\nAcumulado da semana: -0,09%;\nAcumulado do mês: -7,47%;\nAcumulado do ano: +2,42%.\nCongresso aprova LDO de 2027\nO Congresso Nacional aprovou nesta quinta-feira (17) a Lei de Diretrizes Orçamentárias (LDO) de 2027 em sessão conjunta do Senado Federal e da Câmara dos Deputados. A proposta segue para sanção.\nA LDO é a lei que define as metas, prioridades e regras fiscais que orientam a elaboração do orçamento público do ano seguinte para o governo federal.\nO texto prevê uma proteção às despesas e ao orçamento das agências reguladoras (como Anvisa e Aneel), da Embrapa (Empresa Brasileira de Pesquisa Agropecuária) e da defesa agropecuária, inclusas no projeto pelo relator, senador Eduardo Gomes (PL-TO).\nApós a Comissão Mista de Orçamento (CMO) negar um pedido do PT para proteger de bloqueios o orçamento das universidades e institutos federais, parlamentares retomaram este ponto, durante a votação no plenário do Congresso.\nGomes incluiu no texto que ficarão fora do contingenciamento \"despesas com custeio e investimentos das Instituições Federais de Ensino Superior e das Instituições da Rede Federal de Educação Profissional, Científica e Tecnológica\".\nInicialmente, Gomes também havia proibido o governo de bloquear gastos com emendas de bancada e individuais em 2027 em seu relatório na CMO, recursos bilionários indicados por deputados e senadores no orçamento federal, principalmente para seus redutos eleitorais.\nNo entanto, recuou depois de críticas do deputado Lindbergh Farias (PT-RJ), e apresentou uma nova versão de seu parecer.\nAinda na linha das emendas, Gomes incluiu em seu texto a obrigação do Poder Executivo divulgar os motivos que impediram o envio de emendas para um determinado local ou projeto. Essa seria uma forma de evitar que o governo federal parasse o pagamento de emendas sem uma justificativa válida.\nBolsas globais\nNa Ásia, a maioria dos índices fechou em alta nesta sexta-feira, conforme investidores repercutiam a nova alta de juros do Banco Central do Japão e seguiam avaliando sinais sobre a cooperação entre os EUA e a China no setor de chips.\nO SSEC, índice de Xangai, subiu 0,10%, enquanto o CSI 300, que reúne as empresas negociadas nas bolsas de Xangai e Shenzhen, recuou 0,05%. Em Hong Kong, o Hang Seng ganhou 0,61%. No Japão, o Nikkei teve alta de 1,20%, enquanto o Kospi, da Coreia do Sul, desvalorizou 0,06%. \nDólar\nJornal Nacional/ Reprodução\n* Com informações das agências de notícias Reuters e France Presse.",
-    "published": "2026-12-18T12:14:39+00:00",
-    "themes": [
-      "Economia",
-      "Politica",
-      "Mercado Financeiro"
-    ],
-    "summary": "Entenda o que faz o preço do dólar subir ou cair\n1%a  9, referente  que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos sinais sobre a força da economia americana e ajudar os inve",
-    "relevance": 5,
-    "related": [
-      {
-        "source": "InfoMoney",
-        "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-18122026/"
-      },
-      {
-        "source": "Folha",
-        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-proximo-da-estabilidade-com-fiscal-e-cenario-externo.shtml"
-      }
-    ]
   }
 ]
