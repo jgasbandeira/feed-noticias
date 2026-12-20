@@ -1,5 +1,17 @@
 [
   {
+    "source": "O Globo",
+    "title": "Novo investidor do Vasco decide não seguir com o CEO Fred Luz",
+    "link": "https://oglobo.globo.com/blogs/diogo-dantas/coluna/2026/12/novo-investidor-do-vasco-decide-nao-seguir-com-o-ceo-fred-luz.ghtml",
+    "description": "Os novos investidores do Vasco avaliaram que o CEO Fred Luz já cumpriu o seu papel na SAF do clube e não vão seguir com o profissional e com a Alvarez & Marsal como consultora.\nA decisão vem após a conclusão do processo de Recuperação Judicial do clube na Justiça. Também haverá mudanças no cargo de diretor financeiro, o chamado CFO. \nRaphael Vianna volta ao cargo para o lugar do Gabriel Souza. O contrato com a consultoria Alvarez & Marsal, da qual Gabriel e Fred Luz eram integrantes com mais alguns membros, será encerrado.\nFred seguirá por mais um período para fazer a transição para a composição da nova empresa com a compra da SAF pela Almirante Participações. Em princípio, um novo CEO não será trazido de imediato.",
+    "published": "2026-12-20T22:54:51+00:00",
+    "themes": [
+      "Mercado Financeiro"
+    ],
+    "summary": "Os novos investidores do Vasco avaliaram que o CEO Fred Luz já cumpriu o seu papel na SAF do clube e não vão seguir com o profissional e com a Alvarez & Marsal como consultora.\nA decisão vem após a conclusão do processo de Recuperação Judicial do clube na Justiça. Também haverá m",
+    "relevance": 5
+  },
+  {
     "source": "Valor Econômico",
     "title": "Adiar a reforma tributária no ‘apagar das luzes’ mostra baixa convicção nas medidas, avalia Gabriel Leal de Barros",
     "link": "https://valor.globo.com/brasil/noticia/2026/12/20/adiar-a-reforma-tributaria-no-apagar-das-luzes-mostra-baixa-conviccao-nas-medidas-avalia-gabriel-leal-de-barros.ghtml",
@@ -3919,31 +3931,5 @@
     ],
     "summary": "O Ministério da Fazenda disse nesta sexta-feira (18) que a União não assume nenhuma obrigação financeira, patrimonial ou de crédito com o Distrito Federal com o acordo homologado pelo Supremo Tribunal Federal (STF) em socorro do Banco de Brasília (BRB). Em nota, o órgão disse que",
     "relevance": 5
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "Luiz Carlos Trabuco renuncia ao cargo de presidente do conselho de administração do Bradesco",
-    "link": "https://valor.globo.com/financas/noticia/2026/12/18/luiz-carlos-trabuco-renuncia-ao-cargo-de-presidente-do-conselho-de-administracao-do-bradesco.ghtml",
-    "description": "O Bradesco informou que Luiz Carlos Trabuco Cappi apresentou, nesta data, renúncia ao cargo de presidente do conselho de administração do banco, que ocupava desde outubro de 2017, bem como aos cargos que exercia nas empresas controladoras da instituição e às funções desempenhadas em seus comitês de assessoramento, em razão de sua escolha para o cargo de ministro de Estado da Fazenda, a partir de 2027.\n Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-    "published": "2026-12-18T21:47:38+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "O Bradesco informou que Luiz Carlos Trabuco Cappi apresentou, nesta data, renúncia ao cargo de presidente do conselho de administração do banco, que ocupava desde outubro de 2017, bem como aos cargos que exercia nas empresas controladoras da instituição e às funções desempenhadas",
-    "relevance": 5,
-    "related": [
-      {
-        "source": "Folha",
-        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/trabuco-renuncia-e-gluher-assume-presidencia-do-conselho-do-bradesco.shtml"
-      },
-      {
-        "source": "G1 - Economia",
-        "link": "https://g1.globo.com/economia/noticia/2026/12/18/bradesco-confirma-alexandre-gluher-como-substituto-de-trabuco-na-presidencia-do-conselho.ghtml"
-      },
-      {
-        "source": "Poder360",
-        "link": "https://www.poder360.com.br/poder-economia/rumo-a-fazenda-trabuco-deixa-presidencia-do-conselho-do-bradesco/"
-      }
-    ]
   }
 ]
