@@ -1,5 +1,29 @@
 [
   {
+    "source": "Folha",
+    "title": "Reforma tributária, 5x2 e cenário econômico desafiam planejamento das empresas em 2027",
+    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/reforma-tributaria-5x2-e-cenario-economico-desafiam-planejamento-das-empresas-em-2027.shtml",
+    "description": "Uma conjunção de fatores que combina cenário econômico adverso e mudanças profundas nas legislações tributária e trabalhista contaminou o humor do empresariado brasileiro neste fim de ano e aumentou o pessimismo em relação a 2027.\nLeia mais (12/19/2026 - 23h27)",
+    "published": "2026-12-20T02:27:00+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "Uma conjunção de fatores que combina cenário econômico adverso e mudanças profundas nas legislações tributária e trabalhista contaminou o humor do empresariado brasileiro neste fim de ano e aumentou o pessimismo em relação a 2027.\nLeia mais (12/19/2026 - 23h27)",
+    "relevance": 5
+  },
+  {
+    "source": "Folha",
+    "title": "A dívida indexada",
+    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/samuelpessoa/2026/12/a-divida-indexada.shtml",
+    "description": "De tempos em tempos as pessoas procuram um culpado pelos juros elevados no Brasil, na esperança de que o problema possa ser solucionado sem maiores sacrifícios do governo ou da sociedade. A bola da vez é a indexação da dívida. Infelizmente, não há mágica.\nLeia mais (12/19/2026 - 23h10)",
+    "published": "2026-12-20T02:10:00+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "De tempos em tempos as pessoas procuram um culpado pelos juros elevados no Brasil, na esperança de que o problema possa ser solucionado sem maiores sacrifícios do governo ou da sociedade. A bola da vez é a indexação da dívida. Infelizmente, não há mágica.\nLeia mais (12/19/2026 - ",
+    "relevance": 5
+  },
+  {
     "source": "Poder360",
     "title": "Janones rebate Roberto Freire por críticas ao “Exército do Lula”",
     "link": "https://www.poder360.com.br/poder-congresso/janones-rebate-roberto-freire-por-criticas-ao-exercito-do-lula/",
@@ -555,7 +579,13 @@
       "Politica"
     ],
     "summary": "O secretário de Estado americano, Marco Rubio, determinou na sexta-feira (18) que milhares de refugiados somalis admitidos nos Estados Unidos sob um status humanitário especial estão sujeitos à deportação por acarretarem “graves consequências adversas para a política externa” do ",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Poder360",
+        "link": "https://www.poder360.com.br/poder-internacional/governo-trump-prepara-deportacao-de-4-400-refugiados-da-somalia/"
+      }
+    ]
   },
   {
     "source": "O Globo",
@@ -4043,30 +4073,6 @@
       "Mercado Financeiro"
     ],
     "summary": "A fabricante suíça de chocolates Lindt & Spruengli frustrou as expectativas dos investidores por mudanças na liderança nesta sexta-feira, ao informar que sete dos oito membros do seu conselho de administração, incluindo Ernst Tanner, que ocupa a presidência do conselho há muitos ",
-    "relevance": 5
-  },
-  {
-    "source": "Financial Times",
-    "title": "Perella Weinberg shares plunge as rainmakers set to depart for rival",
-    "link": "https://www.ft.com/content/df2d51c3-8037-406d-bfb7-0e2219fe1088?syn-25a6b1a6=1",
-    "description": "Wall Street boutique struggles to retain talent after collapse of merger talks with Piper Sandler this year",
-    "published": "2026-12-18T16:21:46+00:00",
-    "themes": [
-      "Mercado Financeiro"
-    ],
-    "summary": "Wall Street boutique struggles to retain talent after collapse of merger talks with Piper Sandler this year",
-    "relevance": 5
-  },
-  {
-    "source": "G1 - Política",
-    "title": "Ao lado de Trabuco, Lula diz que ninguém pode gastar mais do que ganha: ‘Se errar no cálculo, quem paga é o povo brasileiro'",
-    "link": "https://g1.globo.com/politica/noticia/2026/12/18/ao-lado-de-trabuco-lula-diz-que-ninguem-pode-gastar-mais-do-que-ganha-se-errar-no-calculo-quem-paga-e-o-povo-brasileiro.ghtml",
-    "description": "Em evento com catadores em São Paulo, o presidente Luiz Inácio Lula da Silva (PT) defendeu, nesta sexta-feira (18), a importância de equilibrar as contas públicas do governo. \nO petista deu a declaração ao mencionar a presença no evento do futuro ministro da Fazenda no evento, Luiz Carlos Trabuco. \n\"O Lula está fazendo cortes. Não, não estou fazendo cortes. Estou fazendo o que cada um tem que fazer. Nenhum de nós pode gastar mais do que ganha. É bonito gastar mais do que ganha, mas chega um dia que a gente tem que pagar a conta, e quando vai pagar a conta a gente percebe que não tem dinheiro. Se errar no cálculo, quem paga não é o Lula é o povo brasileiro\", disse.\n- Esta reportagem está em atualização.",
-    "published": "2026-12-18T16:21:14+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "Em evento com catadores em São Paulo, o presidente Luiz Inácio Lula da Silva (PT) defendeu, nesta sexta-feira (18), a importância de equilibrar as contas públicas do governo. \nO petista deu a declaração ao mencionar a presença no evento do futuro ministro da Fazenda no evento, Lu",
     "relevance": 5
   }
 ]
