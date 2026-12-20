@@ -1,5 +1,67 @@
 [
   {
+    "source": "Valor Econômico",
+    "title": "Mauro Vieira publica nota com tom de despedida das Relações Exteriores e deseja sucesso ao sucessor",
+    "link": "https://valor.globo.com/brasil/noticia/2026/12/20/mauro-vieira-publica-nota-com-tom-de-despedida-das-relaes-exteriores-e-deseja-sucesso-ao-sucessor.ghtml",
+    "description": "O ministro das Relações Exteriores, Mauro Vieira, divulgou um comunicado, em tom de despedida, agradecendo ao presidente Luiz Inácio Lula da Silva pela \"confiança e respaldo\" ao longo dos quase quatro anos à frente da pasta. Vieira ainda desejou êxito ao sucessor no cargo, Audo Faleiro, que foi confirmado para o posto neste domingo (20).\n Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+    "published": "2026-12-20T19:55:36+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "O ministro das Relações Exteriores, Mauro Vieira, divulgou um comunicado, em tom de despedida, agradecendo ao presidente Luiz Inácio Lula da Silva pela \"confiança e respaldo\" ao longo dos quase quatro anos à frente da pasta. Vieira ainda desejou êxito ao sucessor no cargo, Audo F",
+    "relevance": 5
+  },
+  {
+    "source": "Poder360",
+    "title": "Trump diz ter concluído relatório sobre fraude eleitoral",
+    "link": "https://www.poder360.com.br/poder-internacional/trump-diz-ter-concluido-relatorio-sobre-fraude-eleitoral/",
+    "description": "Documento está sob sigilo; governo investiga alegações de interferência estrangeira nas eleições norte-americanas",
+    "published": "2026-12-20T19:48:16+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "Documento está sob sigilo; governo investiga alegações de interferência estrangeira nas eleições norte-americanas",
+    "relevance": 5
+  },
+  {
+    "source": "Valor Econômico",
+    "title": "Sindusfarma aguarda decisão do STF sobre adiamento da reforma tributária e aponta dúvidas sobre regras",
+    "link": "https://valor.globo.com/empresas/noticia/2026/12/20/sindusfarma-aguarda-deciso-do-stf-sobre-adiamento-da-reforma-tributria-e-aponta-dvidas-sobre-regras.ghtml",
+    "description": "O Sindicato da Indústria de Produtos Farmacêuticos (Sindusfarma) diz aguardar a decisão do Supremo Tribunal Federal (STF) acerca do plano do governo de prorrogar a entrada em vigor da reforma tributária.\n Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+    "published": "2026-12-20T19:39:51+00:00",
+    "themes": [
+      "Economia",
+      "Politica"
+    ],
+    "summary": "O Sindicato da Indústria de Produtos Farmacêuticos (Sindusfarma) diz aguardar a decisão do Supremo Tribunal Federal (STF) acerca do plano do governo de prorrogar a entrada em vigor da reforma tributária.\n Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link ",
+    "relevance": 5
+  },
+  {
+    "source": "Valor Econômico",
+    "title": "ABBD, de bebidas destiladas, saúda proposta de adiar reforma tributária e diz que foco agora é regulamentar Imposto Seletivo",
+    "link": "https://valor.globo.com/empresas/noticia/2026/12/20/abbd-de-bebidas-destiladas-sada-proposta-de-adiar-reforma-tributria-e-diz-que-foco-agora-regulamentar-imposto-seletivo.ghtml",
+    "description": "A Associação Brasileira de Bebidas Destiladas (ABBD) disse acompanhar a proposta do governo de prorrogar a entrada em vigor da reforma tributária. Em nota, a ABBD disse apoiar medidas que deem previsibilidade às empresas durante a transição.\n Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+    "published": "2026-12-20T19:38:14+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "A Associação Brasileira de Bebidas Destiladas (ABBD) disse acompanhar a proposta do governo de prorrogar a entrada em vigor da reforma tributária. Em nota, a ABBD disse apoiar medidas que deem previsibilidade às empresas durante a transição.\n Matéria exclusiva para assinantes. Pa",
+    "relevance": 5
+  },
+  {
+    "source": "Poder360",
+    "title": "Com 5 X 2 e reforma tributária, 2027 será um desastre, diz Sachsida",
+    "link": "https://www.poder360.com.br/poder-economia/com-5-x-2-e-reforma-tributaria-2027-sera-um-desastre-diz-sachsida/",
+    "description": "Ex-ministro afirma que mudanças vão prejudicar pequenos negócios e aumentar custos para empresários",
+    "published": "2026-12-20T19:36:04+00:00",
+    "themes": [
+      "Economia",
+      "Politica"
+    ],
+    "summary": "Ex-ministro afirma que mudanças vão prejudicar pequenos negócios e aumentar custos para empresários",
+    "relevance": 5
+  },
+  {
     "source": "InfoMoney",
     "title": "Policial autorizado pela Justiça a se infiltrar em milícia é preso por integrar grupo",
     "link": "https://www.infomoney.com.br/brasil/policial-autorizado-pela-justica-a-se-infiltrar-em-milicia-e-preso-por-integrar-grupo/",
@@ -1794,6 +1856,10 @@
       {
         "source": "Valor Econômico",
         "link": "https://valor.globo.com/brasil/noticia/2026/12/19/trabuco-esta-a-frente-das-negociacoes-sobre-possivel-adiamento-da-reforma-tributaria-segundo-fontes.ghtml"
+      },
+      {
+        "source": "Valor Econômico",
+        "link": "https://valor.globo.com/brasil/noticia/2026/12/20/adiamento-da-reforma-tributaria-tera-impacto-de-ate-r-10-bi-para-a-uniao-indicam-estimativas.ghtml"
       }
     ]
   },
@@ -3875,76 +3941,6 @@
       "Mercado Financeiro"
     ],
     "summary": "Após certa volatilidade na abertura, os principais índices de ações de Nova York apresentaram firme alta nesta sexta-feira, estendendo a recuperação vista nos últimos dois dias, com impulso do setor de tecnologia. O dia também foi marcado pelo “quadruple witching”, com o vencimen",
-    "relevance": 5
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "PGBL até 30 de dezembro: quem pode deduzir no Imposto de Renda e o que avaliar",
-    "link": "https://valor.globo.com/patrocinado/pulse-brand/noticia/2026/12/18/pgbl-ate-30-de-dezembro-quem-pode-deduzir-no-imposto-de-renda-e-o-que-avaliar-1.ghtml",
-    "description": "Dezembro é o mês em que muita gente lembra da previdência privada. Além do 13º e, para alguns, do bônus, o fim do ano marca o prazo para um aporte no PGBL contar na declaração do Imposto de Renda do ano seguinte. A dúvida mais comum é se vale a pena, e para quem. Segundo levantamento da Fenaprevi divulgado pela Revista Apólice, o Brasil tinha 3,2 milhões de planos PGBL em outubro de 2026, 23% dos 13,7 milhões de contratos de previdência privada aberta, e a modalidade recebeu R$ 11,1 bilhões em aportes de janeiro a outubro.\nO PGBL (Plano Gerador de Benefício Livre) permite deduzir as contribuições da base de cálculo do Imposto de Renda, até o limite de 12% da renda bruta tributável do ano. O benefício, porém, vale só para quem faz a declaração no modelo completo e contribui para a Previdência Social ou para um regime próprio. Quem usa a declaração simplificada não aproveita a dedução.\n\"Muita gente acha que precisa montar um plano com contribuição mensal para ter o benefício. Não precisa: dá para fazer um aporte único, inclusive com um dinheiro que hoje está em outro investimento, e resolver tudo em uma conversa\", explica Marcos Vidal, corretor especialista da Icatu Seguros e diretor da Orange Corretora de Seguros.\nVale a pena fazer um aporte no PGBL no fim do ano?\nDepende do perfil. A dedução não elimina o imposto: ela adia a cobrança. No PGBL, o imposto incide no resgate ou no recebimento da renda, sobre o valor total acumulado, e não só sobre os rendimentos. Por isso, a conta precisa considerar o tempo até a aposentadoria e o objetivo do plano.\nNo VGBL (Vida Gerador de Benefício Livre), não há dedução no Imposto de Renda, e o imposto incide apenas sobre os rendimentos no resgate. Por isso, ele costuma ser indicado para quem faz a declaração simplificada ou já atingiu o limite de 12% no PGBL. Segundo a mesma base da Fenaprevi, a previdência privada aberta recebeu R$ 129,7 bilhões em aportes de janeiro a outubro de 2026, e o VGBL ficou com R$ 116,4 bilhões, cerca de 90% do total, contra cerca de 9% do PGBL.\nO que avaliar antes do aporte\n-O modelo da declaração: o benefício só existe na declaração completa.\n-O limite de 12%: o que passar desse limite não é deduzido.\n-O regime de tributação: a escolha entre tabela progressiva e regressiva muda o imposto no futuro. Hoje, essa escolha pode ser feita no momento da movimentação, seja no resgate ou no início da renda.\n-O prazo do aporte: o depósito precisa ser feito até o fim do ano. Na Icatu, a data limite em 2026 é 31 de dezembro, e o ideal é não deixar para o último dia: aportar até 30 de dezembro garante que o valor entre no ano certo.\n-O objetivo: o aporte faz mais sentido dentro de um planejamento de aposentadoria, e não só pelo benefício fiscal.\n\"A dedução é uma boa porta de entrada, mas o que muda a aposentadoria é o planejamento. O ideal é olhar o plano como parte da vida da família: quanto se quer receber, quando e com qual proteção para quem fica\", diz Marcos Vidal.\nPara quem já tem um plano em outra instituição, também vale revisar as condições antes do novo aporte. A portabilidade permite levar a reserva para outro plano sem resgatar o dinheiro e sem pagar imposto na transferência.\nUma consultoria de pai e filho\nA Orange Corretora é conduzida por pai e filho. Marcos Vidal trabalhou no mercado financeiro, onde começou como subgerente de banco, antes de começar na corretagem de seguros há 31 anos. Thiago Vidal está na empresa há quase dez anos. Juntos, atendem famílias, executivos e profissionais liberais em planejamento previdenciário e seguro de vida, com cada caso calculado de forma individual.\n\"O cliente quase nunca chega procurando seguro de vida. Ele chega querendo garantir uma renda para o futuro. A gente olha o que ele já tem, o que falta e monta a solução para o momento de vida dele e da família\", conta Thiago Vidal.\nA contratação do aporte pode ser feita online, e o atendimento não depende de onde o cliente mora: a Orange, baseada em São Paulo, atende clientes em outras cidades e estados por videochamada.\nNo início de dezembro, o trabalho foi reconhecido pela Icatu Seguros no evento de fim de ano que celebra as conquistas da seguradora e homenageia seus corretores especialistas, o Hall dos Corretores Especialistas Icatu 2026.\nMarcos Vidal é corretor especialista da Icatu Seguros e diretor da Orange Corretora de Seguros, com mais de 31 anos de atuação em seguros de vida e previdência privada.\nConheça a Orange Corretora de Seguros\nAproveite o benefício fiscal do PGBL ainda este ano com uma estratégia alinhada ao seu planejamento.\nFale com a Orange e agende uma consultoria gratuita e personalizada. Mais informações em: https://vidalcorretorespecialista.com.br/",
-    "published": "2026-12-18T21:12:31+00:00",
-    "themes": [
-      "Economia",
-      "Mercado Financeiro",
-      "XP"
-    ],
-    "summary": "Dezembro é o mês em que muita gente lembra da previdência privada. Além do 13º e, para alguns, do bônus, o fim do ano marca o prazo para um aporte no PGBL contar na declaração do Imposto de Renda do ano seguinte. A dúvida mais comum é se vale a pena, e para quem. Segundo levantam",
-    "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "Rodrigo Bacellar já está em sua mansão em Teresópolis com tornozeleira eletrônica após decisão de Moraes, dizem advogados",
-    "link": "https://oglobo.globo.com/rio/noticia/2026/12/18/rodrigo-bacellar-ja-esta-em-sua-mansao-em-teresopolis-com-tornozeleira-eletronica-apos-decisao-de-moraes-dizem-advogados.ghtml",
-    "description": "O ex-presidente da Assembleia Legislativa do Rio de Janeiro (Alerj) Rodrigo Bacellar já está em sua residência, em Teresópolis, na Região Serrana do Rio, monitorado por tornozeleira eletrônica. A informação foi confirmada ao GLOBO por advogados do ex-parlamentar. A ida para casa ocorre após decisão do ministro Alexandre de Moraes que concedeu prisão domiciliar ao ex-deputado. De acordo com a defesa, Bacellar cumprirá a medida no mesmo imóvel onde foi preso pela segunda vez, no dia 27 de março, durante uma operação Unha e Carne da Polícia Federal.\nCrack, um flagelo que se espalha pelo Rio: denúncias apontam usuários em pelo menos 40 bairros\nBandalha de veículos parados em rua do Leblon continua após morte de ciclista; veja os flagrantes\nCom o monitoramento eletrônico instalado, o ex-presidente da Alerj permanece recluso na propriedade à disposição da Justiça. A mansão de Bacellar, localizado no condomínio Paço de São Luiz, bairro Quebra Frascos, tem três andares, elevador interno e cerca de 500 m², além de está avaliada em R$ 8 milhões.\nCasa de luxo de Rodrigo Bacellar em Teresópolis\nReprodução\nSegundo relatórios da PF, Bacellar e familiares utilizariam o espaço desde 2022, e a compra teria sido dividida com o advogado Jansens Calil Siqueira — sem que o registro formal aparecesse em nome deles no cartório local em apurações anteriores.\nA vida luxuosa de Rodrigo Bacellar\nReprodução\nDecisão veio do STF\nO ministro Alexandre de Moraes, do Supremo Tribunal Federal, concedeu prisão domiciliar ao ex-presidente da Assembleia Legislativa do Rio de Janeiro Rodrigo Bacellar. Ele foio solto da penitenciária onde está custodiado no Rio de Janeiro com tornozeleira eletrônica e terá de seguir uma série de medidas cautelares, não podendo utilizar, por exemplo, redes sociais nem receber visitas. Bacellar foi preso pela Polícia Federal em 27 de março deste ano, em Teresópolis, na Região Serrana, no contexto da Operação Unha e Carne, que apura esquemas de corrupção, lavagem de dinheiro e vazamento de informações sigilosas sobre ações policiais no Rio de Janeiro.\nA decisão atende a um pedido da defesa e leva em consideração o estado de saúde do ex-deputado. Segundo Moraes, Bacellar passou por cirurgia bariátrica e perdeu mais de 50 quilos. Relatório médico indica que o pós operatório do ex-parlamentar inclui o acompanhamento da dosagem de vitaminas e sessões com psiquiatra.\n\"A substituição da prisão preventiva pela domiciliar observa os princípios da proporcionalidade e da dignidade da pessoa humana, constituindo providência necessária para garantir tratamento compatível com a condição de saúde apresentada. A medida preserva a finalidade cautelar da prisão e, ao mesmo tempo, permite o adequado acompanhamento médico e familiar, mostrando-se suficiente e adequada às peculiaridades do caso concreto\", frisou o ministro.\nBacellar está preso atualmente no Instituto Penal Cel. PM Francisco Spargoli Rocha, em Niterói. Ele foi transferido para lá em novembro deste ano; antes, estava na Penitenciária Federal de Mossoró, no Rio Grande do Norte.\nAlém da tornozeleira eletrônica, Moraes impôs outras condições a Bacellar:\nProibição de se comunicar com outros envolvidos no processo, por qualquer meio.\nProibição de utilização das redes sociais.\nSuspensão imediata de quaisquer documentos de porte de arma de fogo ou CAC.\nProibição de sair do país; Bacellar terá de entregar todos os passaportes em 24 horas à Polícia Federal.\nProibição de receber visitas, exceto dos advogados e de pessoas autorizadas pelo STF.\n\"O descumprimento das regras da prisão domiciliar humanitária ou de qualquer uma das medidas cautelares implicará na sua revogação e conversão imediata em prisão preventiva, nos termos do art. 312, § 1º, do CPP, ou, se necessário for, ao hospital penitenciário\", afirma Moraes na decisão.\nInitial plugin text",
-    "published": "2026-12-18T21:12:17+00:00",
-    "themes": [
-      "Politica",
-      "Mercado Financeiro"
-    ],
-    "summary": "O ex-presidente da Assembleia Legislativa do Rio de Janeiro (Alerj) Rodrigo Bacellar já está em sua residência, em Teresópolis, na Região Serrana do Rio, monitorado por tornozeleira eletrônica. A informação foi confirmada ao GLOBO por advogados do ex-parlamentar. A ida para casa ",
-    "relevance": 5
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "Setor imobiliário cresce em 2026, mas prevê recuo em 2027",
-    "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/18/setor-imobiliario-cresce-em-2026-mas-preve-recuo-em-2027-1.ghtml",
-    "description": "O mercado imobiliário brasileiro encerra 2026 com crescimento nas vendas e nos lançamentos, mas o desempenho varia entre os segmentos. Enquanto o Minha Casa, Minha Vida (MCMV) sustenta a expansão do mercado habitacional, os empreendimentos voltados às demais faixas de renda enfrentam os efeitos dos juros elevados, do crédito restrito e do comprometimento da renda das famílias. Os dados são do SindusCon-SP e do FGV Ibre.\nNos primeiros nove meses de 2026, os lançamentos imobiliários cresceram 2,7% e as vendas avançaram 4,9%, em comparação com o mesmo período do ano anterior. No MCMV, os aumentos foram de 17,6% e 17,7%, respectivamente. Nos demais padrões de renda, os indicadores recuaram 11,3% nos lançamentos e 5,8% nas vendas.\nO comportamento do crédito ajuda a explicar essa diferença. No primeiro semestre de 2026, as concessões imobiliárias somaram R$180,9 bilhões, alta de 23% ante igual período de 2025. Para o fechamento do ano, a Associação Brasileira das Entidades de Crédito Imobiliário e Poupança (Abecip) projeta R$411 bilhões em novos contratos, avanço de 25%. Apesar da expansão, os juros elevados continuam encarecendo o financiamento e limitando o acesso ao crédito.\nEm São Paulo, os preços dos imóveis também mostram um ritmo mais moderado de valorização. Entre janeiro e novembro de 2026, os valores anunciados acumularam alta de 3,30%, segundo o Índice FipeZAP. Em novembro, o preço médio chegou a R$12.290 por metro quadrado, variação inferior à inflação projetada para o ano, de aproximadamente 5%, conforme o Relatório Focus do Banco Central, indicando uma valorização mais contida dos imóveis no período.\nPara Igor Melro, diretor comercial da Porte, esse comportamento indica que a valorização dos imóveis, em média, não tem acompanhado o ritmo da inflação. Mas em contextos assim a perspicácia do investidor está em buscar oportunidades em que a relação entre oferta e demanda segue reprimida. \"Os indicadores de preço e vendas mostram um mercado com comportamentos distintos entre os segmentos. Por isso, precisam ser analisados em conjunto com as oportunidades pouco vistas até o momento. É hora de evitar regiões superprecificadas ou com excesso de oferta. Diversificar o olhar para áreas emergentes em termos imobiliários é uma recomendação importante\".\nO executivo avalia que esse cenário também exige das incorporadoras maior atenção à definição dos produtos, à localização e à estratégia comercial. \"A demanda continua presente, mas está mais concentrada em determinados segmentos ou territórios, o que torna essencial alinhar a oferta às condições de compra dos consumidores\", acrescenta Melro.\nPelo lado da oferta, a alta dos custos de produção pressiona as margens e o planejamento das empresas. O Índice Nacional de Custo da Construção - Mercado (INCC-M) acumulou alta de 6,77% nos 12 meses até novembro de 2026. No período, o custo da mão de obra avançou 7,78%, elevando o orçamento das obras e exigindo maior precisão na definição dos preços de venda.\nA dificuldade de contratação também está entre os entraves do setor. Em 2026, a construção civil respondeu por 15,3% dos empregos formais gerados no país, mas a escassez de trabalhadores continuou limitando o desempenho das empresas, como aponta o levantamento do FGV Ibre. Somadas às discussões sobre a jornada de trabalho e à implementação da reforma tributária, essas pressões ampliam os desafios de produtividade e planejamento.\nNesse cenário, a estruturação financeira dos projetos ganha importância. O head de parcerias da Porte, Max Linder, avalia que a viabilidade dos empreendimentos depende de planejamento financeiro e articulação entre os diferentes agentes do setor. Nesse processo, as empresas também precisam considerar os custos, a disponibilidade de mão de obra e os impactos de mudanças regulatórias, como a reforma tributária e as alterações na jornada de trabalho.\n\"Em um mercado de ciclos longos, a estrutura financeira precisa ser pensada desde o início. É necessário avaliar o custo do capital, o prazo de maturação, os riscos e a capacidade de execução. As parcerias permitem reunir competências e fontes de recursos, criando alternativas para viabilizar projetos que exigem investimentos elevados\", afirma Linder.\nPara 2027, SindusCon-SP e FGV Ibre projetam crescimento de 1,2% para o PIB da construção civil. A estimativa considera alta de 1,5% na atividade das empresas, no segmento formal, e de 0,5% na parcela relacionada às famílias, que inclui autoconstrução e reformas. Investimentos em infraestrutura e habitação popular devem sustentar a atividade, enquanto juros elevados e endividamento tendem a limitar os gastos das famílias.\nO orçamento do Fundo de Garantia do Tempo de Serviço (FGTS) para 2027 prevê R$169 bilhões, dos quais 85,5% serão destinados à habitação, com R$125,5 bilhões reservados à habitação popular. Também estão previstos R$15 bilhões do Sistema Brasileiro de Poupança e Empréstimo (SBPE) e R$54 bilhões do Fundo Social. Os recursos devem favorecer o segmento econômico, embora permaneçam os desafios relacionados à capacidade de compra e à absorção dos imóveis disponíveis.\nNa avaliação de Igor Melro, o desempenho do setor em 2027 dependerá da capacidade das empresas em ajustar a oferta às condições de demanda e crédito. A trajetória dos juros será um fator importante para a retomada dos segmentos que perderam dinamismo em 2026.\n\"Mais do que ampliar os lançamentos, o desafio será direcionar os investimentos para mercados com demanda consistente e potencial de absorção. Isso exige avaliar a localização dos terrenos, o perfil dos compradores, os custos de produção e as condições de financiamento. É o caso da região Leste de São Paulo, onde a Porte atua. Empresas que conseguirem alinhar essas variáveis terão melhores condições de conduzir seus projetos e responder às mudanças do mercado\", conclui o diretor.",
-    "published": "2026-12-18T21:11:03+00:00",
-    "themes": [
-      "Economia",
-      "Mercado Financeiro"
-    ],
-    "summary": "O mercado imobiliário brasileiro encerra 2026 com crescimento nas vendas e nos lançamentos, mas o desempenho varia entre os segmentos. Enquanto o Minha Casa, Minha Vida (MCMV) sustenta a expansão do mercado habitacional, os empreendimentos voltados às demais faixas de renda enfre",
-    "relevance": 5,
-    "related": [
-      {
-        "source": "O Globo",
-        "link": "https://oglobo.globo.com/patrocinado/dino/noticia/2026/12/18/setor-imobiliario-cresce-em-2026-mas-preve-recuo-em-2027-1.ghtml"
-      }
-    ]
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "Audo terá mais capital político para negociar com os EUA",
-    "link": "https://valor.globo.com/opiniao/assis-moreira/coluna/audo-tera-mais-capital-politico-para-negociar-com-os-eua.ghtml",
-    "description": "Ainda a ser confirmada oficialmente pelo presidente da República, a escolha do embaixador Audo Faleiro como o próximo ministro das Relações Exteriores representará um contraponto à nomeação do banqueiro Luiz Carlos Trabuco para o Ministério da Fazenda no governo Lula 4.0. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-    "published": "2026-12-18T21:09:50+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "Ainda a ser confirmada oficialmente pelo presidente da República, a escolha do embaixador Audo Faleiro como o próximo ministro das Relações Exteriores representará um contraponto à nomeação do banqueiro Luiz Carlos Trabuco para o Ministério da Fazenda no governo Lula 4.0. Matéria",
-    "relevance": 5
-  },
-  {
-    "source": "Money Times",
-    "title": "Dividendos na Europa: Santander lidera, enquanto Volkswagen cai; saiba o que esperar de 2027",
-    "link": "https://www.moneytimes.com.br/dividendos-na-europa-santander-lidera-altas-enquanto-volkswagen-esta-entre-as-maiores-quedas-veja-o-que-esperar-de-2027-lils/",
-    "description": "Em meio à perda de fôlego das bolsas europeias, os dividendos ganharam espaço como alternativa para os investidores ao longo de 2026, mas a dinâmica pode mudar no próximo ano. Em relatório a clientes divulgado nesta sexta-feira (18), os estrategistas do Goldman Sachs destacam que, a partir de 2027, a estratégia de investir de olho [&#8230;]",
-    "published": "2026-12-18T21:09:29+00:00",
-    "themes": [
-      "Mercado Financeiro"
-    ],
-    "summary": "Em meio à perda de fôlego das bolsas europeias, os dividendos ganharam espaço como alternativa para os investidores ao longo de 2026, mas a dinâmica pode mudar no próximo ano. Em relatório a clientes divulgado nesta sexta-feira (18), os estrategistas do Goldman Sachs destacam que",
     "relevance": 5
   }
 ]
