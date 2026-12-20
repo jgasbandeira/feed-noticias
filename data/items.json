@@ -1,6 +1,19 @@
 [
   {
     "source": "Valor Econômico",
+    "title": "Adiar a reforma tributária no ‘apagar das luzes’ mostra baixa convicção nas medidas, avalia Gabriel Leal de Barros",
+    "link": "https://valor.globo.com/brasil/noticia/2026/12/20/adiar-a-reforma-tributaria-no-apagar-das-luzes-mostra-baixa-conviccao-nas-medidas-avalia-gabriel-leal-de-barros.ghtml",
+    "description": "A decisão de adiar a implementação da reforma tributária, após manifestações de integrantes do governo de que não haveria mudanças no cronograma, evidencia a baixa convicção em torno das medidas adotadas, avalia Gabriel Leal de Barros, economista da ARX Investimentos.\n\nPara o economista, a mudança de prazo, seja para janeiro ou para três meses depois, não deve alterar de forma significativa o risco de judicialização da reforma nem o acúmulo de contencioso tributário. Ele relembra também que a Receita Federal publicou um grande volume de normas poucos dias antes do encerramento do ano, sem tempo hábil para que as empresas se adequassem às novas exigências.\n\n“Fosse algo feito de forma equilibrada, não haveria o atropelo visível”, afirma Barros. \n\nO governo anunciou neste sábado (19) um acordo com as confederações empresariais para adiar de 1º de janeiro para 1º de março de 2027 o início da cobrança dos novos tributos. O anúncio ocorreu um dia depois de o plenário do Supremo Tribunal Federal (STF) referendar a decisão do ministro Dias Toffoli que rejeitou o pedido das entidades de adiamento por 90 dias. A solução negociada ainda depende de homologação pela Corte.\n\n\nMarcello Casal Jr/Agência Brasil",
+    "published": "2026-12-20T22:04:17+00:00",
+    "themes": [
+      "Economia",
+      "Politica"
+    ],
+    "summary": "A decisão de adiar a implementação da reforma tributária, após manifestações de integrantes do governo de que não haveria mudanças no cronograma, evidencia a baixa convicção em torno das medidas adotadas, avalia Gabriel Leal de Barros, economista da ARX Investimentos.\n\nPara o eco",
+    "relevance": 5
+  },
+  {
+    "source": "Valor Econômico",
     "title": "Projeto de gastos com defesa dos EUA trava no Senado e fica para Congresso democrata",
     "link": "https://valor.globo.com/mundo/noticia/2026/12/20/projeto-de-gastos-com-defesa-dos-eua-trava-no-senado-e-fica-para-congresso-democrata.ghtml",
     "description": "O Senado dos Estados Unidos se recusou, neste domingo, a dar andamento a um projeto de lei que define a política de defesa para o próximo ano, apesar das tentativas dos líderes republicanos de aprovar a medida antes que os democratas assumam o controle do Congresso em 3 de janeiro.\n\nA votação no Senado, com 56 votos a favor e 42 contra, ficou quatro votos aquém dos 60 necessários para levar adiante a Lei de Autorização de Defesa Nacional (NDAA, na sigla em inglês) para apreciação. O Congresso agora parece prestes a quebrar sua sequência de 65 anos de aprovação de um projeto de lei anual de política de defesa que define aumentos salariais para militares e aloca recursos para o desenvolvimento de armas.\n\nOs parlamentares democratas, que pressionaram pela inclusão de cláusulas no projeto de lei restringindo as operações militares contra o Irã, estão se preparando para retomar a medida em janeiro, quando terão maioria nas duas câmaras do Congresso. O Senado encerrou seus trabalhos do ano neste domingo.\n\nA Câmara dos Deputados também tem enfrentado dificuldades para aprovar a medida de US$1,15 trilhão, depois que a oposição dos democratas e dos republicanos conservadores a paralisou ali neste mês.\n\nTrump busca aumento nos gastos do Pentágono\n\nA NDAA autoriza a aquisição de uma variedade de equipamentos militares, de aeronaves a navios, define os níveis de efetivo na ativa e estabelece políticas relacionadas às interações do Departamento de Defesa com nações estrangeiras, entre outras disposições.\n\nCom essa legislação, o presidente dos Estados Unidos Donald Trump buscou um grande aumento nos gastos do Pentágono, que foram autorizados em quase US$900 bilhões no ano passado. De acordo com uma estimativa de junho de 2026 do Escritório de Orçamento do Congresso, o projeto de lei autorizaria US$252 bilhões a mais em verbas discricionárias para a defesa do que o previsto na medida anterior, um aumento de 28%.\n\nIsso ocorre em um momento em que os EUA estão envolvidos, juntamente com Israel, em uma guerra contra o Irã desde o fim de fevereiro.\n\nOs opositores do projeto de lei de defesa estão particularmente indignados com o custo e a duração da guerra contra o Irã, que Trump ordenou sem autorização do Congresso.\n\nCongresso dos EUA\nReprodução: Nikkei Asia",
@@ -45,7 +58,13 @@
       "Politica"
     ],
     "summary": "O presidente Luiz Inácio Lula da Silva deve manter neste ano as restrições que impedem o ex-presidente Jair Bolsonaro (PL) e os condenados pelos atos golpistas de 8 de janeiro de 2023 de serem beneficiados pelo indulto de Natal. A minuta aprovada pelo Conselho Nacional de Polític",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "InfoMoney",
+        "link": "https://www.infomoney.com.br/politica/lula-deve-manter-bolsonaro-e-condenados-pelo-8-de-janeiro-fora-do-indulto-de-natal/"
+      }
+    ]
   },
   {
     "source": "O Globo",
@@ -69,7 +88,13 @@
       "Politica"
     ],
     "summary": "O corregedor-geral da Justiça Eleitoral, ministro Ricardo Villas Bôas Cueva, do Tribunal Superior Eleitoral (TSE), admitiu uma ação contra o senador Flávio Bolsonaro e o prefeito de Salvador, Bruno Reis (União Brasil), por suposto abuso de poder político envolvendo a redução da f",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Valor Econômico",
+        "link": "https://valor.globo.com/politica/noticia/2026/12/20/tse-admite-ao-contra-prefeito-de-salvador-e-flvio-bolsonaro-por-reduo-de-frota-de-nibus-no-2-turno.ghtml"
+      }
+    ]
   },
   {
     "source": "O Globo",
@@ -332,7 +357,13 @@
       "Economia"
     ],
     "summary": "O possível adiamento por dois meses da reforma tributária foi visto por fontes do setor aéreo como um fôlego adicional ao segmento, sobretudo o internacional. O ano de 2027 vai ser marcado por um período de transição para o segmento no Brasil. A reforma tributária é o principal t",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Folha",
+        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-projeta-impacto-fiscal-de-ate-r-113-bi-com-adiamento-da-reforma-tributaria.shtml"
+      }
+    ]
   },
   {
     "source": "G1 - Política",
@@ -1956,6 +1987,10 @@
       {
         "source": "Valor Econômico",
         "link": "https://valor.globo.com/brasil/noticia/2026/12/20/adiamento-da-reforma-tributaria-tera-impacto-de-ate-r-10-bi-para-a-uniao-indicam-estimativas.ghtml"
+      },
+      {
+        "source": "Valor Econômico",
+        "link": "https://valor.globo.com/brasil/noticia/2026/12/20/adiamento-da-reforma-tributria-necessrio-mas-veio-tarde-e-por-um-caminho-frgil-diz-tributarista.ghtml"
       }
     ]
   },
@@ -3910,17 +3945,5 @@
         "link": "https://www.poder360.com.br/poder-economia/rumo-a-fazenda-trabuco-deixa-presidencia-do-conselho-do-bradesco/"
       }
     ]
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "BC cria trava de segurança para dinheiro que entra na conta em horário noturno em fim de semana e feriado",
-    "link": "https://valor.globo.com/financas/noticia/2026/12/18/bc-cria-trava-de-segurana-para-dinheiro-que-entra-na-conta-em-horrio-noturno-em-fim-de-semana-e-feriado.ghtml",
-    "description": "O Banco Central (BC) publicou nesta sexta-feira (18) uma resolução para criar uma trava de segurança para o dinheiro que entra na conta fora do horário comercial nos fins de semana e feriados. A partir de 1º de março de 2027, os valores recebidos à noite,  de 20h às 6h, terão limite acumulado de uso antes do próximo dia útil.\n Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-    "published": "2026-12-18T21:45:59+00:00",
-    "themes": [
-      "Economia"
-    ],
-    "summary": "O Banco Central (BC) publicou nesta sexta-feira (18) uma resolução para criar uma trava de segurança para o dinheiro que entra na conta fora do horário comercial nos fins de semana e feriados. A partir de 1º de março de 2027, os valores recebidos à noite,  de 20h às 6h, terão lim",
-    "relevance": 5
   }
 ]
