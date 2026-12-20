@@ -1,5 +1,29 @@
 [
   {
+    "source": "Valor Econômico",
+    "title": "Análise: Lula desenha Ministério com mais densidade política, mas com divisão de poder semelhante ao governo atual",
+    "link": "https://valor.globo.com/politica/noticia/2026/12/20/analise-lula-desenha-ministerio-com-mais-densidade-politica-mas-com-divisao-de-poder-semelhante-ao-governo-atual.ghtml",
+    "description": "Com a pauta de interesse do governo no Congresso praticamente finalizada este ano — resta para ser votado apenas o projeto de lei sobre inteligência artificial (IA) —  o presidente Luiz Inácio Lula da Silva finalmente deve destravar a escolha da sua equipe ministerial. O balão de ensaio que circula por Brasília mostra a procura por mais densidade política, mas com uma divisão de poder entre os partidos relativamente semelhante a do atual governo.\n Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+    "published": "2026-12-20T12:55:56+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "Com a pauta de interesse do governo no Congresso praticamente finalizada este ano — resta para ser votado apenas o projeto de lei sobre inteligência artificial (IA) —  o presidente Luiz Inácio Lula da Silva finalmente deve destravar a escolha da sua equipe ministerial. O balão de",
+    "relevance": 5
+  },
+  {
+    "source": "O Globo",
+    "title": "Mucio não será o ministro da Defesa mais longevo da história por apenas uma semana",
+    "link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/mucio-nao-sera-o-ministro-da-defesa-mais-longevo-da-historia-por-apenas-uma-semana.ghtml",
+    "description": "Prestes a deixar o comando do Ministério da Defesa, José Mucio é o segundo ministro mais longevo da história da pasta. Apenas Nelson Jobim ficou mais tempo no cargo — pouco mais de quatro anos, de 2007 a 2011, nos governos Lula e Dilma Rousseff. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+    "published": "2026-12-20T12:40:00+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "Prestes a deixar o comando do Ministério da Defesa, José Mucio é o segundo ministro mais longevo da história da pasta. Apenas Nelson Jobim ficou mais tempo no cargo — pouco mais de quatro anos, de 2007 a 2011, nos governos Lula e Dilma Rousseff. Matéria exclusiva para assinantes.",
+    "relevance": 5
+  },
+  {
     "source": "Money Times",
     "title": "Dividendos da BB Seguridade (BBSE3) e Sanepar (SAPR11) e FII depachando agência do BB (BBSA3); o que bombou na semana?",
     "link": "https://www.moneytimes.com.br/dividendos-da-bb-seguridade-bbse3-e-sanepar-sapr11-e-fii-depachando-agencia-do-bb-bbsa3-o-que-bombou-na-semana/",
@@ -21,7 +45,13 @@
       "Economia"
     ],
     "summary": "A S&#038;P foi a primeira agência a retirar o grau de investimento do Brasil, em 2015; as demais fizeram o mesmo depois\nThe post Lula 4 começa: fiscal será fiel da balança para retomada de selo de bom pagador appeared first on InfoMoney.",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Money Times",
+        "link": "https://www.moneytimes.com.br/lula-4-comeca-sob-crivo-das-agencias-e-fiscal-definira-retomada-de-selo-de-bom-pagador/"
+      }
+    ]
   },
   {
     "source": "O Globo",
@@ -793,7 +823,13 @@
       "Politica"
     ],
     "summary": "Uma das principais lideranças do Senado Federal, a senadora Tereza Cristina (PP-MS) entra na disputa pela presidência da Casa, em 2027, em um movimento que desafia o seu próprio partido e divide o campo da direita.\nA federação formada por União Brasil e o Progressistas, partido d",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Valor Econômico",
+        "link": "https://valor.globo.com/politica/noticia/2026/12/20/tereza-cristina-diz-que-pode-atrair-senadores-que-no-votariam-em-marinho-na-disputa-pelo-comando-do-senado-leia-entrevista.ghtml"
+      }
+    ]
   },
   {
     "source": "Poder360",
@@ -3959,30 +3995,5 @@
         "link": "https://valor.globo.com/patrocinado/dino/noticia/2026/12/18/agilize-integra-servicos-ao-chatgpt-claude-e-gemini-1.ghtml"
       }
     ]
-  },
-  {
-    "source": "O Globo",
-    "title": "Justiça do Rio mantém restrições à produção de provas em ação que envolve Vorcaro e o Master",
-    "link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/justica-do-rio-mantem-restricoes-a-producao-de-provas-em-acao-que-envolve-vorcaro-e-o-master.ghtml",
-    "description": "A 47ª Vara Cível do TJRJ rejeitou, em decisão da na terça-feira, os embargos de declaração apresentados por investidores que buscam investigar possíveis irregularidades em operações financeiras envolvendo fundos ligados ao Banco Master. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-    "published": "2026-12-18T19:26:00+00:00",
-    "themes": [
-      "Mercado Financeiro",
-      "XP"
-    ],
-    "summary": "A 47ª Vara Cível do TJRJ rejeitou, em decisão da na terça-feira, os embargos de declaração apresentados por investidores que buscam investigar possíveis irregularidades em operações financeiras envolvendo fundos ligados ao Banco Master. Matéria exclusiva para assinantes. Para ter",
-    "relevance": 5
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "Justiça de MG suspende cautelar do TCE e libera andamento do licenciamento do Projeto Caldeira, da Meteoric",
-    "link": "https://valor.globo.com/empresas/noticia/2026/12/18/justica-de-mg-suspende-cautelar-do-tce-e-libera-andamento-do-licenciamento-do-projeto-caldeira-da-meteoric.ghtml",
-    "description": "O Tribunal de Justiça de Minas Gerais (TJ-MG) concedeu liminar em mandado de segurança para suspender os efeitos de uma decisão cautelar do Tribunal de Contas do Estado de Minas Gerais (TCE-MG) que havia paralisado o licenciamento ambiental do Projeto Caldeira, voltado à extração e ao beneficiamento de minerais de terras raras em Caldas (MG).\nA decisão, assinada pelo desembargador Alexandre Quintino Santiago, nesta sexta-feira (18), determina a retomada regular do Sistema de Licenciamento Ambiental (SLA) e do pedido de Licença de Instalação.\nNa origem do impasse, o tribunal de contas condicionou o avanço do processo a exigências técnicas, como estudos sobre impactos cumulativos e sinérgicos ligados ao passivo ambiental da Unidade em Descomissionamento de Caldas (UDC-INB), manifestação sobre eventual fragmentação envolvendo o depósito Barra do Pacu e comunicação ao Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama) e à Indústrias Nucleares do Brasil (INB).\nAo analisar o pedido da Meteoric Caldeira Mineração, o desembargador entendeu, em juízo preliminar, que o TCE-MG extrapolou os limites constitucionais do controle externo. Segundo o despacho, a prerrogativa de sustar atos administrativos é excepcional e se volta sobretudo a despesas, contratos ou prejuízo direto ao erário, sem que houvesse demonstração individualizada de dano patrimonial na decisão impugnada.\nO TCE-MG  e sua presidência têm prazo de dez dias para prestar informações. O governo do Estado Minas Gerais, a Advocacia-Geral do Estado e a Fundação Estadual do Meio Ambiente (Feam) foram cientificados ou intimados para conhecimento e cumprimento, e o Ministério Público terá vista do processo por dez dias após o encerramento do prazo inicial.",
-    "published": "2026-12-18T19:24:49+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "O Tribunal de Justiça de Minas Gerais (TJ-MG) concedeu liminar em mandado de segurança para suspender os efeitos de uma decisão cautelar do Tribunal de Contas do Estado de Minas Gerais (TCE-MG) que havia paralisado o licenciamento ambiental do Projeto Caldeira, voltado à extração",
-    "relevance": 5
   }
 ]
