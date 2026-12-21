@@ -118,7 +118,13 @@
       "Politica"
     ],
     "summary": "Por conta das fortes chuvas que caíram no estado do Mato Grosso do Sul,  40 municípios decretaram situação de emergência  ou de calamidade. Desse total, o governo federal já reconheceu a situação crítica em nove.  Há ainda registros de 44 cidades com áreas isoladas por conta de i",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Poder360",
+        "link": "https://www.poder360.com.br/poder-sustentavel/metade-dos-municipios-do-ms-decreta-emergencia-apos-chuvas/"
+      }
+    ]
   },
   {
     "source": "Estadão",
