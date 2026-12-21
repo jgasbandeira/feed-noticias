@@ -1,5 +1,18 @@
 [
   {
+    "source": "Estadão",
+    "title": "Adiamento da reforma tributária pode custar até R$ 11,3 bi aos cofres do governo federal em 2027",
+    "link": "https://www.estadao.com.br/economia/adiamento-da-reforma-tributaria-pode-custar-ate-r-113-bi-aos-cofres-do-governo-federal-em-2027/",
+    "description": "",
+    "published": "2026-12-21T02:30:50+00:00",
+    "themes": [
+      "Economia",
+      "Politica"
+    ],
+    "summary": "Adiamento da reforma tributária pode custar até R$ 11,3 bi aos cofres do governo federal em 2027",
+    "relevance": 5
+  },
+  {
     "source": "Folha",
     "title": "Com férias adiadas, ministros do STF podem julgar adiamento da reforma tributária nesta semana",
     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/com-ferias-adiadas-ministros-do-stf-podem-julgar-adiamento-da-reforma-tributaria-nesta-semana.shtml",
@@ -3924,17 +3937,5 @@
         "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/em-queda-industria-de-transformacao-deve-ter-2027-mais-dificil-com-juros-altos-e-importados.shtml"
       }
     ]
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "BB Seguridade vai destinar 100% do lucro de 2026 ao pagamento de dividendos",
-    "link": "https://valor.globo.com/financas/noticia/2026/12/18/bb-seguridade-vai-destinar-100percent-do-lucro-de-2026-ao-pagamento-de-dividendos.ghtml",
-    "description": "O conselho de administração da BB Seguridade aprovou nesta sexta-feira (18) a destinação de 100% do lucro da companhia em 2026 ao pagamento de dividendos.\n\nO pagamento deve ocorrer em até 60 dias após a divulgação dos resultados do exercício de 2026, prevista para o dia 15 de fevereiro.\n\nO valor por ação, a data de pagamento e a data a partir da qual as ações serão negociadas na condição “ex-dividendos” serão informados por meio de aviso aos acionistas.\nSede do Banco do Brasil (BB), em Brasília\nDivulgação/BB",
-    "published": "2026-12-18T21:55:33+00:00",
-    "themes": [
-      "Mercado Financeiro"
-    ],
-    "summary": "O conselho de administração da BB Seguridade aprovou nesta sexta-feira (18) a destinação de 100% do lucro da companhia em 2026 ao pagamento de dividendos.\n\nO pagamento deve ocorrer em até 60 dias após a divulgação dos resultados do exercício de 2026, prevista para o dia 15 de fev",
-    "relevance": 5
   }
 ]
