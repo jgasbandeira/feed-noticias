@@ -1,5 +1,29 @@
 [
   {
+    "source": "Valor Econômico",
+    "title": "Senado aprova criação de 48 cargos de desembargador federal",
+    "link": "https://valor.globo.com/politica/noticia/2026/12/21/senado-aprova-criao-de-48-cargos-de-desembargador-federal.ghtml",
+    "description": "O plenário do Senado aprovou, nesta segunda-feira (21), um projeto de lei que cria 48 cargos de desembargador nos Tribunais Regionais Federais (TRFs). O texto agora vai à sanção do presidente Luiz Inácio Lula da Silva (PT).\n\nA proposta original tramitava no Congresso há 12 anos e também foi aprovada pela Câmara nesta segunda-feira. Apresentada pelo Superior Tribunal de Justiça (STJ) em 2014, a proposta previa a criação de 82 cargos. O relator da matéria na Câmara, deputado João Carlos Bacelar (PL-BA), contudo, acatou uma emenda que reduziu o número de vagas para 48.\n\nA distribuição dos novos cargos será feita da seguinte forma: 21 no Tribunal Regional Federal da 1ª Região (TRF-1); nove no TRF-4; oito no TRF-3; seis no TRF-5; e quatro no TRF-2.\n\nAlém das vagas para desembargadores, o projeto prevê a criação de centenas de cargos efetivos e comissionados para ampliar a estrutura dos tribunais. Somente no TRF-1, estão previstas 957 novas vagas. Segundo o texto, a implantação dos cargos e funções ocorrerá de forma gradual, de acordo com as necessidades de cada tribunal.\n\nAinda não há estimativa atualizada sobre o impacto financeiro da medida, uma vez que esse cálculo foi feito sobre a proposição original, que criava 82 cargos. Os gastos desse texto de 2014 estavam previstos em R$ 266,91 milhões por ano.\n\nMesmo sem estimativa de impacto, a proposta foi criticada por senadores de oposição ao governo. \"Eu não tenho como votar a favor. Aqui é uma matéria em que são 48 desembargadores a mais, são mais de 1,5 mil cargos técnicos a mais, num momento, que a gente vive aperto no Brasil, tentando enxugar, à beira de uma recessão, e a gente vê um aumento desse. Quem vai pagar a conta a gente sabe quem é: é a população brasileira\", disse o senador Eduardo Girão (Novo-CE) durante a discussão em plenário.\n\nA aprovação do projeto ocorre em meio ao debate sobre os supersalários no Judiciário. Na semana passada, o governo afirmou que enviaria ao Congresso uma proposta para regulamentar o tema e estabelecer limites para os pagamentos. Com o fim dos trabalhos do Legislativo amanhã (22), a discussão foi adiada para o próximo ano.\n\nPlenário do Senado Federal\nCarlos Moura/Agência Senado",
+    "published": "2026-12-21T23:24:45+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "O plenário do Senado aprovou, nesta segunda-feira (21), um projeto de lei que cria 48 cargos de desembargador nos Tribunais Regionais Federais (TRFs). O texto agora vai à sanção do presidente Luiz Inácio Lula da Silva (PT).\n\nA proposta original tramitava no Congresso há 12 anos e",
+    "relevance": 5
+  },
+  {
+    "source": "Valor Econômico",
+    "title": "Ações da GM sobem mais de 7% em estreia no Nasdaq 100",
+    "link": "https://valor.globo.com/empresas/noticia/2026/12/21/aes-da-gm-sobem-mais-de-7-pontos-percentuais-em-estreia-no-nasdaq-100.ghtml",
+    "description": "O mercado de ações é um bom avaliador de valor no longo prazo. No curto prazo, porém, qualquer coisa pode acontecer. Basta observar o desempenho das ações da General Motors (GM) e da Anthropic depois que ambas passaram a integrar o Nasdaq 100 nesta segunda-feira (21).\n Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+    "published": "2026-12-21T23:00:19+00:00",
+    "themes": [
+      "Mercado Financeiro"
+    ],
+    "summary": "O mercado de ações é um bom avaliador de valor no longo prazo. No curto prazo, porém, qualquer coisa pode acontecer. Basta observar o desempenho das ações da General Motors (GM) e da Anthropic depois que ambas passaram a integrar o Nasdaq 100 nesta segunda-feira (21).\n Matéria ex",
+    "relevance": 5
+  },
+  {
     "source": "Folha",
     "title": "Senado amplia papel de associações em negociação coletiva de servidores, e texto volta à Câmara",
     "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/senado-amplia-papel-de-associacoes-em-negociacao-coletiva-de-servidores-e-texto-volta-a-camara.shtml",
@@ -186,6 +210,10 @@
       {
         "source": "Valor Econômico",
         "link": "https://valor.globo.com/politica/noticia/2026/12/21/mendonca-autoriza-abertura-de-inquerito-contra-hugo-motta-no-caso-master.ghtml"
+      },
+      {
+        "source": "G1 - Política",
+        "link": "https://g1.globo.com/politica/noticia/2026/12/21/mendonca-autoriza-abertura-de-inquerito-para-investigar-hugo-motta-presidente-da-camara-e-vorcaro.ghtml"
       }
     ]
   },
@@ -1502,6 +1530,10 @@
       {
         "source": "Estadão",
         "link": "https://www.estadao.com.br/economia/fux-acompanha-toffoli-e-endossa-acordo-que-adia-reforma-tributaria-para-1-de-marco-de-2027/"
+      },
+      {
+        "source": "Money Times",
+        "link": "https://www.moneytimes.com.br/fux-acompanha-toffoli-e-endossa-acordo-que-adia-reforma-tributaria-para-1o-de-marco-de-2027/"
       }
     ]
   },
@@ -3983,30 +4015,6 @@
       "Politica"
     ],
     "summary": "A dois dias do início do recesso legislativo, deputados devem votar, nesta segunda-feira (21), o projeto de lei que cria o marco regulatório da inteligência artificial (IA). A proposta, defendida pelo governo, estava parada na Câmara dos Deputados e voltou ao centro das discussõe",
-    "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "Permanente comparação entre os feitos de Flamengo e Palmeiras tem efeitos colaterais",
-    "link": "https://oglobo.globo.com/esportes/carlos-eduardo-mansur/coluna/2026/12/permanente-comparacao-entre-os-feitos-de-flamengo-e-palmeiras-tem-efeitos-colaterais.ghtml",
-    "description": "O fim da temporada traz consigo um produto da nossa permanente insaciedade. Cada campeonato consagra um campeão e deixa outros times sem taça. Chega o fim do ano e, em teoria, todas as nossas dúvidas sobre o sucesso ou fracasso das equipes estão respondidas. Mas não nos basta.\nEste 2026 trouxe de volta a fútil discussão sobre qual teria sido o “time do ano”. É justo reconhecer que o debate ocupa tempo nas mesas redondas e entretém o público. Mas é preciso reconhecer que esse é um título que inventamos para quando já não há mais nada a ser discutido no campo. Acima de tudo, é também resultado da forma como vivemos a rivalidade entre Flamengo e Palmeiras. Alguém precisa sair ganhador quando as partidas deixam de existir e entra em cena o recesso futebolístico. Precisamos de um decreto sobre quem ganhou e quem perdeu neste permanente estado de polarização que se tornou a vida dos dois rivais.\nO mais fascinante é como dedicamos tempo a uma premiação virtual em que ninguém sabe ao certo o que se pretende premiar. É o time que ganhou a taça mais cobiçada? Se é disso que se fala, o vencedor da Libertadores será sempre o time do ano? No caso atual, o Palmeiras será o ganhador, ainda por cima com uma Copa do Brasil para acrescentar ao cartel. Ou vamos nomear vencedor o time que jogou melhor mais vezes, que encantou de forma mais frequente? Então este foi o Flamengo, justo vencedor na maratona de 38 rodadas do Brasileiro. Haverá quem defenda que nada supera o peso histórico de uma taça continental na vida de um clube, e haverá quem argumente que é possível progredir nas Copas com pragmatismo e eficiência, seja no tempo normal ou nos pênaltis, ou que o Brasileiro é tecnicamente o torneio mais duro.\nNo fim, o que realmente se extrai desse debate é como a permanente comparação entre os feitos dos dois clubes mais ricos do país tem efeitos colaterais. Se por um lado tem exigido que ambos subam o nível, por outro nos induziu a uma incapacidade de aceitar não o que eles vencem, mas o que eles deixam de vencer.\nO fato é que dezembro nos envolveu com uma discussão quase surrealista, sobre o tamanho do embaraço que a eliminação no Intercontinental, contra o Mamelodi Sundowns, teria causado ao ano do Palmeiras. Não parece razoável sugerir que se faça uma ressalva na temporada de um time campeão da copa nacional e da maior taça continental por causa de uma decisão por pênaltis num torneio que, embora capaz de marcar profundamente a história alviverde em caso de conquista, é uma armadilha do calendário. E o Palmeiras se exibiu bem no Catar.\nJá as celebrações da Libertadores vencida pelo rival conduziram o Flamengo campeão brasileiro a uma discussão sobre o desempenho nos jogos decisivos do torneio sul-americano. Um “por que não estamos lá?” Debateu-se pouco a saída de Leonardo Jardim, que, embora não provocada pela diretoria, parece não ter comovido a arquibancada. Por um instante, enquanto se discutia o campeonato não vencido, deixamos de lembrar o rolo compressor em que o time se transformou durante quase um turno inteiro de Brasileiro. E isso não é pouca coisa.\nTermina um 2026 que, novamente, foi um ano de dois times no Brasil. Já deveríamos estar acostumados. Mais do que a rivalidade, é o abismo econômico que nos coloca diante de um desafio: lidar com os títulos que Palmeiras ou Flamengo não ganharam.",
-    "published": "2026-12-21T07:30:00+00:00",
-    "themes": [
-      "Economia"
-    ],
-    "summary": "O fim da temporada traz consigo um produto da nossa permanente insaciedade. Cada campeonato consagra um campeão e deixa outros times sem taça. Chega o fim do ano e, em teoria, todas as nossas dúvidas sobre o sucesso ou fracasso das equipes estão respondidas. Mas não nos basta.\nEs",
-    "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "Azul Aqua Splash é alternativa para o vermelho e branco de Natal e réveillon",
-    "link": "https://oglobo.globo.com/ela/moda/noticia/2026/12/21/azul-aqua-splash-e-alternativa-para-o-vermelho-e-branco-de-natal-e-reveillon.ghtml",
-    "description": "Divulgada como a cor de 2027 pela Pantone no primeiro dia deste mês, o azul Aqua Splash já vinha dando sinais. Ao longo deste ano, circulou nas coleções de grifes internacionais, como Jacquemus, Valentino e Prada; por aqui, foi a principal escolha da Apartamento 03, Hisha e Artemisi e deu pivô no desfile da Animale. Agora, com o posto alcançado, surge como alternativa para o tradicional vermelho e branco, do Natal e do ano-novo. Segundo a Pantone, o azul-esverdeado, assim como suas derivações, “reflete a busca por renovação”. Diretora criativa da Cantão, Telma Azevedo aponta conexões: “Também tem tudo a ver com o verão brasileiro, em particular com o do Rio. No fim do ano, é comum a gente querer ficar perto da água e do mar. O azul representa esse desejo por natureza”, diz.\nLook da Apartamento 03\nZé Takahashi/Agência Fotosite\nO stylist Felipe Veloso acredita nas vibrações positivas. “O importante é que tenha um bom astral. Passamos por um ano tenso por causa das eleições presidenciais, foi uma situação dura para todos os lados. Agora, a gente tem que torcer para as coisas darem certo, e o Aqua é isso, traz essa energia”, reflete.\nLook Jacquemus\nGettyImages\nVestido Animale\nAgência Fotosite/Zé Takahashi\nComo mostram as passarelas, o azul pode ser usado no look total — muitas vezes, em camadas, transparências e texturas — e ser mixado com tons pouco óbvios como o roxo e lilás, outros queridinhos da temporada. \nDiretora criativa da Animale, Bel Yunes observa a tendência pela lente do comportamento. “Determinadas cores passam a fazer parte do inconsciente coletivo. Esse azul e suas derivações refletem o desejo por desaceleração. Nesta coleção, temos o turmalina, o vidro, o náutico... O que nos interessa também  é o ‘diálogo’ entre os tons”, diz.",
-    "published": "2026-12-21T07:30:00+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "Divulgada como a cor de 2027 pela Pantone no primeiro dia deste mês, o azul Aqua Splash já vinha dando sinais. Ao longo deste ano, circulou nas coleções de grifes internacionais, como Jacquemus, Valentino e Prada; por aqui, foi a principal escolha da Apartamento 03, Hisha e Artem",
     "relevance": 5
   }
 ]
