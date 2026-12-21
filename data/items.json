@@ -1,5 +1,29 @@
 [
   {
+    "source": "Financial Times",
+    "title": "Has Australia’s economic luck finally run out?",
+    "link": "https://www.ft.com/content/e3e83639-086c-47c1-97d6-02b31f2eb291?syn-25a6b1a6=1",
+    "description": "Inflation, rising interest rates, plunging house prices and low productivity paint a grim picture for 2027",
+    "published": "2026-12-21T00:40:10+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "Inflation, rising interest rates, plunging house prices and low productivity paint a grim picture for 2027",
+    "relevance": 5
+  },
+  {
+    "source": "O Globo",
+    "title": "Rodrigo Caetano priorizou projeto do Botafogo após conversar com Vasco, Galo, Corinthians, Grêmio e Inter; bastidores",
+    "link": "https://oglobo.globo.com/blogs/diogo-dantas/coluna/2026/12/rodrigo-caetano-priorizou-projeto-do-botafogo-apos-conversar-com-vasco-galo-corinthians-gremio-e-inter-bastidores.ghtml",
+    "description": "Com o acerto encaminhado com o Botafogo para ser o homem forte da SAF sob gestão da GDA, de Gabriel de Alba, Rodrigo Caetano priorizou o projeto alvinegro em detrimento de outras possibilidades.\nDesde que teve a saída da CBF definida, o executivo recebeu consultas e conversou com algumas equipes brasileiras e teve até a oportunidade de deixar o país. Mas a ideia inicial era fazer uma pausa.\nEntre os interessados, vieram Atlético-MG, Vasco, Corinthians, Grêmio e Inter. Fora do Brasil, um time dos Emirados Árabes e outro de Portugal. Nada convenceu Caetano, decepcionado com a ruptura no projeto da seleção brasileira até 2030.\nNo Vasco, houve tentativa por parte de membros da SAF e do associativo, mas os novos investidores não foram convencidos. No Galo, houve reuniões, mas não foram adiante. Os gaúchos nem isso.\nMas a possibilidade de liderar a reconstrução do Botafogo pesou em função do projeto apresentado pela GDA, que transmitiu seriedade através de Gabriel de Alba e seus interlocutores.\nHouve algumas conversas que mudaram os planos de Caetano. Mesmo na Série B, o Botafogo indicou  autonomia na reconstrução do clube, da diretoria, passando por treinador e elenco. \nUma das mais recentes provas do profissionalismo de volta foi um aporte financeiro para quitar os salários e direitos de imagem dos jogadores, que estavam com alguns dias de atraso neste mês de dezembro.  O outro foi a saída do clube social do dia a dia das decisões do futebol.",
+    "published": "2026-12-21T00:25:11+00:00",
+    "themes": [
+      "Mercado Financeiro"
+    ],
+    "summary": "Com o acerto encaminhado com o Botafogo para ser o homem forte da SAF sob gestão da GDA, de Gabriel de Alba, Rodrigo Caetano priorizou o projeto alvinegro em detrimento de outras possibilidades.\nDesde que teve a saída da CBF definida, o executivo recebeu consultas e conversou com",
+    "relevance": 5
+  },
+  {
     "source": "O Globo",
     "title": "Novo investidor do Vasco decide não seguir com o CEO Fred Luz",
     "link": "https://oglobo.globo.com/blogs/diogo-dantas/coluna/2026/12/novo-investidor-do-vasco-decide-nao-seguir-com-o-ceo-fred-luz.ghtml",
@@ -3916,30 +3940,5 @@
         "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/bc-limita-transferencias-de-dinheiro-recebido-a-noite-em-fins-de-semana-e-feriados.shtml"
       }
     ]
-  },
-  {
-    "source": "InfoMoney",
-    "title": "Ações nos EUA sobem pelo 3º dia consecutivo, mas Micron freia alta do setor de chips",
-    "link": "https://www.infomoney.com.br/mercados/acoes-nos-eua-sobem-pelo-3o-dia-consecutivo-mas-micron-freia-alta-do-setor-de-chips/",
-    "description": "Após o fechamento do mercado na quinta-feira, a Micron ⁠Technology divulgou ‌resultados do primeiro trimestre que superaram as estimativas, ⁠mas destacou desafios \nThe post Ações nos EUA sobem pelo 3º dia consecutivo, mas Micron freia alta do setor de chips appeared first on InfoMoney.",
-    "published": "2026-12-18T21:52:29+00:00",
-    "themes": [
-      "Mercado Financeiro"
-    ],
-    "summary": "Após o fechamento do mercado na quinta-feira, a Micron ⁠Technology divulgou ‌resultados do primeiro trimestre que superaram as estimativas, ⁠mas destacou desafios \nThe post Ações nos EUA sobem pelo 3º dia consecutivo, mas Micron freia alta do setor de chips appeared first on Info",
-    "relevance": 5
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "Fazenda diz que acordo para o BRB não faz União assumir obrigações financeiras",
-    "link": "https://valor.globo.com/financas/noticia/2026/12/18/fazenda-diz-que-acordo-para-o-brb-no-faz-unio-assumir-obrigaes-financeiras.ghtml",
-    "description": "O Ministério da Fazenda disse nesta sexta-feira (18) que a União não assume nenhuma obrigação financeira, patrimonial ou de crédito com o Distrito Federal com o acordo homologado pelo Supremo Tribunal Federal (STF) em socorro do Banco de Brasília (BRB). Em nota, o órgão disse que a solução foi construída pelo Ministério da Fazenda e pelo Banco Central (BC) com participação da governadora do Distrito Federal, Celina Leão (PP), para equacionar os passivos do banco regional.\n Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-    "published": "2026-12-18T21:50:37+00:00",
-    "themes": [
-      "Economia",
-      "Politica"
-    ],
-    "summary": "O Ministério da Fazenda disse nesta sexta-feira (18) que a União não assume nenhuma obrigação financeira, patrimonial ou de crédito com o Distrito Federal com o acordo homologado pelo Supremo Tribunal Federal (STF) em socorro do Banco de Brasília (BRB). Em nota, o órgão disse que",
-    "relevance": 5
   }
 ]
