@@ -1,5 +1,29 @@
 [
   {
+    "source": "Valor Econômico",
+    "title": "FT: Ações de fabricantes de chips caem com restrições dos EUA",
+    "link": "https://valor.globo.com/empresas/noticia/2026/12/22/ft-aes-de-fabricantes-de-chips-caem-com-restries-dos-eua.ghtml",
+    "description": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+    "published": "2026-12-23T00:52:06+00:00",
+    "themes": [
+      "Mercado Financeiro"
+    ],
+    "summary": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+    "relevance": 5
+  },
+  {
+    "source": "Poder360",
+    "title": "Associações cobram agilidade para definição do leilão do Tecon-10",
+    "link": "https://www.poder360.com.br/poder-infra/usuarios-cobram-agilidade-para-definicao-do-leilao-do-tecon-10/",
+    "description": "Exportadores criticam demora do Ministério de Portos e Aeroportos em enviar modelagem final à Antaq",
+    "published": "2026-12-23T00:44:26+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "Exportadores criticam demora do Ministério de Portos e Aeroportos em enviar modelagem final à Antaq",
+    "relevance": 5
+  },
+  {
     "source": "Poder360",
     "title": "Falhas expõem dados de 471 mil chaves Pix, diz Banco Central",
     "link": "https://www.poder360.com.br/poder-economia/falhas-expoem-dados-de-471-mil-chaves-pix-diz-banco-central/",
@@ -9,7 +33,13 @@
       "Economia"
     ],
     "summary": "Autoridade monetária comunicou que exposição atingiu informações de clientes da Neon Pagamentos S.A.",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Folha",
+        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/neon-tem-dados-cadastrais-de-471-mil-chaves-pix-expostos-em-incidente.shtml"
+      }
+    ]
   },
   {
     "source": "O Globo",
@@ -3269,6 +3299,10 @@
       {
         "source": "G1 - Política",
         "link": "https://g1.globo.com/politica/noticia/2026/12/22/flavio-bolsonaro-willer-tomaz-investigacoes.ghtml"
+      },
+      {
+        "source": "Valor Econômico",
+        "link": "https://valor.globo.com/politica/noticia/2026/12/22/flavio-bolsonaro-se-diz-vitima-de-perseguicao-apos-operacao-da-pf.ghtml"
       }
     ]
   },
@@ -4008,31 +4042,6 @@
       "Mercado Financeiro"
     ],
     "summary": "O futuro imaginado pelo desenho animado Jetsons, com carros voadores e robôs encarregados de todas as tarefas domésticas, ainda está distante de se tornar realidade para a maioria da população. Mas 2027 promete aproximar do cotidiano outras inovações que, até pouco tempo atrás, p",
-    "relevance": 5
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "Reforma tributária tem início adiado, mas cenário é incerto",
-    "link": "https://valor.globo.com/brasil/noticia/2026/12/22/reforma-tributaria-tem-inicio-adiado-mas-cenario-e-incerto.ghtml",
-    "description": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-    "published": "2026-12-22T08:00:00+00:00",
-    "themes": [
-      "Economia"
-    ],
-    "summary": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-    "relevance": 5
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "Mercado espera que Trabuco alinhe políticas fiscal e monetária",
-    "link": "https://valor.globo.com/publicacoes/especiais/tendencias-do-futuro/noticia/2026/12/22/mercado-espera-que-trabuco-alinhe-politicas-fiscal-e-monetaria.ghtml",
-    "description": "Roberto Padovani, economista-chefe do Banco BV, diz que sintonia na área econômica permitiria corte de juros\nCarol Carquejeiro/Valor\nAs expectativas para o desempenho da economia brasileira em 2027 têm se deteriorado nas últimas semanas, após o PIB do terceiro trimestre apresentar resultado mais fraco do que previam os analistas. Economistas veem a atividade estagnada no próximo ano, mas não descartam uma recessão. Câmbio depreciado, piora nas projeções inflacionárias e reforma tributária pesam sobre as perspectivas. O início da jornada 5x2, com o aval do Supremo Tribunal Federal (STF), adiciona incertezas ao cenário macroeconômico.\nA nova escala de trabalho deve ter efeito altista sobre os preços e dificultar o controle inflacionário. “Reduzir a jornada sem reduzir salários aumenta o custo do trabalho: cerca de 10% por hora para quem cumpre 44 horas, que são cerca de três quartos dos celetistas”, comenta Andréa Angelo, estrategista de inflação da Warren Investimentos. Um estudo proprietário da casa estima impacto acumulado entre 38 e 42 pontos-base no IPCA decorrente da mudança. “O pico da pressão em serviços aparece cerca de três meses após o choque, e metade do efeito só se dissipa depois de 14 meses. Incorporamos cerca de 0,3 p.p. ao IPCA de 2027, com risco de efeito maior e algum resíduo em 2028.” Na visão da economista, os impactos sobre o PIB e o emprego não são tão claros.\nA economia brasileira recuou 0,4% no terceiro trimestre de 2026, na comparação com o trimestre anterior. É a primeira queda nessa base de comparação desde junho de 2021. As projeções para o PIB foram revistas. “Quando você joga para baixo o PIB pela primeira vez desde a pandemia, com uma frustração no crescimento, você começa 2027 mais fraco, pelo carregamento estatístico. Há um incentivo a revisões generalizadas nas estimativas”, comenta Roberto Padovani, economista-chefe do Banco BV, que cortou sua projeção para o PIB neste ano de 1,8% para 1,6%. “Há riscos de nova queda no quarto trimestre, mas ainda projetamos estabilidade. Para o IPCA em 2027, projetamos 5,5%.”\nUm cenário de recessão técnica - dois trimestres consecutivos de queda do PIB - não é descartado por Claudio Ferraz, economista-chefe da Galapagos Capital. “Nossa visão ainda é de PIB zerado. Houve impulsos monetários na reta final do ciclo eleitoral. O cenário sugere 2027 sem crescimento econômico, com uma cauda de riscos mais intensa no sentido de baixa do que de alta.”\nUma mudança no cenário, com inflação em alta e Selic mantida em 13,75% ao ano, dependeria da adoção de medidas fiscais críveis pelo novo ministro da Fazenda, Luiz Carlos Trabuco. A aprovação, no Congresso, da PEC 26/2026, que reúne medidas de contenção de despesas do pacote fiscal do governo, é considerada por especialistas um bom sinal, mas insuficiente.\nO plano fiscal vai na direção certa, porque mira o centro da meta em 2027”\n“Para estabilizar a dívida, o ideal é um superávit perto de 3,5%, mas, se o governo trabalha com 1,5%, já ajuda. O importante é ter credibilidade”, explica Padovani. Para o economista, pela primeira vez em anos, o cenário sugere políticas fiscal e monetária caminhando na mesma direção. No período recente, enquanto o governo adotava uma postura fiscal expansionista, injetando dinheiro e estimulando a demanda, o Banco Central mantinha uma política monetária contracionista, com juros altos para frear a economia. “Se trabalharem em sintonia, cai o nível de incerteza e permite uma apreciação cambial. No segundo semestre de 2027, é possível pensar em corte de juros.”\nPara Angelo, um alinhamento entre as políticas fiscal e monetária ainda é incerto. “A confirmação de Trabuco afastou os riscos de cauda e fez a curva de juros devolver o prêmio fiscal acumulado após as eleições”, afirma. No pior momento, a curva de juros futuros chegou a precificar altas da Selic ao longo de todo o ano de 2027. “Hoje, é compatível com cortes a partir do segundo semestre. O plano fiscal vai na direção certa, porque mira o centro da meta em 2027 e reduz parte da rigidez do orçamento. Ainda assim, o superávit efetivo seria de apenas 0,05% do PIB, insuficiente para estabilizar a dívida.”\nA avaliação de Ferraz é semelhante. Para ele, a nomeação de Trabuco retira riscos de adoção de políticas econômicas mais heterodoxas. “Contribui para a percepção de que será uma equipe técnica.” Um dos principais nomes da equipe de Trabuco já confirmados é Felipe Salto, que ocupava o cargo de economista-chefe da Warren Investimentos. “Se tivermos confiança de que ele possa entregar medidas fiscais que desenhem uma trajetória da dívida mais sustentável, o cenário pode mudar.”\nOutro fator que dificulta o controle inflacionário é o câmbio. Na última reunião do ano, o Federal Reserve elevou a taxa básica em 0,25 ponto percentual, e sinalizou novas altas. “É um desafio adicional. O cenário americano pode manter o dólar forte”, comenta Ferraz.",
-    "published": "2026-12-22T08:00:00+00:00",
-    "themes": [
-      "Economia",
-      "Politica"
-    ],
-    "summary": "Roberto Padovani, economista-chefe do Banco BV, diz que sintonia na área econômica permitiria corte de juros\nCarol Carquejeiro/Valor\nAs expectativas para o desempenho da economia brasileira em 2027 têm se deteriorado nas últimas semanas, após o PIB do terceiro trimestre apresenta",
     "relevance": 5
   }
 ]
