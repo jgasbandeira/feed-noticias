@@ -1205,20 +1205,6 @@
     "relevance": 5
   },
   {
-    "source": "Money Times",
-    "title": "Trabuco escolhe Samuel Pessôa e Santoro para compor sua equipe, segundo fontes",
-    "link": "https://www.moneytimes.com.br/trabuco-escolhe-samuel-pessoa-e-santoro-para-compor-sua-equipe-segundo-fontes/",
-    "description": "O economista Samuel Pessôa integrará a equipe do futuro ministro da Fazenda, Luiz Carlos Trabuco, à frente da Secretaria de Política Econômica (SPE), segundo pessoas a par do assunto. Pesquisador do Instituto Brasileiro de Economia da Fundação Getulio Vargas (FGV Ibre) e do BTG Pactual, Pessôa é um dos economistas mais conhecidos do país nos [&#8230;]",
-    "published": "2026-12-23T11:25:52+00:00",
-    "themes": [
-      "Economia",
-      "Politica",
-      "XP"
-    ],
-    "summary": "O economista Samuel Pessôa integrará a equipe do futuro ministro da Fazenda, Luiz Carlos Trabuco, à frente da Secretaria de Política Econômica (SPE), segundo pessoas a par do assunto. Pesquisador do Instituto Brasileiro de Economia da Fundação Getulio Vargas (FGV Ibre) e do BTG P",
-    "relevance": 5
-  },
-  {
     "source": "InfoMoney",
     "title": "Axia Energia (AXIA3) aprova resgate de R$ 2,2 bilhões em ações preferenciais",
     "link": "https://www.infomoney.com.br/mercados/axia-energia-axia3-aprova-resgate-de-r-22-bilhoes-em-acoes-preferenciais/",
@@ -3939,6 +3925,24 @@
     ],
     "summary": "O câncer não se manifesta da mesma maneira em todas as pessoas. Mesmo quando atingem um mesmo órgão, tumores podem apresentar características biológicas e moleculares distintas, influenciando seu comportamento, sua evolução e a resposta aos tratamentos. Com o avanço da medicina d",
     "relevance": 5
+  },
+  {
+    "source": "Estadão",
+    "title": "Trabuco escolhe Samuel Pessôa para a Secretaria de Política Econômica e Santoro para nº 2 da pasta",
+    "link": "https://www.estadao.com.br/economia/trabuco-samuel-pessoa-secretaria-politica-economica-fazenda/",
+    "description": "",
+    "published": "2026-12-22T19:20:36+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "Trabuco escolhe Samuel Pessôa para a Secretaria de Política Econômica e Santoro para nº 2 da pasta",
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Money Times",
+        "link": "https://www.moneytimes.com.br/trabuco-escolhe-samuel-pessoa-e-santoro-para-compor-sua-equipe-segundo-fontes/"
+      }
+    ]
   },
   {
     "source": "Valor Econômico",
