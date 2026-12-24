@@ -1,5 +1,17 @@
 [
   {
+    "source": "Folha",
+    "title": "Seus investimentos superam a inflação, mas será que preservam seu poder de compra?",
+    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/blogs/de-grao-em-grao/2026/12/seus-investimentos-superam-a-inflacao-mas-sera-que-preservam-seu-poder-de-compra.shtml",
+    "description": "É possível que seus investimentos superem a inflação todos os anos e, ainda assim, você esteja perdendo capacidade financeira para realizar seus objetivos. Isso ocorre porque os preços dos bens e serviços que você pretende adquirir no futuro não necessariamente evoluem no mesmo ritmo da inflação oficial.\nLeia mais (12/24/2026 - 18h00)",
+    "published": "2026-12-24T21:00:00+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "É possível que seus investimentos superem a inflação todos os anos e, ainda assim, você esteja perdendo capacidade financeira para realizar seus objetivos. Isso ocorre porque os preços dos bens e serviços que você pretende adquirir no futuro não necessariamente evoluem no mesmo r",
+    "relevance": 5
+  },
+  {
     "source": "Valor Econômico",
     "title": "Atrasos e cancelamentos de voos provocam tumulto em Guarulhos na véspera de Natal",
     "link": "https://valor.globo.com/empresas/noticia/2026/12/24/atrasos-e-cancelamentos-de-voos-provocam-tumulto-em-guarulhos-na-vspera-de-natal.ghtml",
@@ -666,7 +678,13 @@
       "Mercado Financeiro"
     ],
     "summary": "O conselho de administração da Equatorial (EQTL3) aprovou acordo que prevê investimento de R$ 3,2 bilhões do Itaú Unibanco na Equatorial Distribuição, conforme a ata da reunião realizada na quarta-feira. Pelo acordo, o Itaú subscreverá 799.585.007 ações preferenciais classe &#822",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Valor Econômico",
+        "link": "https://valor.globo.com/empresas/noticia/2026/12/24/conselho-da-equatorial-aprova-investimento-de-r-32-bi-do-ita-em-subsidiria-de-distribuio.ghtml"
+      }
+    ]
   },
   {
     "source": "Valor Econômico",
@@ -4020,36 +4038,5 @@
     ],
     "summary": "Um caça da Força Aérea finlandesa abateu nesta quarta-feira uma suposta “aeronave não tripulada” sobre a região central da Finlândia, informaram as Forças Armadas do país, no mais recente incidente de segurança envolvendo drones a afetar a região nórdico-báltica neste ano.\n\nA For",
     "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "PF indicia Paulo Guedes por ajudar a captar clientes para suposto esquema de fraude em criptoativos",
-    "link": "https://oglobo.globo.com/economia/noticia/2026/12/23/pf-indicia-paulo-guedes-por-ajudar-a-captar-clientes-para-suposto-esquema-de-fraude-em-criptoativos.ghtml",
-    "description": "A Polícia Federal indiciou o ex-ministro da Fazenda Paulo Guedes e outras 14 pessoas em um inquérito que apura um suposto esquema de fraude por meio da captação de investimentos em criptoativos. Relatório da investigação, obtido pelo GLOBO, aponta que Guedes praticou crime contra o sistema financeiro ao ofertar ou negociar irregularmente títulos de valores mobiliários. A pena prevista para esse delito é de prisão de 2 a 8 anos, além de multa. \nProcurado sobre o indiciamento por meio da sua assessoria e defesa, o ex-ministro ainda não se manifestou. Em nota divulgada no início do mês, quando a investigação foi revelada, a defesa de Guedes afirmou que a PG&amp;A, empresa de consultoria da qual é sócio, \"prestou serviços de análise de cenário macroeconômico totalmente dentro da legalidade, observando os mais rigorosos critérios de compliance e boa governança\" à empresa alvo da operação. \"A tentativa de atribuir atividades ilícitas à PG&amp;A é insustentável\", diz o texto. \nO documento da PF afirma que Guedes participou de ações que ajudaram a captar novos clientes e validar a reputação da empresa Onil - pivô do suposto esquema fraudulento. A investigação diz que ele foi renumerado por esse trabalho em um contrato firmado com a sua consultoria no valor de R$ 10,8 milhões.  \n“A análise, ainda parcial, do material arrecadado permitiu identificar elementos documentais de especial relevância para a individualização da responsabilidade penal de PAULO GUEDES no contexto da OPERAÇÃO IZNOP, sobretudo no que diz respeito ao elemento subjetivo de sua atuação junto à estrutura empresarial capitaneada por FABIO LINO DE ALMEIDA”, diz trecho do relatório da PF, assinado em 22 de dezembro. A investigação foi concluída nessa data e encaminhada ao Ministério Público Federal. \nO empresário Fabio Lino é apontado pela PF como o líder do grupo Onil, suspeito de operacionalizar o esquema que movimentou bilhões de reais com falsas de promessas de investimentos em 19 cidades de 5 estados. Ele também foi indiciado no relatório pelo crime contra o sistema financeiro e lavagem transnacional de dinheiro relacionada à aquisição de uma aeronave. \nDe acordo com as investigações, os empresários alvos da PF ganhavam dinheiro por meio de uma estratégia similar à adotada nas \"pirâmides financeiras\", sobretudo no chamado \"esquema Ponzi\". Neste modelo, o lucro é obtido com a entrada de recursos de novos participantes, mas sem a obrigação de eles recrutarem novos membros como ocorre no esquema clássico de pirâmide. \n“O que se lhe atribui (a Guedes) é a contribuição pessoal, voluntária e economicamente interessada à continuidade da oferta de produtos de investimento cuja natureza conhecia, em contexto de expressa restrição regulatória, mediante atuação coordenada com FABIO LINO DE ALMEIDA em atividades destinadas à captação de novos recursos”, diz o relatório da PF.\nSegundo a PF, o grupo investigado montou uma estrutura para oferecer ao público produtos de investimento do mercado de criptoativos que tinham rentabilidade elevada. Esses produtos tinham características de valores mobiliários, mas eram comercializados sem a autorização da Comissão de Valores Mobiliários (CVM).",
-    "published": "2026-12-23T14:34:30+00:00",
-    "themes": [
-      "Politica",
-      "Mercado Financeiro"
-    ],
-    "summary": "A Polícia Federal indiciou o ex-ministro da Fazenda Paulo Guedes e outras 14 pessoas em um inquérito que apura um suposto esquema de fraude por meio da captação de investimentos em criptoativos. Relatório da investigação, obtido pelo GLOBO, aponta que Guedes praticou crime contra",
-    "relevance": 5,
-    "related": [
-      {
-        "source": "InfoMoney",
-        "link": "https://www.infomoney.com.br/politica/pf-indicia-paulo-guedes-em-investigacao-sobre-suposta-fraude-com-criptoativos/"
-      },
-      {
-        "source": "Poder360",
-        "link": "https://www.poder360.com.br/poder-justica/pf-indicia-paulo-guedes-em-investigacao-sobre-fraude-com-criptoativos/"
-      },
-      {
-        "source": "Folha",
-        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/paulo-guedes-e-indiciado-pela-pf-em-investigacao-sobre-fraudes-em-criptomoedas.shtml"
-      },
-      {
-        "source": "Valor Econômico",
-        "link": "https://valor.globo.com/financas/noticia/2026/12/23/pf-indicia-paulo-guedes-por-suposto-esquema-de-pirmide-financeira-com-criptoativos.ghtml"
-      }
-    ]
   }
 ]
