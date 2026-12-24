@@ -1,5 +1,18 @@
 [
   {
+    "source": "O Globo",
+    "title": "Após EUA anunciar extensão de trégua comercial, China ameaça retaliar restrições tecnológicas: 'práticas equivocadas'",
+    "link": "https://oglobo.globo.com/economia/noticia/2026/12/24/apos-eua-anunciar-extensao-de-tregua-comercial-china-ameaca-retaliar-restricoes-tecnologicas-praticas-equivocadas.ghtml",
+    "description": "Horas depois de o secretário do Tesouro americano, Scott Bessent, afirmar que os Estados Unidos e a China vão prorrogar por seis meses a trégua comercial que expiraria em janeiro, Pequim subiu o tom na direção contrária.  \nO governo de Xi Jinping ameaçou retaliar os Estados Unidos por causa de uma legislação que endurece os controles sobre as exportações de semicondutores, principalmente os chips de alta performance para inteligência artificial (IA), abrindo a possibilidade de uma nova rodada de tensões comerciais entre os dois países, apesar das garantias da Casa Branca de que Washington e Pequim estão prorrogando a suspensão das sanções.\nEm alfinetada a Taiwan, Trump aponta China como líder na fabricação de chips\nAlvos do tarifaço de Trump, Brasil e Canadá abrem negociação comercial e selam parceria com México\n\"Se os EUA insistirem em agir por conta própria, a China adotará medidas de retaliação com determinação para defender firmemente sua soberania nacional, sua segurança e seus interesses de desenvolvimento\", diz um comentário publicado nesta quinta-feira no Diário do Povo, principal jornal do Partido Comunista chinês.\nO artigo pede que os EUA “interrompam imediatamente suas práticas equivocadas”. O texto foi publicado sob o pseudônimo Zhong Sheng, cuja pronúncia em chinês é idêntica à da expressão “Voz da China” e que é frequentemente usado para transmitir as posições de Pequim sobre política externa.\nInitial plugin text\nCom a mais recente prorrogação da trégua comercial, Washington e Pequim terão até 10 de julho para resolver questões espinhosas, entre elas a legislação aprovada por unanimidade pelo Congresso americano para endurecer os controles sobre as exportações de tecnologias avançadas de microchips. \nO presidente Donald Trump sinalizou que está inclinado a vetar o projeto. Ele manifestou preocupação de que a legislação possa afetar negativamente as fabricantes de chips, a economia e as relações entre os EUA e a China.\nNa semana passada, Pequim já havia alertado que adotaria contramedidas “para salvaguardar sua soberania, segurança e interesses de desenvolvimento” caso os EUA levem adiante a legislação.\nA nova legislação americana prejudicará as indústrias globais de chips e de inteligência artificial e afetará os interesses das próprias empresas americanas, segundo o comentário do Diário do Povo. O texto também cita a oposição de entidades empresariais dos EUA e as preocupações manifestadas por aliados americanos, entre eles a União Europeia, a Holanda e o Japão.\nA tensão sobe em um momento em que controles mais rígidos sobre as exportações de tecnologia avançada surgem nos EUA após um escândalo envolvendo o CEO da Nvidia, Jensen Huang. \nEle deixou brevemente o comando da fabricante de chips após admitir ter tido um relacionamento extraconjugal com Alice Huang, ex-executiva da Megaspeed International, que algumas autoridades americanas apontam como espiã chinesa. Sediada em Cingapura, a Megaspeed era cliente da Nvidia e se tornou suspeita de desviar chips de IA da companhia americana para a China.",
+    "published": "2026-12-24T04:08:07+00:00",
+    "themes": [
+      "Economia",
+      "Politica"
+    ],
+    "summary": "Horas depois de o secretário do Tesouro americano, Scott Bessent, afirmar que os Estados Unidos e a China vão prorrogar por seis meses a trégua comercial que expiraria em janeiro, Pequim subiu o tom na direção contrária.  \nO governo de Xi Jinping ameaçou retaliar os Estados Unido",
+    "relevance": 5
+  },
+  {
     "source": "Valor Econômico",
     "title": "Investidores estrangeiros compram ações japonesas no maior valor em 13 anos",
     "link": "https://valor.globo.com/financas/noticia/2026/12/24/investidores-estrangeiros-compram-aes-japonesas-no-maior-valor-em-13-anos.ghtml",
@@ -4116,20 +4129,6 @@
       "Mercado Financeiro"
     ],
     "summary": "Casamento de IA\nA Anthropic atualizou as normas que regem seus modelos de inteligência artificial para controlar as ações dos agentes quando trabalham em grupo e evitar que saiam do controle. A medida foi tomada após a concorrente OpenAI suspender o desenvolvimento de um modelo e",
-    "relevance": 5
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "Trabuco avança na definição da equipe, que deverá ter Pessôa, Santoro, Laura Carvalho e Borges",
-    "link": "https://valor.globo.com/impresso/noticia/2026/12/23/trabuco-avanca-na-definicao-da-equipe-que-devera-ter-pessoa-santoro-laura-carvalho-e-borges.ghtml",
-    "description": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, avançou na definição dos nomes que deverão compor a sua equipe. Para a Secretaria de Política Econômica (SPE), o indicado deve ser Samuel Pessôa, pesquisador de perfil mais liberal do Instituto Brasileiro de Economia da Fundação Getulio Vargas (FGV Ibre) e do BTG Pactual. O ministro dos Transportes, George Santoro, ex-secretário da Fazenda de Alagoas, deverá assumir a secretaria-executiva da pasta. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-    "published": "2026-12-23T08:00:00+00:00",
-    "themes": [
-      "Economia",
-      "Politica",
-      "XP"
-    ],
-    "summary": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, avançou na definição dos nomes que deverão compor a sua equipe. Para a Secretaria de Política Econômica (SPE), o indicado deve ser Samuel Pessôa, pesquisador de perfil mais liberal do Instituto Brasileiro de Economia da Fundação ",
     "relevance": 5
   }
 ]
