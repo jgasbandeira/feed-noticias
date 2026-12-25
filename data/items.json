@@ -805,7 +805,13 @@
       "Economia"
     ],
     "summary": "O presidente do Banco do Japão, Kazuo Ueda, afirmou nesta quinta-feira (24) que a forte demanda global por IA (inteligência artificial) está pressionando a inflação doméstica e que os desdobramentos do setor estarão entre os principais fatores que determinarão o momento e o ritmo",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Poder360",
+        "link": "https://www.poder360.com.br/poder-internacional/avanco-da-ia-eleva-precos-e-pesa-nos-juros-do-japao-diz-ueda/"
+      }
+    ]
   },
   {
     "source": "O Globo",
@@ -1256,6 +1262,10 @@
       {
         "source": "Valor Econômico",
         "link": "https://valor.globo.com/politica/noticia/2026/12/24/gonet-pede-que-fachin-reassuma-investigacoes-do-caso-master.ghtml"
+      },
+      {
+        "source": "Poder360",
+        "link": "https://www.poder360.com.br/poder-justica/fachin-diz-que-analisara-pedido-da-pgr-para-reassumir-caso-master/"
       }
     ]
   },
