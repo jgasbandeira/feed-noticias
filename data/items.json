@@ -1,5 +1,17 @@
 [
   {
+    "source": "O Globo",
+    "title": "Do preço dos alimentos às aposentadorias: os desafios por trás das promessas de Lula",
+    "link": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/do-preco-dos-alimentos-as-aposentadorias-os-desafios-por-tras-das-promessas-de-lula.ghtml",
+    "description": "O presidente Lula, em seu pronunciamento de Natal à nação na noite desta quinta-feira, reconheceu que o custo de vida está alto e se comprometeu a reduzir os preços dos alimentos. É possível que, com o fim dos efeitos do El Niño, em março, haja até deflação no segundo trimestre, período em que os alimentos costumam ficar sazonalmente mais baratos. No entanto, é preciso ter muito cuidado quando se fala em inflação de alimentos, pois em tempo de extremos climáticos não é difícil que esse cenário seja alterado. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+    "published": "2026-12-25T18:45:04+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "O presidente Lula, em seu pronunciamento de Natal à nação na noite desta quinta-feira, reconheceu que o custo de vida está alto e se comprometeu a reduzir os preços dos alimentos. É possível que, com o fim dos efeitos do El Niño, em março, haja até deflação no segundo trimestre, ",
+    "relevance": 5
+  },
+  {
     "source": "InfoMoney",
     "title": "Condenada à morte, ex-premiê de Bangladesh planeja voltar ao país na segunda",
     "link": "https://www.infomoney.com.br/mundo/sheikh-hasina-ex-premie-bangladesh-retorno-pena-de-morte/",
@@ -33,7 +45,13 @@
       "Economia"
     ],
     "summary": "Companhia pede economia de água diante do aumento do consumo; desabastecimento atinge pontos da Grande São Paulo e do interior, mesmo com reservatórios em níveis elevados\nThe post Calor recorde em SP pressiona abastecimento, e Sabesp mobiliza caminhões-pipa appeared first on Info",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "O Globo",
+        "link": "https://oglobo.globo.com/brasil/sao-paulo/noticia/2026/12/25/onda-de-calor-pressiona-abastecimento-em-sp-sabesp-pede-economia-e-reforca-rede-com-caminhoes-pipa.ghtml"
+      }
+    ]
   },
   {
     "source": "Poder360",
@@ -227,7 +245,13 @@
       "Politica"
     ],
     "summary": "A Finlândia afirmou nesta sexta-feira (25) que o objeto abatido em seu espaço aéreo dois dias antes muito provavelmente era um míssil de cruzeiro russo, o primeiro equipamento desse tipo cuja interceptação foi relatada na região dos países nórdicos e bálticos desde o início da gu",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "O Globo",
+        "link": "https://oglobo.globo.com/mundo/noticia/2026/12/25/finlandia-aponta-que-artefato-abatido-em-seu-espaco-aereo-provavelmente-era-missil-de-cruzeiro-da-russia.ghtml"
+      }
+    ]
   },
   {
     "source": "O Globo",
@@ -3944,27 +3968,5 @@
     ],
     "summary": "Os contratos futuros de ouro encerraram esta quarta-feira em leve alta, dando fim a uma sequência de três sessões consecutivas de fortes perdas. As leituras em linha com o esperado do PCE de novembro e do PIB do terceiro trimestre nos Estados Unidos reforçaram a postura “hawkish”",
     "relevance": 5
-  },
-  {
-    "source": "Money Times",
-    "title": "Ouro  fecha em leve alta com inflação dos EUA e dólar no radar",
-    "link": "https://www.moneytimes.com.br/ouro-23-12-26-lils/",
-    "description": "O metal foi beneficiado pela busca por ativos considerados seguros",
-    "published": "2026-12-23T18:59:52+00:00",
-    "themes": [
-      "Economia"
-    ],
-    "summary": "O metal foi beneficiado pela busca por ativos considerados seguros",
-    "relevance": 5,
-    "related": [
-      {
-        "source": "InfoMoney",
-        "link": "https://www.infomoney.com.br/mercados/ouro-fecha-em-leve-alta-em-sessao-de-realizacao-de-lucros-com-pce-e-dolar-no-radar/"
-      },
-      {
-        "source": "Valor Econômico",
-        "link": "https://valor.globo.com/financas/noticia/2026/12/24/ouro-fecha-em-alta-com-dolar-fraco-mas-acumula-queda-na-semana.ghtml"
-      }
-    ]
   }
 ]
