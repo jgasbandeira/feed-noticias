@@ -1,5 +1,17 @@
 [
   {
+    "source": "Estadão",
+    "title": "Entre a mina e o ímã: País cria política para o setor, mas decisões estratégicas já estão em curso",
+    "link": "https://www.estadao.com.br/economia/entre-a-mina-e-o-ima-pais-cria-politica-para-o-setor-mas-decisoes-estrategicas-ja-estao-em-curso/",
+    "description": "",
+    "published": "2026-12-25T01:00:00+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "Entre a mina e o ímã: País cria política para o setor, mas decisões estratégicas já estão em curso",
+    "relevance": 5
+  },
+  {
     "source": "O Globo",
     "title": "Sem luz na véspera de Natal: moradores da Região Metropolitana do Rio relatam faltam de energia elétrica e prejuízos na ceia",
     "link": "https://oglobo.globo.com/rio/noticia/2026/12/24/sem-luz-na-vespera-de-natal-moradores-da-regiao-metropolitana-do-rio-relatam-faltam-de-energia-eletrica-e-prejuizos-na-ceia.ghtml",
@@ -4022,33 +4034,6 @@
       {
         "source": "InfoMoney",
         "link": "https://www.infomoney.com.br/economia/inflacao-persistente-nos-eua-mantem-o-fed-no-caminho-para-aumentos-dos-juros-em-2027/"
-      }
-    ]
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "Wellington Dias será líder do governo no Senado",
-    "link": "https://valor.globo.com/politica/noticia/2026/12/23/wellington-dias-ser-lder-do-governo-no-senado.ghtml",
-    "description": "O ministro do Desenvolvimento Social, Wellington Dias, retomará seu mandato de senador pelo PT do Piauí e assumirá a liderança do governo no Senado, segundo confirmou sua assessoria. Dias irá substituir a senadora Teresa Leitão (PT-PE), que ocupou a função por poucos meses, depois do afastamento de Jaques Wagner (PT-BA), envolvido no escândalo do Banco Master.\n Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-    "published": "2026-12-23T15:24:34+00:00",
-    "themes": [
-      "Politica",
-      "XP"
-    ],
-    "summary": "O ministro do Desenvolvimento Social, Wellington Dias, retomará seu mandato de senador pelo PT do Piauí e assumirá a liderança do governo no Senado, segundo confirmou sua assessoria. Dias irá substituir a senadora Teresa Leitão (PT-PE), que ocupou a função por poucos meses, depoi",
-    "relevance": 5,
-    "related": [
-      {
-        "source": "G1 - Política",
-        "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/23/wellington-dias-lideranca-governo-senado-convite-lula.ghtml"
-      },
-      {
-        "source": "Poder360",
-        "link": "https://www.poder360.com.br/poder-congresso/wellington-dias-sera-novo-lider-do-governo-lula-no-senado/"
-      },
-      {
-        "source": "InfoMoney",
-        "link": "https://www.infomoney.com.br/politica/wellington-dias-deixara-ministerio-e-assumira-lideranca-do-governo-no-senado-em-2027/"
       }
     ]
   }
