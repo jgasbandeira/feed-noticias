@@ -1,5 +1,55 @@
 [
   {
+    "source": "O Globo",
+    "title": "Avaliação negativa do Congresso sobe de 26% para 32%, aponta Datafolha",
+    "link": "https://oglobo.globo.com/politica/noticia/2026/12/25/avaliacao-negativa-do-congresso-sobe-de-26percent-para-32percent-aponta-datafolha.ghtml",
+    "description": "O Congresso Nacional chega ao fim da atual legislatura com uma avaliação negativa maior do que a registrada há quatro anos. Pesquisa Datafolha divulgada nesta sexta-feira (25) mostra que 32% dos brasileiros consideram ruim ou péssimo o desempenho de deputados federais e senadores. Em dezembro de 2022, quando a composição anterior se aproximava do fim do mandato, o percentual era de 26%, uma alta de seis pontos percentuais.",
+    "published": "2026-12-25T15:50:21+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "O Congresso Nacional chega ao fim da atual legislatura com uma avaliação negativa maior do que a registrada há quatro anos. Pesquisa Datafolha divulgada nesta sexta-feira (25) mostra que 32% dos brasileiros consideram ruim ou péssimo o desempenho de deputados federais e senadores",
+    "relevance": 5
+  },
+  {
+    "source": "Valor Econômico",
+    "title": "Maior seletividade de investidor pode deixar real mais dependente da política fiscal, diz banco suíço",
+    "link": "https://valor.globo.com/financas/noticia/2026/12/25/maior-seletividade-de-investidor-pode-deixar-real-mais-dependente-da-politica-fiscal-diz-banco-suico.ghtml",
+    "description": "Os juros mais elevados nos Estados Unidos no ano que vem devem fazer com que os investidores globais olhem para os ativos considerados arriscados de forma mais seletiva. Por isso, o UBP, banco privado e gestor de recursos suíço, com cerca de US$ 233 bilhões sob administração, diz ver a questão do endividamento público no Brasil como um ponto-chave para o bom desempenho do real em 2027.\n Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+    "published": "2026-12-25T15:36:13+00:00",
+    "themes": [
+      "Economia",
+      "Politica",
+      "Mercado Financeiro"
+    ],
+    "summary": "Os juros mais elevados nos Estados Unidos no ano que vem devem fazer com que os investidores globais olhem para os ativos considerados arriscados de forma mais seletiva. Por isso, o UBP, banco privado e gestor de recursos suíço, com cerca de US$ 233 bilhões sob administração, diz",
+    "relevance": 5
+  },
+  {
+    "source": "Poder360",
+    "title": "Polícia em SP joga bombas de gás para dispersar bailes funk",
+    "link": "https://www.poder360.com.br/poder-seguranca-publica/policia-em-sp-joga-bombas-de-gas-para-dispersar-bailes-funk/",
+    "description": "Policiais também realizaram ações para fechar bares e tabacarias durante a operação de combate à perturbação do sossego",
+    "published": "2026-12-25T15:35:29+00:00",
+    "themes": [
+      "Mercado Financeiro"
+    ],
+    "summary": "Policiais também realizaram ações para fechar bares e tabacarias durante a operação de combate à perturbação do sossego",
+    "relevance": 5
+  },
+  {
+    "source": "O Globo",
+    "title": "Guerras, tarifas e disputas geopolíticas: o cenário internacional que espera o Brasil em 2027",
+    "link": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/guerras-tarifas-e-disputas-geopoliticas-o-cenario-internacional-que-espera-o-brasil-em-2027.ghtml",
+    "description": "Um ano relativamente tranquilo no contexto internacional. Essa era a expectativa no início de 2026. Uriã Fancelli, analista de relações internacionais, lembra que o petróleo estava barato e com tendência de queda, os juros norte-americanos vinham recuando e a aposta geral era de um mundo crescendo sem grandes sustos. Doze meses depois, o cenário é outro. A guerra contra o Irã entra no décimo mês, com o Estreito de Ormuz, por onde passa cerca de 25% do petróleo global, ainda sob ataques. O barril do Brent caminha para fechar o ano com alta entre 40% e 50%, enquanto o Fed (banco central americano) subiu os juros e já indica novos aumentos à frente. Ou seja, 2027 começa com crédito mais caro, inflação ainda resistente e menos margem para absorver novos choques. E será que dá para pensar em alívio no próximo ano? Fancelli acredita que não, porque nenhuma das crises que encareceram 2026 foi efetivamente resolvida. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+    "published": "2026-12-25T15:28:55+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "Um ano relativamente tranquilo no contexto internacional. Essa era a expectativa no início de 2026. Uriã Fancelli, analista de relações internacionais, lembra que o petróleo estava barato e com tendência de queda, os juros norte-americanos vinham recuando e a aposta geral era de ",
+    "relevance": 5
+  },
+  {
     "source": "Poder360",
     "title": "Sóstenes critica possível ida de advogado de Lulinha para a Justiça",
     "link": "https://www.poder360.com.br/poder-governo/sostenes-critica-possivel-ida-de-advogado-de-lulinha-para-a-justica/",
@@ -47,7 +97,13 @@
       "XP"
     ],
     "summary": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, afirmou que analisará o pedido da Procuradoria-Geral da República para que o ministro André Mendonça seja afastado da relatoria do caso Master. Em declaração ao GLOBO, Fachin disse que as questões levantadas p",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "G1 - Política",
+        "link": "https://g1.globo.com/politica/noticia/2026/12/25/fachin-diz-que-analisara-pedido-de-gonet-para-reassumir-caso-master-no-stf-com-serenidade-responsabilidade-e-o-rigor-juridico.ghtml"
+      }
+    ]
   },
   {
     "source": "Money Times",
@@ -3897,55 +3953,6 @@
       "Politica"
     ],
     "summary": "A Polícia Federal investiga, em um inquérito sobre supostas irregularidades relacionadas ao ex-presidente do INSS (Instituto Nacional do Seguro Social) Alessandro Stefanutto, mensagens trocadas por ele com um ex-assessor e aliado do presidente da Câmara dos Deputados, Hugo Motta ",
-    "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "Heleno Torres vê insegurança jurídica em adiamento da reforma tributária: 'Parece gambiarra'",
-    "link": "https://oglobo.globo.com/economia/fabio-graner/noticia/2026/12/23/heleno-torres-ve-inseguranca-juridica-em-adiamento-da-reforma-tributaria-parece-gambiarra.ghtml",
-    "description": "Professor da USP e sócio de escritório com seu nome, o tributarista Heleno Torres avaliou que o adiamento do início da reforma tributária por dois meses, homologado pelo ministro do Supremo Tribunal Federal (STF) Dias Toffoli após um acordo entre o governo federal e o setor privado, ficou “parecendo uma gambiarra”. Segundo ele, o acerto contornou uma decisão anterior da Corte máxima do país e gera uma insegurança jurídica porque ainda terá que ser referendado pelo plenário.  Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-    "published": "2026-12-23T18:18:51+00:00",
-    "themes": [
-      "Economia",
-      "Politica"
-    ],
-    "summary": "Professor da USP e sócio de escritório com seu nome, o tributarista Heleno Torres avaliou que o adiamento do início da reforma tributária por dois meses, homologado pelo ministro do Supremo Tribunal Federal (STF) Dias Toffoli após um acordo entre o governo federal e o setor priva",
-    "relevance": 5
-  },
-  {
-    "source": "G1 - Economia",
-    "title": "Projeto de lei quer proibir carros chineses na Argentina",
-    "link": "https://g1.globo.com/carros/noticia/2026/12/23/carros-chineses-argentina.ghtml",
-    "description": "Desembarque no porto de Santos (SP) de modelos da Leapmotor.\nDivulgação / Leapmotor\nUm projeto de lei apresentado no Congresso argentino quer proibir, por 10 anos, a importação de carros elétricos e híbridos fabricados na China. A proposta é do deputado Miguel Ángel Pichetto, do Encuentro Republicano Federal (ERF), e inclui modelos novos e usados, além de motos elétricas e híbridas.\nSegundo o texto, a medida tem como objetivo proteger a indústria nacional de veículos, de motos e de autopeças, além dos empregos gerados por esses setores. O texto ainda precisa ser analisado e só vai valer se for aprovado no congresso argentino e sancionado pelo presidente Javier Milei.\n✅ Clique aqui para seguir o canal do g1 Carros no WhatsApp\nOs veículos produzidos na Argentina e nos demais países do Mercosul ficam fora da proibição, mesmo quando pertencem a empresas de capital chinês.\nPor isso, segundo a proposta de Pichetto, os carros que a BYD pretende exportar de Camaçari (BA) para a Argentina a partir de 2027 não seriam afetados.\nVocê usa pouco o carro? Veja quanto paga por cada saída da garagem\nO que prevê o projeto\nPrazo: a proibição valeria por dez anos, contados a partir da entrada em vigor da lei. A lei começaria a valer 30 dias após a publicação no Boletim Oficial.\nQuais veículos: carros, utilitários, caminhões e motos 100% elétricos ou híbridos. Entram nessa lista os híbridos convencionais, os híbridos plug-in e os híbridos leves.\nCritério de origem: a regra vale para os veículos cujo país de origem seja a China. A nacionalidade do capital da fabricante não é levada em conta.\nFim da cota sem imposto: os modelos chineses deixariam de fazer parte do regime criado pelo decreto que libera da tarifa de importação 50 mil carros elétricos e híbridos por ano. As empresas que já receberam cotas poderiam usá-las para importar veículos de outras origens. As cotas que não forem usadas seriam redistribuídas.\nHomologação: durante os 10 anos, os veículos importados afetados pela lei não receberiam novas licenças de configuração de modelo nem certificados de homologação.\nKits de montagem: carros montados na Argentina seriam liberados apenas se cumprissem um conteúdo mínimo de peças nacionais.Kits totalmente desmontados (CKD) importados para essa produção também estariam liberados. Já os kits semidesmontados (SKD) de origem chinesa entrariam na proibição. Entenda o que é CKD e SKD.\nExceções: além dos veículos fabricados no país e no Mercosul, ficariam liberados os carros embarcados antes da vigência da lei, desde que a importação seja registrada em até 90 dias. Também estariam fora da regra os veículos de uso diplomático e consular e as peças de reposição para carros já emplacados no país.\nQuem já tem carro chinês: os veículos já registrados poderiam continuar circulando, ser vendidos e receber manutenção.\nFiscalização: os importadores teriam de apresentar uma declaração juramentada sobre o país de origem dos carros. Sem esse documento, a Aduana não liberaria a entrada. Se houvesse dúvida sobre a origem de um veículo vindo do Mercosul, seria feita uma verificação.\nPunição: os carros afetados seriam tratados como mercadoria de importação proibida, e a declaração falsa seria punida de acordo com o Código Aduaneiro.\nAcordos internacionais: o governo teria de comunicar a lei aos países do Mercosul, à Aladi e à Organização Mundial do Comércio (OMC). Também teria de enviar ao Congresso um relatório anual com dados de importação e de produção nacional.\nPor que o projeto foi apresentado\nNa justificativa, o autor afirma que a produção argentina vem caindo desde janeiro de 2025, quando foi zerada a tarifa de importação para a cota de 50 mil elétricos e híbridos de fora do Mercosul.\nA produção nacional, que foi de 506.571 unidades em 2024, recuou para 490.876 em 2025, uma queda de 3,1%.\nDe janeiro a novembro de 2026, foram 391.654 veículos feitos na Argentina, recuo de 15,7% na comparação com o mesmo período do ano anterior.\nAo mesmo tempo, os carros feitos na Argentina passaram a ocupar menos espaço nas concessionárias. A participação deles nas vendas caiu de 48,7% em 2024 para 35,7% em 2025.\nAs marcas chinesas, por sua vez, emplacaram mais de 12 mil unidades em 2025, quatro vezes mais do que em 2024, e ficaram com 2,2% do mercado\nEntre janeiro e outubro de 2026, foram vendidos na Argentina 45.360 carros chineses, ou 10,1% das vendas.\nO crescimento se concentra justamente nos modelos eletrificados. De janeiro a setembro de 2026, foram emplacados 66.265 híbridos e elétricos, contra 18.038 no mesmo período do ano anterior. Cerca de 91% dos elétricos e 93% dos híbridos plug-in vendidos vêm da China.\nO texto que justifica o projeto de lei também cita a redução do emprego no setor de autopeças, que passou de 53,7 mil para 49,6 mil postos entre 2024 e 2025.\nO projeto de Pichetto ainda cita como exemplo os Estados Unidos, onde o Congresso aprovou em dezembro uma lei que proíbe importar, fabricar e vender veículos conectados da China, da Rússia, do Irã e da Coreia do Norte por pelo menos 15 anos.\nRepresentantes de entidades do setor automotivo Brasil e Argentina assinam declaração na Automechanika 2026\nDivulgação / Automechanika Buenos Aires\nAcordo com o Brasil\nEm abril de 2026, Pichetto defendeu o acordo firmado entre entidades do setor automotivo do Brasil e da Argentina para reagir à chegada cada vez maior de carros chineses na região.\nChamado de \"Declaração de Buenos Aires\", o documento foi assinado durante a feira Automechanika, na capital argentina. Pelo lado brasileiro, participaram a Anfavea, que representa as montadoras, e o Sindipeças, que reúne os fabricantes de autopeças. Pelo lado argentino, assinaram a Adefa e a Afac.\nO acordo prevê um trabalho conjunto para que os dois países se especializem e se complementem na produção. A ideia é ampliar o comércio entre eles, fortalecer a cadeia produtiva da região e atrair investimentos. As novas regras devem ser definidas antes de 2029.\nEntre os pontos previstos estão:\nIncentivo ao desenvolvimento de tecnologias automotivas na região;\nProdução de autopeças mais complexas, como sistemas para motores híbridos e elétricos;\nPadronização das regras técnicas para veículos e peças de reposição;\nSimplificação dos processos aduaneiros nas fronteiras, para reduzir custos.\nSegundo as entidades, o setor automotivo responde por cerca de 20% do PIB industrial brasileiro e por 8,4% do argentino. Juntos, os dois países empregam mais de 1,9 milhão de pessoas no setor, de forma direta e indireta.\nO projeto de Pichetto mantém intactas as regras do comércio automotivo com o Brasil. O texto afirma que a proibição não altera as cotas nem as vantagens previstas no acordo bilateral entre os dois países, que estabelece o livre comércio a partir de 1º de julho de 2029.",
-    "published": "2026-12-23T18:17:19+00:00",
-    "themes": [
-      "Economia"
-    ],
-    "summary": "Desembarque no porto de Santos (SP) de modelos da Leapmotor.\nDivulgação / Leapmotor\nUm projeto de lei apresentado no Congresso argentino quer proibir, por 10 anos, a importação de carros elétricos e híbridos fabricados na China. A proposta é do deputado Miguel Ángel Pichetto, do ",
-    "relevance": 5
-  },
-  {
-    "source": "InfoMoney",
-    "title": "Quanto renderam R$ 10 mil investidos na Petrobras em janeiro de 2026?",
-    "link": "https://www.infomoney.com.br/mercados/petr3-petr4-quanto-renderam-r-10-mil-investidos-na-petrobras-em-janeiro-de-2026/",
-    "description": "Ações da estatal tiveram valorização expressiva no ano, impulsionadas pelo petróleo, pela produção e pela remuneração aos acionistas\nThe post Quanto renderam R$ 10 mil investidos na Petrobras em janeiro de 2026? appeared first on InfoMoney.",
-    "published": "2026-12-23T18:00:00+00:00",
-    "themes": [
-      "Mercado Financeiro"
-    ],
-    "summary": "Ações da estatal tiveram valorização expressiva no ano, impulsionadas pelo petróleo, pela produção e pela remuneração aos acionistas\nThe post Quanto renderam R$ 10 mil investidos na Petrobras em janeiro de 2026? appeared first on InfoMoney.",
-    "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "Lula publica indulto natalino, e exclui condenados ligados a facções e atos golpistas",
-    "link": "https://oglobo.globo.com/politica/noticia/2026/12/23/lula-publica-indulto-natalino-e-exclui-condenados-ligados-a-faccoes-e-atos-golpistas.ghtml",
-    "description": "O presidente Luiz Inácio Lula da Silva publicou nesta quarta-feira o decreto que concede o indulto de Natal de 2026. Assim como no ano passado, o petista manteve de fora do benefício os condenados por crimes contra o Estado Democrático de Direito, entre eles o ex-presidente Jair Bolsonaro (PL) e os envolvidos nos atos golpistas de 8 de janeiro de 2023.\nO texto estabelece as condições para a concessão do perdão presidencial, que extingue penas, e da chamada comutação, que permite a sua redução. \nA medida é uma prerrogativa do presidente da República prevista na Constituição e tradicionalmente exercida por ocasião das festividades de fim de ano.\nEmbora não mencione Bolsonaro nominalmente, o decreto impede expressamente a concessão dos benefícios a condenados por crimes contra a democracia. O ex-presidente foi sentenciado pelo Supremo Tribunal Federal (STF) a 27 anos e três meses de prisão por liderar a trama golpista. Entre os crimes pelos quais foi condenado estão o de golpe de Estado e o de tentativa de abolição violenta do Estado Democrático de Direito.\nA minuta do decreto foi elaborada pelo Conselho Nacional de Política Criminal e Penitenciária (CNPCP), órgão vinculado ao Ministério da Justiça e Segurança Pública. O texto preserva a maior parte das regras adotadas pelo governo no ano passado.\nUma das novidades deste ano é a inclusão de delitos previstos na Lei Antifacção, sancionada por Lula em março, no rol de crimes que impedem a concessão do benefício.\nO decreto mantém ainda a vedação ao perdão de penas de integrantes de facções criminosas que exerçam ou tenham exercido funções de liderança ou que tenham tido participação relevante em organizações criminosas.\nTambém ficam de fora condenados por crimes hediondos, tortura, terrorismo, racismo, tráfico de drogas, abuso de autoridade e violência contra a mulher.\nA restrição alcança ainda pessoas que tenham firmado acordos de colaboração premiada, independentemente do crime cometido, além de presos submetidos ao regime disciplinar diferenciado ou que cumpram pena em estabelecimentos de segurança máxima.\nNo caso de crimes como corrupção ativa e passiva, peculato e lavagem de dinheiro, o benefício poderá ser concedido desde que a pena aplicada não ultrapasse quatro anos e sejam atendidos os demais requisitos estabelecidos pelo decreto.\nO decreto estabelece diferentes critérios para a concessão do indulto, levando em consideração o tipo de crime cometido, o tamanho da pena, o tempo já cumprido e as condições pessoais do condenado.\nO texto prevê regras mais brandas para pessoas com mais de 60 anos, gestantes, pessoas com deficiência, mães de crianças e adolescentes e pais que sejam os únicos responsáveis pelos cuidados dos filhos.\n Também estão previstas hipóteses de concessão do perdão presidencial a pessoas com doenças graves que necessitem de cuidados que não possam ser adequadamente prestados no estabelecimento prisional, além de mulheres com gravidez de alto risco.\nO decreto estabelece ainda um indulto especial para mães e avós condenadas por crimes cometidos sem violência ou grave ameaça que tenham cumprido ao menos um oitavo da pena e sejam responsáveis pelos cuidados de filhos ou netos de até 16 anos ou com deficiência, desde que preenchidos os demais requisitos.\n\nA publicação do decreto não implica a soltura automática dos presos. Caberá à Justiça analisar individualmente os casos e verificar se os condenados preenchem as condições estabelecidas pelo governo federal.",
-    "published": "2026-12-23T17:59:37+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "O presidente Luiz Inácio Lula da Silva publicou nesta quarta-feira o decreto que concede o indulto de Natal de 2026. Assim como no ano passado, o petista manteve de fora do benefício os condenados por crimes contra o Estado Democrático de Direito, entre eles o ex-presidente Jair ",
     "relevance": 5
   }
 ]
