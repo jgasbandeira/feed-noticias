@@ -1,5 +1,17 @@
 [
   {
+    "source": "Folha",
+    "title": "Quanto você pode esperar ganhar com seus investimentos no longo prazo?",
+    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/blogs/de-grao-em-grao/2026/12/quanto-voce-pode-esperar-ganhar-com-seus-investimentos-no-longo-prazo.shtml",
+    "description": "Dois investidores com o mesmo patrimônio, a mesma renda e os mesmos objetivos podem chegar a conclusões completamente diferentes sobre quando poderão parar de trabalhar. Para isso, basta que utilizem expectativas de rentabilidade diferentes em seus planejamentos financeiros.\nLeia mais (12/25/2026 - 18h00)",
+    "published": "2026-12-25T21:00:00+00:00",
+    "themes": [
+      "Mercado Financeiro"
+    ],
+    "summary": "Dois investidores com o mesmo patrimônio, a mesma renda e os mesmos objetivos podem chegar a conclusões completamente diferentes sobre quando poderão parar de trabalhar. Para isso, basta que utilizem expectativas de rentabilidade diferentes em seus planejamentos financeiros.\nLeia",
+    "relevance": 5
+  },
+  {
     "source": "O Globo",
     "title": "El Niño no Peru: sobe para 73 o número de mortos em avalanche de lama após fortes chuvas",
     "link": "https://oglobo.globo.com/blogs/clima-extremo/post/2026/12/el-nino-no-peru-sobe-para-73-o-numero-de-mortos-em-avalanche-de-lama-apos-fortes-chuvas.ghtml",
@@ -46,7 +58,13 @@
       "Politica"
     ],
     "summary": "O presidente Javier Milei previu o \"fim inevitável\" da inflação na Argentina em uma mensagem de Natal a dez meses das eleições presidenciais de outubro de 2027, nas quais tentará a reeleição.\nO futuro da economia da Argentina: seis 'balas de prata' para que a aposta de Milei sobr",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Folha",
+        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/milei-diz-que-preve-fim-inevitavel-da-inflacao-na-argentina.shtml"
+      }
+    ]
   },
   {
     "source": "Valor Econômico",
@@ -3934,28 +3952,6 @@
       {
         "source": "Valor Econômico",
         "link": "https://valor.globo.com/politica/noticia/2026/12/23/benedita-da-silva-comandar-novo-ministrio-dos-direitos-e-proteo-pessoa-idosa.ghtml"
-      }
-    ]
-  },
-  {
-    "source": "G1 - Política",
-    "title": "Lula anuncia Reginaldo Lopes como ministro da Secretaria de Comunicação da Presidência",
-    "link": "https://g1.globo.com/politica/noticia/2026/12/23/lula-anuncia-reginaldo-lopes-como-ministro-da-secretaria-de-comunicacao-da-presidencia.ghtml",
-    "description": "O Palácio do Planalto informou nesta quarta-feira (23) que o deputado Reginaldo Lopes (PT-MG) será o novo ministro da Secretaria de Comunicação (Secom) da Presidência.\nHoras antes de o Planalto confirmar o petista na pasta, o deputado esteve reunido por cerca de três horas com o presidente Luiz Inácio Lula da Silva no Palácio da Alvorada.\nReginaldo Lopes assumirá a pasta atualmente ocupada pelo publicitário Sidônio Palmeira a partir de janeiro.\nReginaldo Lopes foi reeleito deputado federal por Minas Gerais nas Eleições 2026, com 215.192 votos, o equivalente a 1,88% dos votos válidos no estado.\nFim da escala 6x1\nA proposta do fim da escala 6x1 e a garantia de dois dias de folga para os trabalhadores que agora é regra constitucional foi apresentada em 2019 pelo deputado Reginaldo Lopes (PT-MG).  \nA proposta dele ganhou força com o movimento da deputada Erika Hilton (Psol-SP) e do vereador Rick Azevedo (Psol-RJ) que apresentaram uma outra proposta em 2025.\nComo o texto de Reginaldo já estava em discussão há anos na Comissão de Constituição e Justiça da Câmara, a PEC de Erika Hilton foi incorporada à de Reginaldo Lopes.\nO texto final, que foi o aprovado pelo Congresso, resultou de uma mistura das duas propostas de emenda à Constituição (PECs).\nA PEC de Reginaldo pedia originalmente ainda menos horas de trabalho por semana. Segundo ela, o Brasil sairia de 44 horas semanais para 36 horas.\nA mudança, no entanto, ocorreria com uma transição de 10 anos. Também não falava quantos dias de folga remunerada o trabalhador teria.\nJá a proposta de Erika Hilton também falava em 36 horas, mas distribuídas em quatro dias da semana, com três dias de folga.\nNo fim, a proposta aprovada ficou em 40 horas semanais com duas folgas por semana. Também proibiu que a mudança, que será realizada de forma gradual no período de um ano e dois meses, implique em diminuição do salário.",
-    "published": "2026-12-23T19:22:29+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "O Palácio do Planalto informou nesta quarta-feira (23) que o deputado Reginaldo Lopes (PT-MG) será o novo ministro da Secretaria de Comunicação (Secom) da Presidência.\nHoras antes de o Planalto confirmar o petista na pasta, o deputado esteve reunido por cerca de três horas com o ",
-    "relevance": 5,
-    "related": [
-      {
-        "source": "O Globo",
-        "link": "https://oglobo.globo.com/politica/noticia/2026/12/23/planalto-anuncia-reginaldo-lopes-como-ministro-da-secom-no-quarto-mandato-de-lula.ghtml"
-      },
-      {
-        "source": "Poder360",
-        "link": "https://www.poder360.com.br/poder-governo/reginaldo-lopes-vai-comandar-a-comunicacao-do-lula-4/"
       }
     ]
   }
