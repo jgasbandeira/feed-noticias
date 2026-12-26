@@ -1,6 +1,19 @@
 [
   {
     "source": "Valor Econômico",
+    "title": "Nova Secretaria de Projetos Estratégicos terá atribuição de dar agilidade a iniciativas do governo, diz Lula",
+    "link": "https://valor.globo.com/politica/noticia/2026/12/26/nova-secretaria-de-projetos-estratgicos-ter-atribuio-de-dar-agilidade-a-iniciativas-do-governo-diz-lula.ghtml",
+    "description": "O presidente Luiz Inácio Lula da Silva (PT) disse, neste sábado (26), que a nova Secretaria de Projetos Estratégicos para o Desenvolvimento e Soberania será responsável por \"dar agilidade\" às iniciativas do governo. A nova pasta, anunciada por Lula na quarta-feira (23), terá status de ministério e absorverá funções que hoje estão com a Casa Civil.\n“Nós temos um problema na máquina pública que é o seguinte, entre você pensar um projeto, fazer o projeto, aprovar, passar pelo crivo do Meio Ambiente, passar pelo crivo do Ministério Público, passar por todo o processo, muitas vezes leva um, dois anos para você poder fazer. Então, eu criei essa secretaria para dar agilidade às coisas. Decidiu, tem que ter meta”, afirmou Lula durante transmissão ao vivo.\nO Palácio do Planalto anunciou que Miriam Belchior, atual chefe da Casa Civil, será a ministra da nova secretaria. Segundo Lula, a nova estrutura cuidará de temas como transição energética, minerais críticos, economia verde e economia digital.\nMiriam foi secretária executiva da Casa Civil quando Rui Costa chefiava a pasta. Ela assumiu o seu lugar quando ele deixou o Planalto para disputar uma vaga ao Senado pela Bahia.\nAntes de ser oferecida a ela, uma possibilidade discutida seria o ex-ministro da Fazenda Fernando Haddad assumir a secretaria.",
+    "published": "2026-12-26T17:14:30+00:00",
+    "themes": [
+      "Economia",
+      "Politica"
+    ],
+    "summary": "O presidente Luiz Inácio Lula da Silva (PT) disse, neste sábado (26), que a nova Secretaria de Projetos Estratégicos para o Desenvolvimento e Soberania será responsável por \"dar agilidade\" às iniciativas do governo. A nova pasta, anunciada por Lula na quarta-feira (23), terá stat",
+    "relevance": 5
+  },
+  {
+    "source": "Valor Econômico",
     "title": "Após 20 anos de fora, Lula diz que viajará ao Fórum Econômico Mundial, em Davos",
     "link": "https://valor.globo.com/politica/noticia/2026/12/26/aps-20-anos-de-fora-lula-diz-que-viajar-ao-frum-econmico-mundial-em-davos.ghtml",
     "description": "O presidente Luiz Inácio Lula da Silva (PT) disse, neste sábado (26), que viajará ao Fórum Econômico Mundial, em Davos, após 20 anos sem ir ao evento. A última participação do petista no encontro foi em 2007.\nA informação foi divulgada por Lula durante live realizada com o deputado federal André Janones (PT-MG). \"Estou voltando a Davos. Estou indo lá\", disse o presidente da República.\nO chefe do Executivo federal destacou que deve falar sobre guerras, em especial \"a falta de liderança para coordenar a paz no mundo\", e \"sobre o que está acontecendo no Brasil\". Durante o seu terceiro mandato, o petista não foi a Davos.\n\"Eu sei que as coisas ainda não estão como eu gostaria que estivessem. Eu gostaria que a inflação estivesse mais baixa, eu queria que o preço da comida estivesse mais baixo, eu queria que o salário estivesse maior. Mas, para fazer tudo isso, a economia tem que crescer\", declarou Lula. \nEm 2027, o Fórum Econômico Mundial terá como tema \"Conversas deliberadas sobre o futuro\". O evento acontecerá entre 18 e 22 de janeiro.",
@@ -10,7 +23,13 @@
       "Politica"
     ],
     "summary": "O presidente Luiz Inácio Lula da Silva (PT) disse, neste sábado (26), que viajará ao Fórum Econômico Mundial, em Davos, após 20 anos sem ir ao evento. A última participação do petista no encontro foi em 2007.\nA informação foi divulgada por Lula durante live realizada com o deputa",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Estadão",
+        "link": "https://www.estadao.com.br/politica/lula-participara-do-forum-economico-mundial-em-davos-apos-20-anos/"
+      }
+    ]
   },
   {
     "source": "O Globo",
@@ -91,6 +110,18 @@
     "relevance": 5
   },
   {
+    "source": "InfoMoney",
+    "title": "Lula: Quero, no mínimo, fazer o Brasil voltar a investir 21% do PIB em crescimento",
+    "link": "https://www.infomoney.com.br/politica/lula-quero-no-minimo-fazer-o-brasil-voltar-a-investir-21-do-pib-em-crescimento/",
+    "description": "Presidente afirmou que o País já investiu nessa porcentagem no passado em crescimento econômico industrial, mas hoje a proporção é de 16%\nThe post Lula: Quero, no mínimo, fazer o Brasil voltar a investir 21% do PIB em crescimento appeared first on InfoMoney.",
+    "published": "2026-12-26T15:53:00+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "Presidente afirmou que o País já investiu nessa porcentagem no passado em crescimento econômico industrial, mas hoje a proporção é de 16%\nThe post Lula: Quero, no mínimo, fazer o Brasil voltar a investir 21% do PIB em crescimento appeared first on InfoMoney.",
+    "relevance": 5
+  },
+  {
     "source": "O Globo",
     "title": "Com passagens pelas gestões Dilma, Temer e Tarcísio, Kassab é escolhido por Lula e será ministro das Cidades",
     "link": "https://oglobo.globo.com/politica/noticia/2026/12/26/com-passagens-pelas-gestoes-dilma-temer-e-tarcisio-kassab-e-escolhido-por-lula-e-sera-ministro-das-cidades.ghtml",
@@ -158,6 +189,18 @@
         "link": "https://oglobo.globo.com/economia/noticia/2026/12/26/lula-anuncia-que-voltara-a-participar-do-forum-de-davos-apos-ausencias-no-atual-mandato.ghtml"
       }
     ]
+  },
+  {
+    "source": "InfoMoney",
+    "title": "Master: Fachin não decide sobre afastamento de Mendonça e dá prazo para manifestação",
+    "link": "https://www.infomoney.com.br/politica/master-fachin-nao-decide-sobre-afastamento-de-mendonca-e-da-prazo-para-manifestacao/",
+    "description": "Presidente do STF decidiu ouvir o ministro antes de analisar pedido da PGR\nThe post Master: Fachin não decide sobre afastamento de Mendonça e dá prazo para manifestação appeared first on InfoMoney.",
+    "published": "2026-12-26T15:23:00+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "Presidente do STF decidiu ouvir o ministro antes de analisar pedido da PGR\nThe post Master: Fachin não decide sobre afastamento de Mendonça e dá prazo para manifestação appeared first on InfoMoney.",
+    "relevance": 5
   },
   {
     "source": "Poder360",
@@ -3922,46 +3965,6 @@
       "Mercado Financeiro"
     ],
     "summary": "Pelo menos 61 pessoas morreram em decorrência de uma avalanche de lama causada por chuvas intensas no Peru, segundo um novo balanço divulgado na quarta-feira pelas autoridades, que associaram as fortes precipitações ao fenômeno climático El Niño.\nO deslizamento de lama, ocorrido ",
-    "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "Após EUA anunciar extensão de trégua comercial, China ameaça retaliar restrições tecnológicas: 'práticas equivocadas'",
-    "link": "https://oglobo.globo.com/economia/noticia/2026/12/24/apos-eua-anunciar-extensao-de-tregua-comercial-china-ameaca-retaliar-restricoes-tecnologicas-praticas-equivocadas.ghtml",
-    "description": "Horas depois de o secretário do Tesouro americano, Scott Bessent, afirmar que os Estados Unidos e a China vão prorrogar por seis meses a trégua comercial que expiraria em janeiro, Pequim subiu o tom na direção contrária.  \nO governo de Xi Jinping ameaçou retaliar os Estados Unidos por causa de uma legislação que endurece os controles sobre as exportações de semicondutores, principalmente os chips de alta performance para inteligência artificial (IA), abrindo a possibilidade de uma nova rodada de tensões comerciais entre os dois países, apesar das garantias da Casa Branca de que Washington e Pequim estão prorrogando a suspensão das sanções.\nEm alfinetada a Taiwan, Trump aponta China como líder na fabricação de chips\nAlvos do tarifaço de Trump, Brasil e Canadá abrem negociação comercial e selam parceria com México\n\"Se os EUA insistirem em agir por conta própria, a China adotará medidas de retaliação com determinação para defender firmemente sua soberania nacional, sua segurança e seus interesses de desenvolvimento\", diz um comentário publicado nesta quinta-feira no Diário do Povo, principal jornal do Partido Comunista chinês.\nO artigo pede que os EUA “interrompam imediatamente suas práticas equivocadas”. O texto foi publicado sob o pseudônimo Zhong Sheng, cuja pronúncia em chinês é idêntica à da expressão “Voz da China” e que é frequentemente usado para transmitir as posições de Pequim sobre política externa.\nInitial plugin text\nCom a mais recente prorrogação da trégua comercial, Washington e Pequim terão até 10 de julho para resolver questões espinhosas, entre elas a legislação aprovada por unanimidade pelo Congresso americano para endurecer os controles sobre as exportações de tecnologias avançadas de microchips. \nO presidente Donald Trump sinalizou que está inclinado a vetar o projeto. Ele manifestou preocupação de que a legislação possa afetar negativamente as fabricantes de chips, a economia e as relações entre os EUA e a China.\nNa semana passada, Pequim já havia alertado que adotaria contramedidas “para salvaguardar sua soberania, segurança e interesses de desenvolvimento” caso os EUA levem adiante a legislação.\nA nova legislação americana prejudicará as indústrias globais de chips e de inteligência artificial e afetará os interesses das próprias empresas americanas, segundo o comentário do Diário do Povo. O texto também cita a oposição de entidades empresariais dos EUA e as preocupações manifestadas por aliados americanos, entre eles a União Europeia, a Holanda e o Japão.\nA tensão sobe em um momento em que controles mais rígidos sobre as exportações de tecnologia avançada surgem nos EUA após um escândalo envolvendo o CEO da Nvidia, Jensen Huang. \nEle deixou brevemente o comando da fabricante de chips após admitir ter tido um relacionamento extraconjugal com Alice Huang, ex-executiva da Megaspeed International, que algumas autoridades americanas apontam como espiã chinesa. Sediada em Cingapura, a Megaspeed era cliente da Nvidia e se tornou suspeita de desviar chips de IA da companhia americana para a China.",
-    "published": "2026-12-24T04:08:07+00:00",
-    "themes": [
-      "Economia",
-      "Politica"
-    ],
-    "summary": "Horas depois de o secretário do Tesouro americano, Scott Bessent, afirmar que os Estados Unidos e a China vão prorrogar por seis meses a trégua comercial que expiraria em janeiro, Pequim subiu o tom na direção contrária.  \nO governo de Xi Jinping ameaçou retaliar os Estados Unido",
-    "relevance": 5
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "Investidores estrangeiros compram ações japonesas no maior valor em 13 anos",
-    "link": "https://valor.globo.com/financas/noticia/2026/12/24/investidores-estrangeiros-compram-aes-japonesas-no-maior-valor-em-13-anos.ghtml",
-    "description": "Investidores estrangeiros realizaram compras líquidas de mais de 8 trilhões de ienes (US$ 49,4 bilhões) em ações japonesas este ano. O movimento foi impulsionado tanto pelo crescimento da inteligência artificial quanto por ações de setores não relacionados à IA, elevando o volume em 50% em relação ao total registrado no ano anterior e atingindo o patamar mais alto em 13 anos.\n\nNo início deste ano, Drew Edwards, chefe de ações japonesas na gestora de ativos americana GMO, incluiu a fabricante de autopeças Musashi Seimitsu Industry em um fundo de ações japonesas com horizonte de investimento de longo prazo.\n\nA Musashi Seimitsu também produz sistemas de armazenamento de energia para data centers. Aproveitando a onda da IA, o preço de suas ações disparou quase cinco vezes entre fevereiro — pouco antes de Edwards começar a investir — e o pico atingido em junho.\n\nEdwards comentou que jamais imaginou que o ativo se tornaria um \"five-bagger\" — termo do mercado financeiro para uma ação que tem seu valor multiplicado por cinco.\n\nDe acordo com dados de negociação divulgados pela Bolsa de Valores de Tóquio, investidores estrangeiros realizaram compras líquidas de 8,05 trilhões de ienes em ações japonesas entre o início do ano e a segunda semana de dezembro. Os números, que marcam o quarto ano consecutivo de compras líquidas, abrangem as bolsas de Tóquio e de Nagoia.\n\nO montante supera os cerca de 5,4 trilhões de ienes registrados no ano anterior, período em que as expectativas em torno das políticas da primeira-ministra Sanae Takaichi impulsionaram o mercado. Este é o maior volume desde 2013, quando investidores estrangeiros injetaram cerca de 15,1 trilhões de ienes em ações japonesas, estimulados por uma política monetária expansionista e pela desvalorização do iene.\n\nO índice Nikkei, referência da Bolsa de Tóquio, ganhou força em fevereiro, após a vitória expressiva do Partido Liberal Democrata — sigla que compõe a coalizão governista — nas eleições para a Câmara dos Representantes. Posteriormente, uma valorização global de ações ligadas à IA levou o índice de referência a superar a marca de 70 mil pontos pela primeira vez, em junho.\n\nEm 2024, o índice Nikkei acumula uma alta de 17% (em termos de dólar), superando o desempenho do S&amp;P 500 — que subiu 7% — pelo segundo ano consecutivo, apesar da fraqueza do iene. As ações relacionadas à inteligência artificial (IA) foram, inicialmente, o principal motor das compras por parte de investidores estrangeiros. A valorização expandiu-se para além de empresas de semicondutores e memórias — como a Tokyo Electron e a Kioxia Holdings — alcançando uma gama mais ampla de negócios, incluindo fornecedores de insumos essenciais para a infraestrutura de IA, bem como empresas que se beneficiam da tecnologia de forma menos evidente, a exemplo da Toto e da Ajinomoto.\n\nEmbora os investidores estrangeiros tenham passado a registrar um saldo líquido de vendas de aproximadamente 1,6 trilhão de ienes em ações japonesas desde julho, poucos no mercado interpretam isso como um sinal de recuo duradouro.\n\n\"É possível que o capital tenha permanecido no mercado acionário, com os investidores redirecionando seus aportes para ações não ligadas à IA; ou, ainda, que fundos focados em “momentum” — que compravam no primeiro semestre — tenham saído, dando lugar a investidores de médio a longo prazo\", avalia Masanari Takada, estrategista quantitativo do JPMorgan Securities Japan.\n\nUma análise dos relatórios de grandes participações acionárias divulgados desde julho revela que investidores estrangeiros aumentaram significativamente suas posições em empresas fora do setor de IA, como a Nintendo, além de companhias com potencial para melhorar a eficiência de capital, a exemplo da Kansai Paint e da J. Front Retailing.\n\n\"Estamos recebendo mais consultas de investidores que, anteriormente, não tinham exposição ao mercado acionário japonês — incluindo fundos de pensão norte-americanos interessados na perspectiva de crescimento a longo prazo, à medida que o Japão transita para um cenário de inflação\", afirma Shinichiro Yamagami, chefe de vendas de ações japonesas no BofA Securities.\n\n23/12/2026 23:02:11",
-    "published": "2026-12-24T03:54:47+00:00",
-    "themes": [
-      "Economia",
-      "Politica",
-      "Mercado Financeiro"
-    ],
-    "summary": "Investidores estrangeiros realizaram compras líquidas de mais de 8 trilhões de ienes (US$ 49,4 bilhões) em ações japonesas este ano. O movimento foi impulsionado tanto pelo crescimento da inteligência artificial quanto por ações de setores não relacionados à IA, elevando o volume",
-    "relevance": 5
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "Empresas estatais locais da China cancelam emissões de títulos no valor de US$ 18 bilhões",
-    "link": "https://valor.globo.com/financas/noticia/2026/12/24/empresas-estatais-locais-da-china-cancelam-emisses-de-ttulos-no-valor-de-us-18-bilhes.ghtml",
-    "description": "Empresas estatais locais da China cancelaram um total de 120 bilhões de yuans (US$ 17,8 bilhões) em ofertas de títulos planejadas desde novembro, levantando preocupações sobre seus elevados níveis de endividamento.\n\nEm novembro, 92 emissões de títulos, totalizando 65,6 bilhões de yuans, foram canceladas, segundo uma análise do “Nikkei Asia” com base em dados da Wind, uma provedora chinesa de informações financeiras. Tanto o número de cancelamentos quanto o valor total quadruplicaram, aproximadamente, em relação ao ano anterior, atingindo o patamar mais alto desde dezembro de 2022.\n\nOs veículos de financiamento de governos locais (LGFVs, na sigla em inglês) têm emitido títulos principalmente para financiar projetos de infraestrutura. No entanto, a desaceleração do setor imobiliário deteriorou as finanças públicas em nível regional, deixando os LGFVs sobrecarregados com dívidas vultosas.\n\nAnteriormente, o mercado de títulos da China passou por um período de turbulência em dezembro de 2022, quando o país abandonou sua política de \"covid zero\".\n\nNeste mês, 99 ofertas de títulos haviam sido canceladas até terça-feira, elevando o total acumulado entre novembro e dezembro para 120 bilhões de yuans. Embora isso represente menos de 10% do valor total das emissões de títulos no período, \"empresas com baixa qualidade de crédito estão sendo forçadas a reavaliar seus preços\", segundo uma análise da corretora chinesa SooChow Securities.\n\nO que desencadeou esse recuo foram as preocupações financeiras que surgiram no final de outubro em relação ao Zhuhai Huafa Group, um grande conglomerado imobiliário estatal. Embora a cidade de Zhuhai, na província de Guangdong, tenha prometido total apoio, a dívida com incidência de juros do grupo, ao final de junho, era de 404,7 bilhões de yuans. Esse montante é mais de oito vezes superior à receita orçamentária geral de Zhuhai no ano passado, que foi de 49,4 bilhões de yuans.\n\nUm suporte financeiro direto proveniente apenas do orçamento fiscal da cidade \"seria um desafio\", afirmou a S&amp;P Global Ratings em um relatório.\n\nA maioria das empresas do setor imobiliário que faliram nos últimos anos era de capital privado. No entanto, 93% da Huafa pertencem ao governo municipal de Zhuhai, sendo o restante detido pelo governo provincial de Guangdong.\n\nAs finanças dos governos locais dependem fortemente das receitas provenientes da venda de direitos de uso da terra. A queda nos investimentos imobiliários pressionou os cofres públicos. Além disso, o governo central encontra-se em uma posição difícil para intervir e aliviar a situação.\n\nSe as autoridades do governo central socorrerem a Huafa, \"terão de oferecer apoio também a outras regiões\", afirmou Naoki Tsukioka, economista-chefe do Mizuho Research Institute.\n\nNa terça-feira, a Reuters informou que o governo municipal de Zhuhai planeja realizar uma reunião com cerca de 50 bancos para prestar apoio a empresas estatais locais, incluindo a Huafa.\n\nEntre as emissões de títulos canceladas desde novembro, as empresas estatais locais representaram quase 70%. Por exemplo, a Tianjin Jinnan City Construction Investment cancelou cerca de 1 bilhão de yuans em títulos corporativos, citando a volatilidade do mercado.\n\nNo ano passado, o montante da dívida que excedia a capacidade de pagamento das LGFVs atingiu 38 trilhões de yuans, segundo uma análise de Sherry Zhao, diretora sênior da Fitch Ratings. Esse valor representa um aumento de 4 trilhões de yuans em relação a 2025, e a tendência de alta deve continuar este ano e nos anos seguintes.\n\nComo as LGFVs não estão incluídas nos orçamentos dos governos locais, elas são frequentemente referidas como \"dívida oculta\". O passivo total das LGFVs deve crescer 7% este ano, atingindo 76,7 trilhões de yuans, segundo o Fundo Monetário Internacional (FMI).",
-    "published": "2026-12-24T03:53:43+00:00",
-    "themes": [
-      "Economia",
-      "Politica"
-    ],
-    "summary": "Empresas estatais locais da China cancelaram um total de 120 bilhões de yuans (US$ 17,8 bilhões) em ofertas de títulos planejadas desde novembro, levantando preocupações sobre seus elevados níveis de endividamento.\n\nEm novembro, 92 emissões de títulos, totalizando 65,6 bilhões de",
     "relevance": 5
   }
 ]
