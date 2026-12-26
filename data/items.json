@@ -1,5 +1,29 @@
 [
   {
+    "source": "Folha",
+    "title": "Preços reais de imóveis residenciais sofrem mais longa sequência de quedas desde 2008",
+    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/precos-reais-de-imoveis-residenciais-sofrem-mais-longa-sequencia-de-quedas-desde-2008.shtml",
+    "description": "Os preços dos imóveis residenciais no mundo, em termos reais, atravessam sua mais longa sequência de quedas desde o início dos registros recentes, há quase duas décadas, à medida que o encarecimento do crédito e a alta da inflação pressionam o valor das propriedades.\nLeia mais (12/26/2026 - 16h16)",
+    "published": "2026-12-26T19:16:00+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "Os preços dos imóveis residenciais no mundo, em termos reais, atravessam sua mais longa sequência de quedas desde o início dos registros recentes, há quase duas décadas, à medida que o encarecimento do crédito e a alta da inflação pressionam o valor das propriedades.\nLeia mais (1",
+    "relevance": 5
+  },
+  {
+    "source": "O Globo",
+    "title": "Primeiro concurso da Agência Nacional de Proteção de Dados terá 50 vagas e salário de até R$ 17.700",
+    "link": "https://oglobo.globo.com/economia/concurso-publico/noticia/2026/12/26/primeiro-concurso-da-agencia-nacional-de-protecao-de-dados-tera-50-vagas-e-salario-de-ate-r-17700.ghtml",
+    "description": "A Agência Nacional de Proteção de Dados (ANPD) vai realizar o primeiro concurso público. O edital, publicado no Diário Oficial da União na segunda-feira (dia 21), oferece 50 vagas imediatas para o cargo de especialista em regulação de proteção de dados, com remuneração inicial de até R$ 17.726,42.\nSaiba como participar: Receita Federal recebe inscrições para concurso com 146 vagas e salários de até R$ 23 mil\nEntenda: Concurso Nacional Unificado (CNU3) terá novo modelo em 2027\nAs inscrições abrem na próxima segunda-feira (dia 28) e seguem até 25 de janeiro de 2027, no site do Centro Brasileiro de Pesquisa em Avaliação e Seleção e de Promoção de Eventos (Cebraspe), organizador da seleção. A taxa está no valor de R$ 160.\nDe acordo com o edital, todas as vagas exigem nível superior e estão divididas em quatro especialidades. Os aprovados vão trabalhar em Brasília.\nOs novos servidores serão os primeiros do quadro próprio da agência, que ganhou atribuições recentemente. Neste ano, a ANPD se tornou agência reguladora federal e, aém da Lei Geral de Proteção de Dados Pessoais (LGPD), passou a fiscalizar o Estatuto Digital da Criança e do Adolescente (ECA Digital) e as regras do Marco Civil da Internet.\nSegundo a agência, o trabalho combina análise jurídica, conhecimento de tecnologia e dados, análise econômica e diálogo com a sociedade, com o setor regulado e com autoridades de outros países.\nQuem pode concorrer\nA especialidade com mais oportunidades é a de direito, com 25 vagas, restrita a graduados no curso.\nPrevê ministra: INSS poderá ter novo concurso para nível superior em 2027\nO segmentos de dados e regulação e geral têm dez vagas cada e aceitam diploma em qualquer área. O que muda entre elas é o conteúdo das provas. A primeira cobra estatística, programação e análise de dados. Já a segunda inclui gestão de riscos, governança e conformidade.\nTecnologia da Informação tem cinco vagas, para formados em cursos como ciência da computação, sistemas de informação e engenharia de software, bacharéis em tecnologia da informação ou ciência de dados.\nDo total, 30% das vagas são reservadas a candidatos negros, indígenas e quilombolas. Outros 5% vão para pessoas com deficiência.\nProvas e isenção\nAs provas objetivas e discursivas serão aplicadas nas 27 capitais do país em 18 de abril de 202. A seleção inclui ainda avaliação de títulos, que serve apenas para classificar os candidatos, e um curso de formação classificatório e presencial em Brasília.\nProposta: ‘Não é o povão que usa’, diz deputado que propõe fim das notas de R$ 50, R$ 100 e R$ 200\nO pedido de isenção da taxa pode ser feito no mesmo período das inscrições, de 28 de dezembro a 25 de janeiro de 2027, por três grupos de candidatos:\ninscritos no CadÚnico;\nquem não está no CadÚnico, mas comprova renda familiar de até 1,5 salário mínimo (em 2027, será de R$ 2.614,50) por pessoa;\ndoadores de medula óssea cadastrados em entidades reconhecidas pelo Ministério da Saúde.\nO concurso tem validade de dois anos, prorrogável por igual período.\nInitial plugin text",
+    "published": "2026-12-26T19:03:49+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "A Agência Nacional de Proteção de Dados (ANPD) vai realizar o primeiro concurso público. O edital, publicado no Diário Oficial da União na segunda-feira (dia 21), oferece 50 vagas imediatas para o cargo de especialista em regulação de proteção de dados, com remuneração inicial de",
+    "relevance": 5
+  },
+  {
     "source": "InfoMoney",
     "title": "Iraque coloca forças de segurança do país em alerta máximo após ameaça de milícia",
     "link": "https://www.infomoney.com.br/mundo/iraque-coloca-forcas-de-seguranca-do-pais-em-alerta-maximo-apos-ameaca-de-milicia/",
@@ -33,7 +57,13 @@
       "Politica"
     ],
     "summary": "O presidente nacional do Partido Social Democrático (PSD), Gilberto Kassab, disse que recebeu com alegria e ciente da grande responsabilidade o convite para comandar o ministério das Cidades. O anúncio foi realizado neste sábado, 26, pelo presidente Luiz Inácio Lula da Silva dura",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "InfoMoney",
+        "link": "https://www.infomoney.com.br/politica/kassab-diz-estar-ciente-da-grande-responsabilidade-de-comandar-ministerio-das-cidades/"
+      }
+    ]
   },
   {
     "source": "InfoMoney",
@@ -179,6 +209,10 @@
       {
         "source": "Poder360",
         "link": "https://www.poder360.com.br/poder-governo/lula-confirma-fatima-bezerra-no-ministerio-das-mulheres/"
+      },
+      {
+        "source": "G1 - Política",
+        "link": "https://g1.globo.com/politica/noticia/2026/12/26/lula-anuncia-fatima-bezerra-como-ministra-das-mulheres.ghtml"
       }
     ]
   },
@@ -3933,31 +3967,6 @@
       "Politica"
     ],
     "summary": "Retrospectiva de Gordon Parks no CCBB, mostra inédita com 80 obras de Picasso na Galeria Vão, do Sesc e grande mostra de Joaquín Torres Garcia no MAC-Niterói estão entre os destaques da programação dos museus e centros culturais cariocas. Abaixo, confira as principais exposições ",
-    "relevance": 5
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "Orçamento do Japão para ano fiscal 2027 deve saltar 25%, ao recorde de US$ 938 bilhões",
-    "link": "https://valor.globo.com/mundo/noticia/2026/12/24/oramento-do-japo-para-ano-fiscal-2027-deve-saltar-25-pontos-percentuais-ao-recorde-de-us-938-bilhes.ghtml",
-    "description": "O Japão planeja elevar seu orçamento inicial em 25%, alcançando o patamar recorde de 151,7 trilhões de ienes (US$ 938 bilhões) para o ano fiscal com início em abril de 2027. A medida faz parte da estratégia do governo da primeira-ministra, Sanae Takaichi, de ampliar os investimentos, mantendo, ao mesmo tempo, a confiança dos mercados de títulos públicos.\n\nAo anunciar o valor na quarta-feira, Takaichi informou que a emissão de novos títulos do governo será de 39,5 trilhões de ienes, visando preservar a confiança do mercado. Espera-se que o gabinete aprove a proposta orçamentária na sexta-feira.\n\nO projeto de orçamento supera o montante de 122 trilhões de ienes do ano fiscal em curso. Mais de 13 trilhões de ienes serão destinados à estratégia de crescimento do governo. O valor total também contempla cortes de impostos sobre alimentos e bebidas, além de um aumento nos gastos com defesa. Takaichi afirmou que a receita tributária total para o ano fiscal de 2027 deve atingir cerca de 100 trilhões de ienes.\n\nSob sua política fiscal, definida por ela como \"proativa e responsável\", o governo priorizará investimentos em crescimento e gestão de crises. Foi criada uma nova categoria orçamentária, denominada \"Japão forte e próspero\", que não impõe limites de gastos às solicitações de verbas feitas pelos ministérios, visando incentivar investimentos em setores estratégicos, como inteligência artificial e semicondutores.\n\nO governo de Takaichi declarou que pretende reduzir a dependência de orçamentos suplementares — aprovados ao longo do ano — incorporando, em vez disso, os gastos necessários ao orçamento anual inicial. A transferência de programas, anteriormente financiados por meio de orçamentos suplementares, para o orçamento inicial também contribuiu para o aumento das despesas totais.\n\nO desafio será conciliar o crescimento dos gastos com a disciplina fiscal. Takaichi ressaltou que a emissão de 39,5 trilhões de ienes em novos títulos no ano fiscal de 2027 será inferior ao montante combinado de 41,3 trilhões de ienes — somando o orçamento suplementar do ano fiscal de 2025 e o orçamento inicial do ano fiscal de 2026.\n\nNo entanto, as novas emissões de títulos previstas no orçamento inicial para o ano fiscal de 2026 totalizaram 29,5 trilhões de ienes, cerca de 10 trilhões de ienes abaixo do novo plano. O governo pretende aumentar a arrecadação tributária e obter receitas adicionais não tributárias para cobrir novas necessidades de gastos e limitar o aumento na emissão de títulos. Espera-se que mais de 3 trilhões de ienes sejam devolvidos ao tesouro nacional a partir de fundos governamentais.\n\n23/12/2026 23:21:52",
-    "published": "2026-12-24T05:31:24+00:00",
-    "themes": [
-      "Economia",
-      "Politica"
-    ],
-    "summary": "O Japão planeja elevar seu orçamento inicial em 25%, alcançando o patamar recorde de 151,7 trilhões de ienes (US$ 938 bilhões) para o ano fiscal com início em abril de 2027. A medida faz parte da estratégia do governo da primeira-ministra, Sanae Takaichi, de ampliar os investimen",
-    "relevance": 5
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "Presidente do Banco do Japão vê IA como fator-chave na formulação de políticas",
-    "link": "https://valor.globo.com/financas/noticia/2026/12/24/presidente-do-banco-do-japo-v-ia-como-fator-chave-na-formulao-de-polticas.ghtml",
-    "description": "O presidente do Banco do Japão (BoJ), Kazuo Ueda, enfatizou a importância da inteligência artificial (IA) na formulação de políticas, em um momento em que as atenções se voltam para o prazo do próximo aumento das taxas de juros, após o banco central ter elevado sua taxa básica ao nível mais alto em 31 anos na semana passada.\n Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-    "published": "2026-12-24T05:30:36+00:00",
-    "themes": [
-      "Economia"
-    ],
-    "summary": "O presidente do Banco do Japão (BoJ), Kazuo Ueda, enfatizou a importância da inteligência artificial (IA) na formulação de políticas, em um momento em que as atenções se voltam para o prazo do próximo aumento das taxas de juros, após o banco central ter elevado sua taxa básica ao",
     "relevance": 5
   }
 ]
