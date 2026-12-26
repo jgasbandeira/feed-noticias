@@ -1,5 +1,17 @@
 [
   {
+    "source": "Poder360",
+    "title": "Indústria tem maior nível preocupação em 40 anos, diz presidente da Fiemg",
+    "link": "https://www.poder360.com.br/poder-economia/industria-tem-maior-nivel-preocupacao-em-40-anos-diz-presidente-da-fiemg/",
+    "description": "Presidente da Fiemg afirma que juros elevados, aumento de impostos e mudanças trabalhistas formam uma “tempestade perfeita” para 2027",
+    "published": "2026-12-26T09:00:15+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "Presidente da Fiemg afirma que juros elevados, aumento de impostos e mudanças trabalhistas formam uma “tempestade perfeita” para 2027",
+    "relevance": 5
+  },
+  {
     "source": "O Globo",
     "title": "Governo Lula e Fonteles contrataram pesquisas no Piauí para sondar reação a renúncia",
     "link": "https://oglobo.globo.com/blogs/malu-gaspar/post/2026/12/governo-lula-e-fonteles-contrataram-pesquisas-no-piaui-para-sondar-reacao-a-renuncia.ghtml",
@@ -3895,24 +3907,5 @@
     ],
     "summary": "Após conversa com o presidente Luiz Inácio Lula da Silva na tarde desta quarta-feira no Palácio Alvorada, o ex-governador do Acre Jorge Viana passou a ser considerado no entorno do petista como nome certo para comandar o Ministério do Meio Ambiente em seu quarto mandato. \nA escol",
     "relevance": 5
-  },
-  {
-    "source": "Money Times",
-    "title": "Wall Street ignora inflação acima do esperado e fecha em alta com Nvidia (NVDA)",
-    "link": "https://www.moneytimes.com.br/wall-23-12-26-lils/",
-    "description": "Os índices de Wall Street terminaram o pregão desta quarta-feira (23) no azul, impulsionada pela recuperação do setor de tecnologia e retomada da alta de fim de ano. Dados de inflação e atividade econômica ficaram em segundo plano. Em destaque, as ações da Nvidia (NVDA) tiveram ganho de 4,36% (US$ 140,81). Confira o fechamento dos [&#8230;]",
-    "published": "2026-12-23T21:04:22+00:00",
-    "themes": [
-      "Economia",
-      "Mercado Financeiro"
-    ],
-    "summary": "Os índices de Wall Street terminaram o pregão desta quarta-feira (23) no azul, impulsionada pela recuperação do setor de tecnologia e retomada da alta de fim de ano. Dados de inflação e atividade econômica ficaram em segundo plano. Em destaque, as ações da Nvidia (NVDA) tiveram g",
-    "relevance": 5,
-    "related": [
-      {
-        "source": "InfoMoney",
-        "link": "https://www.infomoney.com.br/mercados/wall-street-fecha-em-alta-e-nasdaq-avanca-1-com-dado-de-inflacao-e-queda-do-petroleo/"
-      }
-    ]
   }
 ]
