@@ -1,5 +1,29 @@
 [
   {
+    "source": "Valor Econômico",
+    "title": "Carnaval 2027 exige planejamento antecipado e ações regionais das marcas",
+    "link": "https://valor.globo.com/empresas/marketing/noticia/2026/12/26/carnaval-2027-exige-planejamento-antecipado-e-acoes-regionais-das-marcas.ghtml",
+    "description": "O planejamento das marcas para o Carnaval de 2027 começa cada vez mais cedo e vai além da compra de espaços em blocos e camarotes. Agências de live marketing e organizadores de eventos têm estruturado projetos que combinam experiências presenciais, serviços ao folião, influenciadores, produção de conteúdo e análise de dados para transformar a festa em uma plataforma de negócios. Outra frente é a regionalização das campanhas e a aproximação com a geração Z, que impõe novos desafios de linguagem e relacionamento com o público. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+    "published": "2026-12-26T14:17:59+00:00",
+    "themes": [
+      "Mercado Financeiro"
+    ],
+    "summary": "O planejamento das marcas para o Carnaval de 2027 começa cada vez mais cedo e vai além da compra de espaços em blocos e camarotes. Agências de live marketing e organizadores de eventos têm estruturado projetos que combinam experiências presenciais, serviços ao folião, influenciad",
+    "relevance": 5
+  },
+  {
+    "source": "Folha",
+    "title": "Como o fim das bets no Brasil impactou a vida de apostadores",
+    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/como-o-fim-das-bets-no-brasil-impactou-a-vida-de-apostadores.shtml",
+    "description": "Mais de dois meses depois de o governo federal proibir as casas de apostas e os jogos online no Brasil, muitas pessoas que desenvolveram dependência em bets não interromperam o comportamento. Apesar da retirada das plataformas autorizadas do mercado, sites clandestinos, aplicativos e canais de divulgação nas redes sociais continuam oferecendo caminhos para quem quer apostar.\nLeia mais (12/26/2026 - 11h16)",
+    "published": "2026-12-26T14:16:00+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "Mais de dois meses depois de o governo federal proibir as casas de apostas e os jogos online no Brasil, muitas pessoas que desenvolveram dependência em bets não interromperam o comportamento. Apesar da retirada das plataformas autorizadas do mercado, sites clandestinos, aplicativ",
+    "relevance": 5
+  },
+  {
     "source": "Money Times",
     "title": "Como apresentar um podcast em 2026",
     "link": "https://www.moneytimes.com.br/como-apresentar-um-podcast-em-2026/",
@@ -826,6 +850,10 @@
       {
         "source": "O Globo",
         "link": "https://oglobo.globo.com/politica/noticia/2026/12/26/pedido-da-pgr-para-tirar-caso-master-de-mendonca-amplia-guerra-por-relatoria-e-fachin-fala-em-analise-rigorosa.ghtml"
+      },
+      {
+        "source": "O Globo",
+        "link": "https://oglobo.globo.com/politica/noticia/2026/12/26/fachin-manda-mendonca-se-manifestar-sobre-pedido-de-gonet-para-mudar-relatoria-do-caso-master.ghtml"
       }
     ]
   },
@@ -917,7 +945,13 @@
       "Politica"
     ],
     "summary": "Fachada do Congresso Nacional, a sede das duas Casas do Poder Legislativo brasileiro, durante o amanhecer.    As cúpulas abrigam os plenários da Câmara dos Deputados (côncava) e do Senado Federal (convexa), enquanto que nas duas torres - as mais altas de Brasília, com 100 metros ",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "InfoMoney",
+        "link": "https://www.infomoney.com.br/politica/datafolha-40-consideram-trabalho-dos-ministros-do-stf-ruim-ou-pessimo/"
+      }
+    ]
   },
   {
     "source": "Valor Econômico",
@@ -941,7 +975,13 @@
       "Politica"
     ],
     "summary": "O Congresso Nacional chega ao fim da atual legislatura com uma avaliação negativa maior do que a registrada há quatro anos. Pesquisa Datafolha divulgada nesta sexta-feira (25) mostra que 32% dos brasileiros consideram ruim ou péssimo o desempenho de deputados federais e senadores",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Poder360",
+        "link": "https://www.poder360.com.br/poder-justica/avaliacao-negativa-do-stf-cai-para-40-diz-datafolha/"
+      }
+    ]
   },
   {
     "source": "Valor Econômico",
@@ -1050,6 +1090,10 @@
       {
         "source": "Valor Econômico",
         "link": "https://valor.globo.com/politica/noticia/2026/12/25/pedido-da-pgr-para-tirar-mendona-do-caso-master-ser-analisado-com-serenidade-responsabilidade-e-rigor-jurdico-diz-fachin.ghtml"
+      },
+      {
+        "source": "G1 - Economia",
+        "link": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/26/fachin-vai-ouvir-mendonca-antes-de-decidir-sobre-pedido-da-pgr-para-tira-lo-do-caso-master.ghtml"
       }
     ]
   },
@@ -3855,40 +3899,5 @@
     ],
     "summary": "O comportamento da inflação em 2026 chegou a alimentar a expectativa de que o Brasil encerraria o ano dentro do intervalo de tolerância da meta. A inflação perdeu força em meados do ano, registrou deflação em agosto, mas voltou a acelerar a partir de setembro, quando os preços do",
     "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "Advogado de Lulinha, Marco Aurélio de Carvalho assumirá Ministério da Justiça",
-    "link": "https://oglobo.globo.com/politica/noticia/2026/12/23/advogado-de-lulinha-marco-aurelio-de-carvalho-assumira-ministerio-da-justica.ghtml",
-    "description": "O advogado Marco Aurélio de Carvalho, líder do Grupo Prerrogativas, assumirá o Ministério da Justiça (MJ) no quarto mandato do presidente Luiz Inácio Lula da Silva. O convite foi feito pelo petista nesta semana e o anúncio deve acontecer depois do Natal.\nCarvalho é advogado de Fábio Luís Lula da Silva, o Lulinha, filho do presidente, alvo de três inquéritos autorizados pelo Supremo Tribunal Federal (STF) em que é investigado por suspeitas de tráfico de influência em negócios ligados ao governo federal. O futuro ministro tem ainda uma relação pessoal com o presidente e costuma frequentar o Palácio da Alvorada.\nO Prerrogativas, que é liderado por Carvalho, surgiu como uma grupo de Whatsapp formado por profissionais do Direito que eram críticos à Operação Lava-Jato. Com o tempo, passou a realizar festas de fim de fim de ano, que sempre contam com a presença de Lula.\nO Ministério da Justiça perderá no quarto mandato de Lula as atribuições de cuidar da Segurança Pública, área que será de responsabilidade de uma nova pasta comandada pelo vice-presidente Geraldo Alckmin.\nDiante do esvaziamento da pasta, o GLOBO mostrou que o atual ministro da Justiça, Wellington César Lima e Silva, tem se articulado para que o Conselho de Controle de Atividades Financeiras (Coaf) saia da estrutura do Banco Central e vá para o MJ.\nA principal missão do novo ministro será elaborar a reforma do Judiciário. Durante a campanha eleitoral, Lula disse que, caso fosse reeleito, elaboraria uma proposta sobre o tema.\nO petista defendeu o estabelecimento de mandatos para ministros do Supremo e de uma idade mínima para ingresso na Corte \nO Prerrogativas, grupo de advogados do qual Carvalho é coordenador, apresentou em novembro uma proposta preliminar de reforma do Judiciário.\nO texto estabelece mandatos fixos de 12 anos para ministros do STF, sem possibilidade de recondução, com idade mínima de 45 anos, quarentena de quatro anos após a saída e pisos de diversidade racial e de gênero nas indicações. A proposta também prevê a criação de um código de ética por lei complementar para regulamentar o recebimento de presentes, hospitalidades e agendas públicas, além de restringir o foro por prerrogativa de função no Supremo apenas aos chefes dos três Poderes e ao procurador-geral da República, transferindo o julgamento de parlamentares federais, governadores e prefeitos para colegiados de primeiro grau.\nFiliado ao PT, Marco Aurélio de Carvalho começou a sua militância na PUC-SP, onde se formou. Trabalhou com o então vereador José Eduardo Cardozo na Câmara Municipal e foi coordenador do setorial jurídico do PT.",
-    "published": "2026-12-23T23:14:12+00:00",
-    "themes": [
-      "Economia",
-      "Politica"
-    ],
-    "summary": "O advogado Marco Aurélio de Carvalho, líder do Grupo Prerrogativas, assumirá o Ministério da Justiça (MJ) no quarto mandato do presidente Luiz Inácio Lula da Silva. O convite foi feito pelo petista nesta semana e o anúncio deve acontecer depois do Natal.\nCarvalho é advogado de Fá",
-    "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "EUA e China vão prorrogar trégua comercial por seis meses, diz Bessent",
-    "link": "https://oglobo.globo.com/economia/noticia/2026/12/23/eua-e-china-vao-prorrogar-tregua-comercial-por-seis-meses-diz-bessent.ghtml",
-    "description": "Os Estados Unidos e a China vão prorrogar por seis meses a trégua comercial que expiraria em janeiro, afirmou nesta quarta-feira o secretário do Tesouro americano, Scott Bessent.\nEm alfinetada a Taiwan, Trump aponta China como líder na fabricação de chips\nAlvos do tarifaço de Trump, Brasil e Canadá abrem negociação comercial e selam parceria com México\n“Os EUA e a China concordaram em prorrogar por seis meses o Acordo de Busan, até 10 de julho de 2027”, anunciou Bessent em uma publicação nas redes sociais. “Isso evita perturbações desnecessárias na economia, enquanto intensificamos nossos esforços para recuperar indústrias estratégicas.”\nA medida prolonga uma espécie de distensão nas relações comerciais entre as duas maiores economias do mundo, que já dura vários meses. Washington suspendeu tarifas elevadas sobre produtos chineses, enquanto Pequim suspendeu os controles sobre as exportações de minerais de terras raras e concordou em ampliar as compras de produtos agrícolas americanos. A Embaixada da China em Washington não respondeu imediatamente a um pedido de comentário.\nA renovação era amplamente esperada. O presidente dos EUA Donald Trump afirmou recentemente que os dois países prorrogariam a trégua, sem fornecer detalhes. Em setembro, os dois países já haviam concordado com uma prorrogação que vigoraria até 10 de janeiro.\nInitial plugin text\nO anúncio ocorre em um momento em que controles mais rígidos sobre as exportações de tecnologia avançada ameaçam tensionar as relações entre os EUA e a China, após um escândalo envolvendo o CEO da Nvidia, Jensen Huang. Huang deixou brevemente o comando da fabricante de chips após admitir ter tido um relacionamento extraconjugal com Alice Huang, ex-executiva da Megaspeed International, que algumas autoridades americanas apontam como espiã chinesa. A Megaspeed era cliente da Nvidia.\nTrump avalia agora se deve vetar uma legislação aprovada por unanimidade pelo Congresso, controlado pelos republicanos, que busca estabelecer novas restrições para impedir que empresas como Nvidia e ASML vendam chips e equipamentos avançados de inteligência artificial à China.\nNesta semana, o presidente manifestou preocupação de que a legislação possa afetar negativamente as fabricantes de chips, a economia e as relações entre os EUA e a China.\nNa semana passada, Pequim alertou que adotaria contramedidas “para salvaguardar sua soberania, segurança e interesses de desenvolvimento” caso os EUA levem adiante a legislação.",
-    "published": "2026-12-23T23:11:21+00:00",
-    "themes": [
-      "Economia"
-    ],
-    "summary": "Os Estados Unidos e a China vão prorrogar por seis meses a trégua comercial que expiraria em janeiro, afirmou nesta quarta-feira o secretário do Tesouro americano, Scott Bessent.\nEm alfinetada a Taiwan, Trump aponta China como líder na fabricação de chips\nAlvos do tarifaço de Tru",
-    "relevance": 5,
-    "related": [
-      {
-        "source": "G1 - Economia",
-        "link": "https://g1.globo.com/economia/noticia/2026/12/23/china-eua-tregua.ghtml"
-      },
-      {
-        "source": "Valor Econômico",
-        "link": "https://valor.globo.com/mundo/noticia/2026/12/23/eua-e-china-concordam-com-prorrogao-de-6-meses-de-acordo-comercial-de-busan.ghtml"
-      }
-    ]
   }
 ]
