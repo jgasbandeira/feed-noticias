@@ -1,5 +1,30 @@
 [
   {
+    "source": "Money Times",
+    "title": "Ibovespa quebra sequência negativa de dezembro e sobe 1% na semana do Natal; Vamos (VAMO3) e Assaí (ASAI3) são destaques",
+    "link": "https://www.moneytimes.com.br/ibovespa-destaques-da-semana-52-lils/",
+    "description": "O Ibovespa (IBOV) quebrou a sequência negativa e encerrou a semana em tom positivo pela primeira vez em dezembro, mesmo com a liquidez reduzida pelo feriado de Natal. Com apenas três pregões, o principal índice da bolsa brasileira acumulou alta de 1,17% na semana e encerrou a última sessão aos 166.987,43 pontos. Já o dólar [&#8230;]",
+    "published": "2026-12-26T11:42:00+00:00",
+    "themes": [
+      "Economia",
+      "Mercado Financeiro"
+    ],
+    "summary": "O Ibovespa (IBOV) quebrou a sequência negativa e encerrou a semana em tom positivo pela primeira vez em dezembro, mesmo com a liquidez reduzida pelo feriado de Natal. Com apenas três pregões, o principal índice da bolsa brasileira acumulou alta de 1,17% na semana e encerrou a últ",
+    "relevance": 5
+  },
+  {
+    "source": "O Globo",
+    "title": "Comandante dos bombeiros sobre incêndio que deixou 14 mortos em SC: 'Fogo se propagou muito rápido'",
+    "link": "https://oglobo.globo.com/brasil/noticia/2026/12/26/comandante-dos-bombeiros-sobre-incendio-que-deixou-14-mortos-em-sc-fogo-se-propagou-muito-rapido.ghtml",
+    "description": "O incêndio que atingiu uma casa de repouso em Porto Belo, no litoral de Santa Catarina, deixou 14 mortos e mobilizou 23 bombeiros. Segundo o tenente-coronel Silva Martins, comandante do 13º Batalhão de Bombeiros Militar, as chamas se espalharam rapidamente pelo imóvel, que tinha telhado com estrutura de madeira, forro de PVC e cilindros de oxigênio. Em entrevista à BandNews FM, nesta sexta-feira (26), ele afirmou que uma funcionária não conseguiu retirar mais pessoas do local devido à velocidade com que o fogo avançou. \nVídeo mostra incêndio que deixou 14 mortos em casa de repouso em Santa Catarina\nApós incêndio em casa de repouso, 14 idosos morrem em Porto Belo (SC)\n— O incêndio se propagou de uma forma muito rápida, muito intensa — disse o comandante.\nSegundo Silva Martins, além das 14 vítimas fatais, sete pessoas foram encaminhadas a unidades hospitalares da região, principalmente para Unidades de Pronto Atendimento (UPAs). Outras três foram levadas por familiares. A maior parte das vítimas era de idosos que estavam na instituição. Entre os atendidos estavam também uma funcionária e um vizinho que ajudou a retirar pessoas do imóvel e sofreu queimaduras durante o resgate.\nO vizinho precisou ser transferido posteriormente para o Hospital Marieta, em Itajaí, após o agravamento do quadro de queimaduras. De acordo com o comandante, ele havia atuado nos primeiros momentos da ocorrência, antes mesmo da chegada das equipes de emergência.\nA última vítima foi retirada do imóvel por volta das 2h30 desta sexta-feira, com auxílio da Polícia Científica. Os trabalhos de perícia começaram ainda durante a madrugada e foram retomados por volta das 5h, com atuação conjunta dos bombeiros e da Polícia Científica. As causas do incêndio ainda não foram identificadas.\n— A gente precisa agir com bastante responsabilidade, até em respeito a todas as vítimas e todos os familiares — afirmou Silva Martins ao comentar a investigação.\nEstrutura do imóvel dificultou combate às chamas\nO comandante explicou que, embora a estrutura principal da casa fosse de alvenaria, o telhado tinha componentes de madeira e o forro era de PVC. O imóvel também armazenava cilindros de oxigênio utilizados em cuidados com os idosos. Segundo ele, essas características contribuíram para a intensidade do incêndio.\nAs primeiras equipes chegaram ao endereço cerca de dez minutos depois do acionamento. O atendimento contou com oito viaturas e profissionais de Porto Belo, Itapema, Tijucas e Balneário Camboriú. O trânsito intenso na região, que recebe mais visitantes durante as festas de fim de ano, também dificultou o deslocamento das equipes.\nDe acordo com Silva Martins, testemunhas e funcionários relataram que o fogo começou e se alastrou em pouco tempo. A funcionária da instituição, inclusive, afirmou que não conseguiu realizar mais ações de resgate porque as chamas avançaram rapidamente.\nApesar da intensidade do incêndio, os bombeiros conseguiram evitar que o fogo atingisse construções vizinhas. Uma equipe de Tijucas atuou no resfriamento de um imóvel nos fundos da propriedade, impedindo que as chamas se propagassem para outras edificações.",
+    "published": "2026-12-26T11:38:57+00:00",
+    "themes": [
+      "Mercado Financeiro"
+    ],
+    "summary": "O incêndio que atingiu uma casa de repouso em Porto Belo, no litoral de Santa Catarina, deixou 14 mortos e mobilizou 23 bombeiros. Segundo o tenente-coronel Silva Martins, comandante do 13º Batalhão de Bombeiros Militar, as chamas se espalharam rapidamente pelo imóvel, que tinha ",
+    "relevance": 5
+  },
+  {
     "source": "G1 - Política",
     "title": "Datafolha: 40% consideram ruim ou péssimo o trabalho dos ministros do STF",
     "link": "https://g1.globo.com/politica/noticia/2026/12/26/datafolha-avaliacao-ministros-stf.ghtml",
@@ -1206,7 +1231,13 @@
       "Politica"
     ],
     "summary": "A China vai acelerar os gastos do governo em 2027, em uma tentativa de tornar a política fiscal mais eficaz, informou o Ministério das Finanças nesta sexta-feira. A lentidão na execução das despesas públicas transformou as contas do governo em um importante entrave ao crescimento",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Money Times",
+        "link": "https://www.moneytimes.com.br/china-planeja-aumentar-gastos-em-2027-para-impulsionar-economia/"
+      }
+    ]
   },
   {
     "source": "G1 - Economia",
@@ -3857,29 +3888,5 @@
         "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/receita-federal-estava-pronta-e-adiamento-da-reforma-tributaria-foi-gesto-a-setores-diz-ceron.shtml"
       }
     ]
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "WPP terá ex-CFO da Dentsu no comando de suas finanças",
-    "link": "https://valor.globo.com/empresas/marketing/noticia/2026/12/23/wpp-tera-ex-cfo-da-dentsu-no-comando-de-suas-financas.ghtml",
-    "description": "O grupo britânico de publicidade WPP anunciou nesta terça-feira (22) a nomeação de Nick Priday, que atuou por cerca de 11 anos na concorrente japonesa Dentsu, para o cargo de executivo-chefe de finanças (CFO). Ele assumirá a função no primeiro semestre de 2027, em substituição a Joanne Wilson, cuja saída foi anunciada em setembro.\nCom mais de 20 anos de experiência nos mercados de publicidade, mídia e marketing, Priday atuava desde setembro de 2025 como CFO da Super Entertainment (anteriormente Superstruct Entertainment), grupo global de entretenimento ao vivo que tem entre seus investidores as gestoras KKR e CVC.\nNa Dentsu, o executivo foi responsável pelas finanças da divisão internacional do grupo entre 2013 e 2023, quando passou a comandar as operações financeiras de toda a companhia, incluindo os negócios no Japão. Permaneceu nessa função até março de 2024.\nDurante sua trajetória no grupo japonês, esteve à frente do programa internacional de aquisições, que contribuiu para a expansão das capacidades digitais da companhia e de sua presença nos Estados Unidos.\nNa WPP, ele também integrará o conselho de administração.\n“Ele entende o modelo de negócio das agências, nossos clientes e nossos talentos, e liderou grandes estruturas financeiras globais em processos significativos de aquisição, integração e transformação. Sua experiência nos mercados de capitais também será valiosa à medida que a WPP avança em direção à aceleração do crescimento”, afirmou, em comunicado, a executiva-chefe (CEO) da WPP, Cindy Rose.\nJá Wilson decidiu deixar a companhia para assumir o mesmo cargo na Diageo, maior fabricante de destilados do mundo. A executiva permanecerá na WPP até a chegada de seu sucessor.\nA WPP vem promovendo mudanças em sua estrutura desde que Rose assumiu o comando global da companhia, em setembro de 2025. No terceiro trimestre deste ano, o grupo britânico registrou receita líquida de 2,411 bilhões de libras (US$ 3,23 bilhões), queda de 2% em relação ao mesmo período de 2025.\nEm comunicado, Priday destacou o plano estratégico Elevate28, voltado à construção de uma companhia mais simples e integrada.\n“Espero trabalhar com Cindy, o conselho de administração e a equipe de liderança para executar essa estratégia, promover um desempenho financeiro sustentável e gerar valor duradouro para os clientes, funcionários e acionistas da WPP”, disse ele.",
-    "published": "2026-12-23T22:01:18+00:00",
-    "themes": [
-      "Mercado Financeiro"
-    ],
-    "summary": "O grupo britânico de publicidade WPP anunciou nesta terça-feira (22) a nomeação de Nick Priday, que atuou por cerca de 11 anos na concorrente japonesa Dentsu, para o cargo de executivo-chefe de finanças (CFO). Ele assumirá a função no primeiro semestre de 2027, em substituição a ",
-    "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "Escolha do novo ministério só terá desfecho na semana que vem",
-    "link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/escolha-do-novo-ministerio-so-tera-desfecho-na-semana-que-vem.ghtml",
-    "description": "Lula não vai definir todo o seu ministério hoje. Nem amanhã. Vai deixar algumas poucas pastas para bater o martelo na segunda-feira que vem.\nEntre elas, a do Meio Ambiente, que está quase certo será ocupada pelo ex-governador do Acre Jorge Vianna, mas que Lula só anunciará oficialmente na segunda-feira, dia 28.\nEm 2022, Lula anunciou os últimos integrantes de sua equipe no dia 29 de dezembro — três dias antes da posse presidencial.",
-    "published": "2026-12-23T21:54:18+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "Lula não vai definir todo o seu ministério hoje. Nem amanhã. Vai deixar algumas poucas pastas para bater o martelo na segunda-feira que vem.\nEntre elas, a do Meio Ambiente, que está quase certo será ocupada pelo ex-governador do Acre Jorge Vianna, mas que Lula só anunciará oficia",
-    "relevance": 5
   }
 ]
