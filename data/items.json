@@ -1,5 +1,41 @@
 [
   {
+    "source": "Financial Times",
+    "title": "The wild year in the world’s hottest stock market",
+    "link": "https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1",
+    "description": "Millions of South Koreans have experienced elation and despair as they bet on an extraordinary boom",
+    "published": "2026-12-26T02:00:09+00:00",
+    "themes": [
+      "Mercado Financeiro"
+    ],
+    "summary": "Millions of South Koreans have experienced elation and despair as they bet on an extraordinary boom",
+    "relevance": 5
+  },
+  {
+    "source": "Folha",
+    "title": "Ceron defende regra que prioriza concessionárias em pagamento de precatórios",
+    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/ceron-defende-regra-que-prioriza-concessionarias-em-pagamento-de-precatorios.shtml",
+    "description": "O secretário-executivo do Ministério da Fazenda, Rogério Ceron, defende a mudança que criou um regime especial para acelerar os pagamentos de precatórios a concessionárias de serviços públicos e de PPPs (parcerias público-privadas).\nLeia mais (12/25/2026 - 23h00)",
+    "published": "2026-12-26T02:00:00+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "O secretário-executivo do Ministério da Fazenda, Rogério Ceron, defende a mudança que criou um regime especial para acelerar os pagamentos de precatórios a concessionárias de serviços públicos e de PPPs (parcerias público-privadas).\nLeia mais (12/25/2026 - 23h00)",
+    "relevance": 5
+  },
+  {
+    "source": "Folha",
+    "title": "Os melhores livros de economia de 2026, segundo Martin Wolf",
+    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/os-melhores-livros-de-economia-de-2026-segundo-martin-wolf.shtml",
+    "description": "Capitalismo, inteligência artificial, clima e economia da China são alguns dos temas abordados pelos livros de economia do ano, segundo o comentarista-chefe do jornal britânico Financial Times, Martin Wolf.\nLeia mais (12/25/2026 - 23h00)",
+    "published": "2026-12-26T02:00:00+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "Capitalismo, inteligência artificial, clima e economia da China são alguns dos temas abordados pelos livros de economia do ano, segundo o comentarista-chefe do jornal britânico Financial Times, Martin Wolf.\nLeia mais (12/25/2026 - 23h00)",
+    "relevance": 5
+  },
+  {
     "source": "O Globo",
     "title": "Após incêndio em casa de repouso, 13 idosos morrem em Porto Belo (SC)",
     "link": "https://oglobo.globo.com/brasil/noticia/2026/12/25/apos-incendio-em-casa-de-reopouso-13-idosos-morrem-em-porto-belo-sc.ghtml",
@@ -3385,7 +3421,13 @@
       "Politica"
     ],
     "summary": "A Receita Federal e o Comitê Gestor do IBS (CGIBS) prorrogaram até 28 de fevereiro de 2027 o programa de conformidade de 2026, que prevê a não responsabilização dos contribuintes por eventuais erros na emissão de documentos fiscais durante o período de transição da reforma tribut",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Folha",
+        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/receita-federal-estava-pronta-e-adiamento-da-reforma-tributaria-foi-gesto-a-setores-diz-ceron.shtml"
+      }
+    ]
   },
   {
     "source": "Valor Econômico",
@@ -3869,47 +3911,5 @@
     ],
     "summary": "Na reta final de 2026, Azul, Gol e Latam viram algumas das demandas do setor serem atendidas. Além do acesso a linhas de crédito em condições mais favoráveis, as aéreas podem ter uma carga de impostos menor do que a inicialmente prevista na reforma tributária. Ainda assim, as emp",
     "relevance": 5
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "Petróleo tem queda de 3% após Trump minimizar ataque contra Irã",
-    "link": "https://valor.globo.com/financas/noticia/2026/12/23/petroleo-tem-queda-de-3percent-apos-trump-minimizar-ataque-contra-ira.ghtml",
-    "description": "Os contratos futuros do petróleo tiveram forte queda nesta quarta-feira, devolvendo a valorização vista na véspera, após o presidente dos Estados Unidos, Donald Trump, minizar a possibilidade de uma ação militar contra o Irã. Embora ainda não tenha um caminho claro em direção a um acordo paz no Oriente Médio e apesar de ataques a petroleiros perto do Estreito de Ormuz, as exportações de petróleo na região continuam se recuperando, \n\nNo fechamento, o petróleo tipo Brent (referência mundial) com vencimento em março teve queda de 3,16%, cotado a US$ 88,45 por barril, na Intercontinental Exchange (ICE). O WTI (referência americana) com entrega prevista para fevereiro recuou 3,62%, a US$ 81,29 por barril, na New York Mercantile Exchange (Nymex). O pregão novamente foi de menor volume de negociações por conta das festas de fim de ano.\n\nTrump disse nesta quarta-feira que não havia um \"plano imediato\" de atacar o Irã, reduzindo os temores de novas interrupções no fornecimento de petróleo na região. Em outras ocasiões, o presidente americano havia ameaçado retomar a ofensiva militar, acendendo um alerta entre os investidores. \n\nAinda assim, os riscos para o transporte marítimo na região permanecem elevados. O Irã afirmou que outros três petroleiros pegaram fogo nas proximidades do Estreito de Ormuz nesta quarta-feira, enquanto novos ataques a embarcações foram relatados recentemente.",
-    "published": "2026-12-23T20:01:23+00:00",
-    "themes": [
-      "Mercado Financeiro"
-    ],
-    "summary": "Os contratos futuros do petróleo tiveram forte queda nesta quarta-feira, devolvendo a valorização vista na véspera, após o presidente dos Estados Unidos, Donald Trump, minizar a possibilidade de uma ação militar contra o Irã. Embora ainda não tenha um caminho claro em direção a u",
-    "relevance": 5
-  },
-  {
-    "source": "G1 - Economia",
-    "title": "Novas bombas de combustível do Brasil prometem dificultar fraudes",
-    "link": "https://g1.globo.com/carros/noticia/2026/12/23/novas-bombas-de-combustivel.ghtml",
-    "description": "Posto de combustível no bairro Vila Caiçara, em Praia Grande (SP) foi alvo da operação.\nLeandro Guedes\nAs bombas de combustível dos postos brasileiros terão de ser trocadas ou modernizadas até 31 de dezembro de 2031. As novas regras foram aprovadas pelo Conselho Nacional de Metrologia, Normalização e Qualidade Industrial (Conmetro).\nO objetivo é garantir que o motorista receba a quantidade de combustível que aparece no visor. Para isso, as bombas terão segurança criptográfica, uma tecnologia que protege o software e os dados de medição contra alterações. A medida também reduz o risco de fraudes eletrônicas.\n✅ Clique aqui para seguir o canal do g1 Carros no WhatsApp\nA troca será gradual, e as bombas mais antigas terão os prazos mais curtos. Os postos inaugurados a partir de 180 dias após a publicação das regras já terão de usar equipamentos com a nova proteção.\nAs regras também definem punições para quem fraudar a medição. Em caso de fraude, o responsável pela bomba fica sujeito a multa de R$ 1 milhão a R$ 1,5 milhão e à troca imediata de todas as bombas por modelos que seguem as novas exigências.\nVocê usa pouco o carro? Veja quanto paga por cada saída da garagem\nO que muda nas bombas\nAs novas regras querem impedir que alguém mexa no equipamento sem autorização, seja nas peças, seja nos sistemas eletrônicos. Na prática, as mudanças são estas:\nProteção do software: os sistemas que registram o volume abastecido terão segurança criptográfica, que dificulta a manipulação dos dados.\nEtiqueta no visor: as bombas que cumprirem os requisitos de proteção vão exibir a frase \"BOMBA COM PROTEÇÃO DE SOFTWARE\". O aviso ficará perto do visor, em local fácil de ler, e não poderá cobrir as informações obrigatórias.\nConsulta eletrônica: o Inmetro tem 180 dias para criar uma identificação visual padronizada para as bombas regularizadas. Ela terá um código ou outra ferramenta que permita ao consumidor checar se o equipamento é autêntico e se está em situação regular.\nDados públicos: o Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC) vai divulgar informações sobre as bombas instaladas no país no Portal Único da Infraestrutura da Qualidade.\nO que dificulta as fraudes\nUm dos tipos de fraude é a bomba marcar mais combustível do que coloca no tanque. O motorista paga por litros que não recebe.\n\"Quem abastece tem o direito de receber cada litro pelo qual pagou. Quando a bomba registra mais combustível do que entrega, o consumidor perde dinheiro\", disse em nota o secretário nacional de Petróleo, Gás Natural e Biocombustíveis, Renato Dutra.\nCom a criptografia, ficará mais difícil alterar a medição. Além disso, as regras endurecem o controle sobre as bombas usadas e reformadas, para que equipamentos irregulares não voltem a funcionar:\nInterdição imediata: se houver indício de fraude ou erro de medição acima de 5% do volume, a bomba será interditada na hora e não poderá passar por conserto ou reforma. A interdição dura até o fim do processo administrativo.\nFim da bomba fraudada: se a irregularidade for confirmada, o equipamento terá de ser substituído por um modelo com proteção criptográfica. A bomba antiga não poderá ser reinstalada nem ter as peças reaproveitadas.\nProibição de reforma: uma bomba flagrada com fraude não poderá ser reformada, mesmo que tenha sido vendida ou levada para outro posto.\nInfração gravíssima: a fraude na medição passa a ser considerada infração gravíssima. O mesmo vale para o uso de bomba com erro de medição acima de 10% da carga nominal, em prejuízo do consumidor.\nPunição para quem faz a manutenção: a empresa autorizada a consertar bombas que participar da fraude poderá ter a autorização suspensa ou cancelada.\nAs regras também preveem fiscalização integrada entre diferentes órgãos e mais troca de informações entre eles.\nO Inmetro tem 60 dias para se articular com a Agência Nacional do Petróleo (ANP) e compartilhar dados sobre as bombas. Os postos que ainda usam bombas sem criptografia terão prioridade na fiscalização.\nPara Pedro Ivo, secretário de Competitividade e Política Regulatória do MDIC, a proteção criptográfica deve ajudar a garantir a concorrência leal, combater a sonegação e defender os consumidores.\nRegras para bombas reformadas\nOs postos ainda poderão reformar bombas antigas, mas só seguindo uma série de exigências:\nO serviço só poderá ser feito por empresa autorizada pelo Inmetro.\nSerá obrigatório usar peças originais ou que sigam as especificações do fabricante. Se faltar alguma peça original no mercado, a bomba terá de ser retirada de uso.\nFicará proibido alterar o projeto, a configuração ou o software do equipamento.\nA bomba precisa ter o número de série legível e a placa original preservada.\nCada reforma terá de ser registrada em uma ordem de serviço, com fotos, notas fiscais das peças trocadas e o histórico de transferências do equipamento.\nDepois da reforma, a bomba vai receber uma placa com a inscrição \"INSTRUMENTO REFORMADO\" e só poderá voltar a funcionar depois de ser aprovada em uma nova verificação.\nA reforma não muda a data de fabricação da bomba nem adia o prazo para a troca. Ela também não dá ao posto o direito de usar a etiqueta de proteção de software.\nQuando as bombas serão trocadas\nNos postos, o cronograma das bombas que ainda não foram adaptadas depende do ano de fabricação. O ano indicado é o último em que o equipamento poderá passar pela verificação:\nBombas fabricadas até 2007: 2028.\nBombas fabricadas de 2008 a 2011: 2029.\nBombas fabricadas de 2012 a 2015: 2030.\nBombas fabricadas de 2016 a 2027: 2031.\nOs prazos foram definidos por uma portaria do Inmetro, que alterou uma norma de 2022 sobre bombas de combustível.\nA iniciativa foi coordenada pelo MDIC em parceria com o Inmetro e está alinhada às diretrizes do Conselho Nacional de Política Energética (CNPE) para combater fraudes e adulteração no mercado de combustíveis.",
-    "published": "2026-12-23T20:00:04+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "Posto de combustível no bairro Vila Caiçara, em Praia Grande (SP) foi alvo da operação.\nLeandro Guedes\nAs bombas de combustível dos postos brasileiros terão de ser trocadas ou modernizadas até 31 de dezembro de 2031. As novas regras foram aprovadas pelo Conselho Nacional de Metro",
-    "relevance": 5
-  },
-  {
-    "source": "InfoMoney",
-    "title": "AZZA3: Acionistas da Azzas 2154 aprovam cisão da Soma",
-    "link": "https://www.infomoney.com.br/mercados/azza3-acionistas-da-azzas-2154-aprovam-cisao-da-soma/",
-    "description": "A assembleia contou com acionistas que representam cerca de 74,07% do capital com direito a voto, excluídas as ações em tesouraria\nThe post AZZA3: Acionistas da Azzas 2154 aprovam cisão da Soma  appeared first on InfoMoney.",
-    "published": "2026-12-23T19:53:37+00:00",
-    "themes": [
-      "Mercado Financeiro"
-    ],
-    "summary": "A assembleia contou com acionistas que representam cerca de 74,07% do capital com direito a voto, excluídas as ações em tesouraria\nThe post AZZA3: Acionistas da Azzas 2154 aprovam cisão da Soma  appeared first on InfoMoney.",
-    "relevance": 5,
-    "related": [
-      {
-        "source": "Valor Econômico",
-        "link": "https://valor.globo.com/empresas/noticia/2026/12/23/acionistas-da-azzas-2154-aprovam-ciso-da-soma.ghtml"
-      }
-    ]
   }
 ]
