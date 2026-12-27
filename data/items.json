@@ -3792,24 +3792,6 @@
     "relevance": 5
   },
   {
-    "source": "InfoMoney",
-    "title": "Gonet pede que Fachin reassuma relatoria de todos os processos do caso Master no STF",
-    "link": "https://www.infomoney.com.br/politica/gonet-pede-que-fachin-reassuma-relatoria-de-todos-os-processos-do-caso-master-no-stf/",
-    "description": "A solicitação tem caráter de urgência e busca evitar possíveis irregularidades que possam comprometer as investigações\nThe post Gonet pede que Fachin reassuma relatoria de todos os processos do caso Master no STF appeared first on InfoMoney.",
-    "published": "2026-12-24T18:05:00+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "A solicitação tem caráter de urgência e busca evitar possíveis irregularidades que possam comprometer as investigações\nThe post Gonet pede que Fachin reassuma relatoria de todos os processos do caso Master no STF appeared first on InfoMoney.",
-    "relevance": 5,
-    "related": [
-      {
-        "source": "Valor Econômico",
-        "link": "https://valor.globo.com/politica/noticia/2026/12/26/fachin-determina-que-mendona-se-manifeste-sobre-pedido-da-pgr-para-afast-lo-da-relatoria-do-master.ghtml"
-      }
-    ]
-  },
-  {
     "source": "Valor Econômico",
     "title": "Caso Master demonstrou necessidade de apurar origem de precatórios, fiz Fachin",
     "link": "https://valor.globo.com/politica/noticia/2026/12/24/caso-master-demonstrou-necessidade-de-apurar-origem-de-precatrios-fiz-fachin.ghtml",
@@ -3937,5 +3919,28 @@
     ],
     "summary": "Uma suspeita de explosão suicida durante um funeral no distrito de Khyber, no noroeste do Paquistão, matou pelo menos 19 pessoas nesta quinta-feira (24), segundo a polícia, evidenciando os desafios de segurança interna enfrentados pelo país.\n\nA explosão ocorreu no distrito de Khy",
     "relevance": 5
+  },
+  {
+    "source": "G1 - Política",
+    "title": "Gonet pede para Fachin reassumir caso Master no STF ou fazer novo sorteio de relator excluindo André Mendonça",
+    "link": "https://g1.globo.com/politica/noticia/2026/12/24/gonet-pede-que-caso-master-volte-para-comando-de-fachin.ghtml",
+    "description": "O Procurador-Geral da República Paulo Gonet\nVictor Piemonte/STF\nO procurador-geral da República, Paulo Gonet, pediu que o presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, reassuma a relatoria e a supervisão de todos os processos relacionados ao Banco Master na Corte.\nCaso isso não ocorra, Gonet pede que seja feito um novo sorteio de relator, excluindo os ministros Nunes Marques, André Mendonça, Alexandre de Moraes e Dias Toffoli, que foram alvos de relatórios da Polícia Federal que apontam ligações deles com o banqueiro Daniel Vorcaro.\nO pedido da PGR foi apresentado em caráter cautelar, ou seja, com solicitação de decisão imediata, antes da conclusão do julgamento de uma questão de ordem que discute a condução dos processos relacionados ao caso.\nDesde 10 de dezembro, o caso voltou para a relatoria de André Mendonça. O pedido de Gonet é para que Mendonça deixe de ser relator dos processos, sob o argumento de que suas decisões podem causar alegações de nulidade no futuro.\nAgora no g1\n🔎Em 12 de setembro, Fachin havia assumido duas investigações que estavam sob a relatoria do ministro: o caso Master e a investigação de um esquema de fraudes em descontos do INSS. \n🔎Os casos foram para a Presidência do STF após a PF identificar citações a integrantes da própria Corte no celular de Vorcaro, e o ministro Alexandre de Moraes alegar supostas irregularidades na conduta de Mendonça como relator.\nArgumentos\nNa manifestação, a PGR argumenta que a medida é necessária para evitar riscos à investigação durante o período em que a discussão sobre a relatoria ainda estiver pendente no Supremo.\n\"Em conclusão, a Procuradoria-Geral da República pede, em caráter cautelar e imediato, que Vossa Excelência reassuma, ainda que ad referendum do Plenário, a supervisão de todos os feitos relacionados ao caso Master\", afirma Gonet.\nSegundo o procurador-geral, a medida permitiria preservar a regularidade da investigação e garantir o andamento da apuração criminal até que o plenário do STF conclua a análise da questão de ordem.\nSegundo Gonet, será \"detrimentoso\" (prejudicial) para a imagem da Justiça e para o Ministério Público se o processo for anulado por causa de suspeita de atuação de julgador com \"mira enviesada\".\n\"Sob essa chave de entendimento, o Ministério Público tem por certo que a deliberação em torno da questão de ordem em apreço não pode prescindir de uma definição sobre o destino da relatoria do caso Master. O tema é crucial e, por isso, a Procuradoria-Geral não pode deixar de a ele se referir\", diz a manifestação.",
+    "published": "2026-12-24T16:16:50+00:00",
+    "themes": [
+      "Politica",
+      "XP"
+    ],
+    "summary": "O Procurador-Geral da República Paulo Gonet\nVictor Piemonte/STF\nO procurador-geral da República, Paulo Gonet, pediu que o presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, reassuma a relatoria e a supervisão de todos os processos relacionados ao Banco Master na",
+    "relevance": 5,
+    "related": [
+      {
+        "source": "InfoMoney",
+        "link": "https://www.infomoney.com.br/politica/gonet-pede-que-fachin-reassuma-relatoria-de-todos-os-processos-do-caso-master-no-stf/"
+      },
+      {
+        "source": "Valor Econômico",
+        "link": "https://valor.globo.com/politica/noticia/2026/12/26/fachin-determina-que-mendona-se-manifeste-sobre-pedido-da-pgr-para-afast-lo-da-relatoria-do-master.ghtml"
+      }
+    ]
   }
 ]
