@@ -1,5 +1,30 @@
 [
   {
+    "source": "Poder360",
+    "title": "Edinho vê “hostilidade política” contra Lula em editorial da “Folha”",
+    "link": "https://www.poder360.com.br/poder-midia/edinho-ve-hostilidade-politica-contra-lula-em-editorial-da-folha/",
+    "description": "Presidente do PT defende política econômica do governo, cita o peso dos juros nas contas públicas e cobra revisão de benefícios fiscais",
+    "published": "2026-12-27T23:50:00+00:00",
+    "themes": [
+      "Economia",
+      "Politica"
+    ],
+    "summary": "Presidente do PT defende política econômica do governo, cita o peso dos juros nas contas públicas e cobra revisão de benefícios fiscais",
+    "relevance": 5
+  },
+  {
+    "source": "Valor Econômico",
+    "title": "EBC diz que é responsável apenas pela geração do sinal da cerimônia de posse do presidente",
+    "link": "https://valor.globo.com/brasil/noticia/2026/12/27/ebc-diz-que-e-responsavel-apenas-pela-geracao-do-sinal-da-cerimonia-de-posse-do-presidente.ghtml",
+    "description": "A emissora Empresa Brasil de Comunicação (EBC) divulgou neste domingo (27) uma nota na qual afirma que é responsável pela geração e distribuição de sinal durante a cerimônia oficial de posse do presidente da República, \"não sendo responsável pela geração do sinal dos shows que integram a programação do festival cultural.\"\nA manifestação se deu após a Justiça Federal de São Paulo intimar a emissora a prestar esclarecimentos, no prazo de 72 horas, em ação movida pela Associação Aviva 18.\nNa decisão datada do último dia 25, a juíza Ivana Barba Pacheco informa que a associação pede \"obrigações de não fazer\" e providências cautelares para impedir a utilização de meios, equipamentos e estruturas oficiais \"para a veiculação de conteúdos de caráter discriminatório ou antissemita durante e após a apresentação do músico George Roger Waters no festival cultural da posse presidencial, previsto para o dia 05/01/2027, em Brasília/DF.\"\nNa nota, a EBC diz que \"receberá o sinal do festival e avalia a possibilidade de sua exibição na TV Brasil, assim como faz regularmente com outros eventos de relevância artística e cultural, a exemplo do Carnaval, dos festejos juninos, da Noite da Beleza Negra e do Festival de Música da Rádio Educadora.\" \nInforma ainda que não é ré na ação e que apresentará os esclarecimentos à Justiça Federal dentro do prazo legal.\nEmpresa Brasil de Comunicação\nRafa Neddermeyer/Agência Brasil",
+    "published": "2026-12-27T23:25:15+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "A emissora Empresa Brasil de Comunicação (EBC) divulgou neste domingo (27) uma nota na qual afirma que é responsável pela geração e distribuição de sinal durante a cerimônia oficial de posse do presidente da República, \"não sendo responsável pela geração do sinal dos shows que in",
+    "relevance": 5
+  },
+  {
     "source": "InfoMoney",
     "title": "Trump aponta Fed como inimigo principal dos EUA, superando China e Rússia",
     "link": "https://www.infomoney.com.br/mercados/trump-aponta-fed-como-inimigo-principal-dos-eua-superando-china-e-russia/",
@@ -9,7 +34,13 @@
       "Economia"
     ],
     "summary": "O presidente afirmou que o Fed destrói a riqueza nacional e impede que a economia atinja seu pleno potencial\nThe post Trump aponta Fed como inimigo principal dos EUA, superando China e Rússia appeared first on InfoMoney.",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Folha",
+        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/trump-chama-o-fed-de-maior-inimigo-dos-eua-a-frente-da-china-ou-da-russia.shtml"
+      }
+    ]
   },
   {
     "source": "InfoMoney",
@@ -3889,36 +3920,6 @@
       "Politica"
     ],
     "summary": "O presidente Luiz Inácio Lula da Silva afirmou nesta quinta-feira, em pronunciamento de Natal transmitido em rede nacional, que o custo de vida no país ainda está alto, defendeu o enfrentamento às facções criminosas e afirmou que o Brasil precisa deixar de vender minerais estraté",
-    "relevance": 5
-  },
-  {
-    "source": "Folha",
-    "title": "Banco do Japão diz que demanda por IA pressiona inflação e pode influenciar altas de juros",
-    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/banco-do-japao-diz-que-demanda-por-ia-pressiona-inflacao-e-pode-influenciar-altas-de-juros.shtml",
-    "description": "O presidente do Banco do Japão, Kazuo Ueda, afirmou nesta quinta-feira (24) que a forte demanda global por IA (inteligência artificial) está pressionando a inflação doméstica e que os desdobramentos do setor estarão entre os principais fatores que determinarão o momento e o ritmo das próximas altas de juros.\nLeia mais (12/24/2026 - 19h45)",
-    "published": "2026-12-24T22:45:00+00:00",
-    "themes": [
-      "Economia"
-    ],
-    "summary": "O presidente do Banco do Japão, Kazuo Ueda, afirmou nesta quinta-feira (24) que a forte demanda global por IA (inteligência artificial) está pressionando a inflação doméstica e que os desdobramentos do setor estarão entre os principais fatores que determinarão o momento e o ritmo",
-    "relevance": 5,
-    "related": [
-      {
-        "source": "Poder360",
-        "link": "https://www.poder360.com.br/poder-internacional/avanco-da-ia-eleva-precos-e-pesa-nos-juros-do-japao-diz-ueda/"
-      }
-    ]
-  },
-  {
-    "source": "O Globo",
-    "title": "Ex de Elon Musk publica música com versos sobre traição após acordo pela guarda do filho",
-    "link": "https://oglobo.globo.com/cultura/epoca/noticia/2026/12/24/ex-de-elon-musk-publica-musica-com-versos-sobre-traicao-apos-acordo-pela-guarda-do-filho.ghtml",
-    "description": "Ashley St. Clair, ex-companheira de Elon Musk, publicou uma música com versos sobre traição, sobrevivência e vingança nas redes sociais um dia depois de chegar a um acordo com o bilionário sobre a guarda do filho dos dois, Romulus, de 2 anos. Na quarta-feira (23), a comentarista política de 28 anos compartilhou nos Stories do Instagram um trecho de uma versão alternativa de \"Many Men (Wish Death)\", lançada pelo rapper americano 50 Cent em 2003.\nNa publicação, St. Clair colocou um emoji de rosto com chapéu de cowboy sobre um fundo branco enquanto a música tocava. O trecho escolhido traz referências a pessoas que desejavam a morte do intérprete, além de versos sobre traição e sobrevivência. A publicação foi feita poucas horas depois da confirmação de que ela e Musk haviam encerrado a disputa judicial pela guarda da criança.\nA música original foi escrita por 50 Cent a partir de uma experiência pessoal: o rapper sobreviveu a um atentado a tiros em 2000. A composição aborda temas como perseguição, desconfiança, traição e retaliação. Não houve manifestação pública de St. Clair explicando o significado da escolha musical ou confirmando que a publicação era uma referência direta ao empresário.\nAcordo encerra disputa judicial\nO acordo entre Musk, de 55 anos, e St. Clair foi confirmado na quarta-feira pelo advogado da comentarista, Dror Bikel, ao tabloide americano Page Six. Os dois enfrentavam uma disputa judicial em Manhattan desde fevereiro de 2025, quando St. Clair entrou com uma ação para obter a guarda legal exclusiva de Romulus.\n— O assunto foi resolvido — afirmou Bikel em comunicado. O advogado também agradeceu ao juiz responsável pelo processo pelo trabalho e pela ajuda na negociação de um entendimento entre as partes.\nOs detalhes do acordo não foram divulgados. Antes da resolução do caso, St. Clair havia acusado Musk de reduzir substancialmente os pagamentos de pensão alimentícia. Ela também afirmou que o empresário teria oferecido US$ 15 milhões para manter o nascimento do filho em segredo.\nEm janeiro, Musk havia anunciado que buscaria a guarda integral de Romulus. A decisão ocorreu depois de St. Clair manifestar apoio à comunidade trans, segundo informações publicadas pelo Page Six. A disputa chegou a ter uma audiência prevista para outubro, mas os dois não compareceram ao tribunal, enquanto seus advogados negociavam um acordo.\nUma fonte ligada ao empresário afirmou ao tabloide que o lado de Musk estava cautelosamente otimista com o desfecho do processo. A mesma fonte alegou que St. Clair estaria buscando uma quantia considerada muito elevada do ex-companheiro.\nSt. Clair já havia contado que conheceu Musk pela rede social X, comprada pelo empresário em 2022. Segundo ela, o bilionário inicialmente parecia uma pessoa engraçada e acessível. Em um vídeo publicado no TikTok em maio, a comentarista afirmou que o relacionamento começou a mudar quando ficou grávida.\n— Havia coisas que não faziam sentido ou eram diferentes daquilo que ele havia me dito anteriormente — relatou.\nMusk tem 14 filhos com diferentes mulheres, entre elas a ex-mulher Justine Wilson, a cantora Grimes, a executiva da Neuralink Shivon Zilis e St. Clair.\nO empresário também enfrenta outra disputa judicial envolvendo a guarda de três filhos com Grimes, de 38 anos: X Æ A-Xii, de 6 anos, Exa Dark Sideræl, de 5, e Techno Mechanicus, de 4.",
-    "published": "2026-12-24T22:30:23+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "Ashley St. Clair, ex-companheira de Elon Musk, publicou uma música com versos sobre traição, sobrevivência e vingança nas redes sociais um dia depois de chegar a um acordo com o bilionário sobre a guarda do filho dos dois, Romulus, de 2 anos. Na quarta-feira (23), a comentarista ",
     "relevance": 5
   }
 ]
