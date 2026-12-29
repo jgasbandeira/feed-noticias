@@ -1,5 +1,29 @@
 [
   {
+    "source": "Poder360",
+    "title": "Lula terá “tranquilidade maior para governar”, diz Kassab",
+    "link": "https://www.poder360.com.br/poder-governo/lula-tera-tranquilidade-maior-para-governar-diz-kassab/",
+    "description": "Futuro ministro das Cidades cita convite a Trabuco e aproximação com o PSD como sinais de uma gestão mais ampla",
+    "published": "2026-12-29T00:47:48+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "Futuro ministro das Cidades cita convite a Trabuco e aproximação com o PSD como sinais de uma gestão mais ampla",
+    "relevance": 5
+  },
+  {
+    "source": "Poder360",
+    "title": "Kassab vê Motta perto da reeleição e Alcolumbre favorito no Senado",
+    "link": "https://www.poder360.com.br/poder-congresso/kassab-ve-motta-perto-da-reeleicao-e-alcolumbre-favorito-no-senado/",
+    "description": "Futuro ministro das Cidades diz que Tereza Cristina pode ganhar força se Rogério Marinho não demonstrar ter 41 votos",
+    "published": "2026-12-29T00:44:46+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "Futuro ministro das Cidades diz que Tereza Cristina pode ganhar força se Rogério Marinho não demonstrar ter 41 votos",
+    "relevance": 5
+  },
+  {
     "source": "O Globo",
     "title": "Satisfação em viver no Brasil chega a 52%, menor patamar desde 2018, mostra Datafolha",
     "link": "https://oglobo.globo.com/blogs/pulso/post/2026/12/satisfacao-em-viver-no-brasil-chega-a-52percent-menor-patamar-desde-2018-mostra-datafolha.ghtml",
@@ -214,7 +238,13 @@
       "Politica"
     ],
     "summary": "Estruturada para poder atuar mais diretamente na política, Gates Global Philanthropy pretende combater a pobreza, melhorar a saúde e enfrentar as mudanças climáticas\nThe post Bill Gates cria organização filantrópica e destina US$ 10,2 bilhões à nova entidade appeared first on Inf",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "O Globo",
+        "link": "https://oglobo.globo.com/economia/noticia/2026/12/28/gates-amplia-sua-atuacao-filantropica-com-nova-organizacao-de-us-10-bilhoes.ghtml"
+      }
+    ]
   },
   {
     "source": "InfoMoney",
@@ -3975,30 +4005,6 @@
       "Politica"
     ],
     "summary": "Esqueçam os dois últimos pacotes fiscais do Lula 3. Esqueçam também o Orçamento de 2027 recém-aprovado pelo Congresso. Juntando as três peças, não dá nem para saber se as contas do próximo ano terminariam em superávit ou déficit. Muito menos para calcular os números com um mínimo",
-    "relevance": 5
-  },
-  {
-    "source": "Metro Quadrado",
-    "title": "Esperar para fechar locação pode sair caro, diz CEO da JLL",
-    "link": "https://metroquadrado.com/comercial/esperar-para-locar-escritorio-ou-galpao-pode-sair-caro-diz-ceo-da-jll",
-    "description": "A falta de espaço nos melhores edifícios corporativos e condomínios logísticos do País deve se sobrepor ao cenário de juros altos nas decisões imobiliárias das empresas em 2027, na visão de Washington Botelho, o novo CEO da JLL no Brasil. Apesar das incertezas no cenário macro, a alta concorrência pela pouca oferta disponível começa a tornar a espera tão custosa quanto a decisão de investir em novos espaços, avalia o executivo.",
-    "published": "2026-12-28T03:06:00+00:00",
-    "themes": [
-      "Economia"
-    ],
-    "summary": "A falta de espaço nos melhores edifícios corporativos e condomínios logísticos do País deve se sobrepor ao cenário de juros altos nas decisões imobiliárias das empresas em 2027, na visão de Washington Botelho, o novo CEO da JLL no Brasil. Apesar das incertezas no cenário macro, a",
-    "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "Punição mais dura para agressores de mulheres no trânsito",
-    "link": "https://oglobo.globo.com/opiniao/artigos/coluna/2026/12/punicao-mais-dura-para-agressores-de-mulheres-no-transito.ghtml",
-    "description": "A segurança no trânsito tem como princípio maior a preservação da vida. Os veículos existem para garantir mobilidade, facilitar o acesso ao trabalho e promover o desenvolvimento. Quando, porém, são usados para ameaçar, perseguir ou agredir mulheres, deixam de ser simples meios de transporte e passam a integrar a dinâmica da violência. Foi essa realidade que motivou meu parecer favorável ao Projeto de Lei (PL) nº 1.270/2026, aprovado pela Comissão de Viação de Transportes (CVT) da Câmara dos Deputados no dia 25 de novembro. O uso de veículos como instrumento de violência doméstica exige uma resposta firme, proporcional e efetiva da sociedade. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-    "published": "2026-12-28T03:03:00+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "A segurança no trânsito tem como princípio maior a preservação da vida. Os veículos existem para garantir mobilidade, facilitar o acesso ao trabalho e promover o desenvolvimento. Quando, porém, são usados para ameaçar, perseguir ou agredir mulheres, deixam de ser simples meios de",
     "relevance": 5
   }
 ]
