@@ -1042,6 +1042,18 @@
     "relevance": 5
   },
   {
+    "source": "Valor Econômico",
+    "title": "Bolsas de NY caem após ataque dos EUA a Cuba e preocupações com restrições a chips",
+    "link": "https://valor.globo.com/financas/noticia/2026/12/28/bolsas-de-ny-caem-apos-ataque-dos-eua-a-cuba-e-preocupacoes-com-restricoes-a-chips.ghtml",
+    "description": "As bolsas de Nova York fecharam em queda nesta segunda-feira, pressionadas pelas incertezas geopolíticas após os ataques dos Estados Unidos a Cuba e pela perspectiva de novas restrições americanas à exportação de chips avançados para a China. No fechamento, o índice Dow Jones caiu 0,11%, aos 50.482,18 pontos. O S&amp;P 500 recuou 0,16%, aos 7.418,97 pontos, enquanto o Nasdaq Composite teve baixa de 0,37%, aos 25.093,78 pontos.\n\nSegundo a Reuters, as ações de tecnologia foram pressionadas pela decisão do presidente americano, Donald Trump, de permitir que um projeto de lei aprovado pelo Congresso, que restringe o acesso da China a semicondutores avançados de inteligência artificial, entre em vigor sem sua assinatura. Já os ataques americanos a instalações militares em Havana afetaram especialmente as operadoras de cruzeiros, diante dos temores de que uma escalada das tensões no Caribe prejudique o setor.\n\nPara Ryan Detrick, estrategista-chefe de mercado da Carson Group, o recuo das bolsas não é particularmente preocupante após uma sequência expressiva de ganhos. O analista, porém, destaca que as incertezas voltaram a crescer, principalmente em razão dos acontecimentos em Cuba.\n\nAs perdas ocorreram em uma semana de menor volume de negociações, entre os feriados de Natal e Ano-Novo, período em que oscilações nos preços podem ser ampliadas pela menor liquidez.",
+    "published": "2026-12-28T22:00:33+00:00",
+    "themes": [
+      "Mercado Financeiro"
+    ],
+    "summary": "As bolsas de Nova York fecharam em queda nesta segunda-feira, pressionadas pelas incertezas geopolíticas após os ataques dos Estados Unidos a Cuba e pela perspectiva de novas restrições americanas à exportação de chips avançados para a China. No fechamento, o índice Dow Jones cai",
+    "relevance": 5
+  },
+  {
     "source": "Money Times",
     "title": "Ibovespa supera ataque dos EUA a Cuba e fecha em leve alta com ajuda do Magazine Luiza (MGLU3)",
     "link": "https://www.moneytimes.com.br/ibovespa-ganha-impulso-com-magazine-luiza-mglu3-e-fecha-em-leve-alta-de-001-apesar-do-ataque-dos-eua-a-cuba-davs/",
@@ -3980,17 +3992,5 @@
         "link": "https://www.moneytimes.com.br/dolar-sobe-a-r-56796-apos-ataque-dos-eua-contra-cuba-davs/"
       }
     ]
-  },
-  {
-    "source": "Money Times",
-    "title": "Além dos robôs: o que pode sustentar o crescimento da China em 2027",
-    "link": "https://www.moneytimes.com.br/alem-dos-robos-o-que-pode-sustentar-o-crescimento-da-china-em-2027/",
-    "description": "Duas imagens me chamaram a atenção neste final de 2026: o destaque dado pelo presidente Donald Trump a seus empreendimentos imobiliários no contexto do G20 e a presença de robôs e tecnologias avançadas na Apec (Cooperação Econômica Ásia-Pacífico, fórum econômico intergovernamental que reúne 21 economias da região do Pacífico). Curiosamente, esse contraste ilustra a transformação [&#8230;]",
-    "published": "2026-12-28T09:30:00+00:00",
-    "themes": [
-      "Economia"
-    ],
-    "summary": "Duas imagens me chamaram a atenção neste final de 2026: o destaque dado pelo presidente Donald Trump a seus empreendimentos imobiliários no contexto do G20 e a presença de robôs e tecnologias avançadas na Apec (Cooperação Econômica Ásia-Pacífico, fórum econômico intergovernamenta",
-    "relevance": 5
   }
 ]
