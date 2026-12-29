@@ -1,5 +1,17 @@
 [
   {
+    "source": "Financial Times",
+    "title": "Selling fast access to Trump’s Truth Social posts probably unconstitutional, judge says",
+    "link": "https://www.ft.com/content/6b075cd8-0712-4931-a827-9a994b77deb9?syn-25a6b1a6=1",
+    "description": "Court says letting Wall Street firms pay $100,000 a month for preferential access to market-moving posts is probably against the law",
+    "published": "2026-12-29T23:02:55+00:00",
+    "themes": [
+      "Mercado Financeiro"
+    ],
+    "summary": "Court says letting Wall Street firms pay $100,000 a month for preferential access to market-moving posts is probably against the law",
+    "relevance": 5
+  },
+  {
     "source": "Valor Econômico",
     "title": "Kassab define ex-prefeitos de SP e ex-tucanos para compor equipe do Ministério das Cidades",
     "link": "https://valor.globo.com/politica/noticia/2026/12/29/kassab-define-ex-prefeitos-de-sp-e-ex-tucanos-para-compor-equipe-do-ministrio-das-cidades.ghtml",
@@ -227,6 +239,10 @@
       {
         "source": "Poder360",
         "link": "https://www.poder360.com.br/poder-governo/braulio-borges-desiste-de-cargo-na-equipe-de-trabuco/"
+      },
+      {
+        "source": "Folha",
+        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/braulio-borges-desiste-de-ocupar-cargo-na-equipe-de-trabuco-na-fazenda.shtml"
       }
     ]
   },
@@ -1901,6 +1917,10 @@
       {
         "source": "G1 - Política",
         "link": "https://g1.globo.com/politica/noticia/2026/12/29/senado-autoriza-uso-de-cota-parlamentar-para-contratacao-de-servicos-de-inteligencia-artificial.ghtml"
+      },
+      {
+        "source": "Valor Econômico",
+        "link": "https://valor.globo.com/politica/noticia/2026/12/29/alcolumbre-autoriza-aumento-do-auxilio-moradia-e-da-cota-parlamentar-dos-senadores.ghtml"
       }
     ]
   },
@@ -3926,18 +3946,6 @@
       "Economia"
     ],
     "summary": "Hollywood chega ao fim de 2026 caminhando para uma \"fase de exploração\" da inteligência artificial (IA), poucos meses depois de temores provocados pelo anúncio de uma produtora de recriar, com essa tecnologia, o ator Val Kilmer, morto em 2025, para uma produção cinematográfica.\nH",
-    "relevance": 5
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "Em recuperação judicial, Casas Bahia acumula prejuízo de R$ 16,2 bi até outubro",
-    "link": "https://valor.globo.com/empresas/noticia/2026/12/28/em-recuperao-judicial-casas-bahia-acumula-prejuzo-de-r-162-bi-at-outubro.ghtml",
-    "description": "O Grupo Casas Bahia, em recuperação judicial, registrou uma receita líquida de R$ 782,5 milhões no mês de outubro, queda de 60% em relação ao patamar de agosto, enquanto o prejuízo acumulado de janeiro a outubro alcançou R$ 16,22 bilhões e o patrimônio líquido negativo chegou a R$ 13,30 bilhões.\n\nOs dados constam no relatório bimestral de atividades apresentado pela administradora judicial AJ Ruiz.\n\nEm outubro, a companhia teve prejuízo de R$ 661,2 milhões, contra prejuízo de R$ 1,82 bilhão no mês de setembro. A forte variação, no entanto, refletiu estornos e ajustes, como R$ 260,8 milhões em despesas bancárias e R$ 152,4 milhões ligados ao Digio, que compensaram parcialmente a baixa estimada de R$ 572,7 milhões em cotas do FIDC IBCB (Fundo de Investimento em Direitos Creditórios). \n\nO passivo concursal permanece em cerca de R$ 15,5 bilhões, ao lado de R$ 9,32 bilhões em obrigações extraconcursais e divergências relevantes entre balanço, controle tributário e certidões da Receita Federal e da PGFN (Procuradoria-Geral da Fazenda Nacional). \n\nA empresa de auditoria EY absteve-se de concluir sobre as informações do terceiro trimestre diante da incerteza sobre a continuidade operacional e de investigação interna sobre créditos de ICMS-ST (Imposto sobre Circulação de Mercadorias e Serviços por Substituição Tributária).\n\nEm agosto, o Grupo Casas Bahia entrou com pedido de recuperação judicial na 2° Vara de Falências e Recuperações Judiciais de São Paulo e informou na ação passivos de R$ 17,3 bilhões.\n\n\nDivulgação",
-    "published": "2026-12-28T22:29:04+00:00",
-    "themes": [
-      "XP"
-    ],
-    "summary": "O Grupo Casas Bahia, em recuperação judicial, registrou uma receita líquida de R$ 782,5 milhões no mês de outubro, queda de 60% em relação ao patamar de agosto, enquanto o prejuízo acumulado de janeiro a outubro alcançou R$ 16,22 bilhões e o patrimônio líquido negativo chegou a R",
     "relevance": 5
   }
 ]
