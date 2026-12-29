@@ -1,5 +1,53 @@
 [
   {
+    "source": "G1 - Economia",
+    "title": "Governo pede aplicação de Lei da Reciprocidade contra UE por barreiras ao agro brasileiro",
+    "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/29/governo-pede-aplicacao-de-lei-da-reciprocidade-contra-ue-por-barreiras-ao-agro-brasileiro.ghtml",
+    "description": "O governo brasileiro pediu, na segunda-feira (28), ao Comitê Interministerial de Negociação e Contramedidas Econômicas e Comerciais o início do processo para aplicar a Lei da Reciprocidade Econômica contra a União Europeia (UE). \nA solicitação foi apresentada em conjunto pelos ministérios das Relações Exteriores e da Agricultura e prevê a possibilidade de adoção de contramedidas provisórias contra o bloco europeu.\nSegundo nota do Ministério da Agricultura, a solicitação se baseia na \"manutenção injustificada das restrições às exportações brasileiras de carne de aves e mel, apesar dos resultados amplamente favoráveis da auditoria realizada pela própria Comissão Europeia\".\n\"A medida também tem por base a falta de transparência e previsibilidade, bem como o tratamento discriminatório dispensado ao Brasil nos procedimentos de aplicação do Regulamento (UE) 2019/6, relativo ao uso de antimicrobianos, com repercussões também sobre outras cadeias produtivas, a exemplo da bovina\", diz a nota.\nO Ministério da Agricultura afirma que as contramedidas devem evitar o agravamento dos prejuízos ao setor produtivo nacional e resguardar o equilíbrio das concessões comerciais negociadas no âmbito do acordo entre o Mercosul e a União Europeia.\nA nota diz ainda que o Brasil está aberto ao diálogo, \"mas não se furtará a recorrer aos instrumentos jurídicos à sua disposição para a defesa de seus legítimos interesses comerciais\".\nEsta reportagem está em atualização.",
+    "published": "2026-12-29T19:50:28+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "O governo brasileiro pediu, na segunda-feira (28), ao Comitê Interministerial de Negociação e Contramedidas Econômicas e Comerciais o início do processo para aplicar a Lei da Reciprocidade Econômica contra a União Europeia (UE). \nA solicitação foi apresentada em conjunto pelos mi",
+    "relevance": 5
+  },
+  {
+    "source": "O Globo",
+    "title": "Vorcaro passa por exames em hospital em Brasília após sentir dores abdominais, diz defesa",
+    "link": "https://oglobo.globo.com/politica/noticia/2026/12/29/vorcaro-passa-por-exames-em-hospital-em-brasilia-apos-sentir-dores-abdominais-diz-defesa.ghtml",
+    "description": "O ex-controlador do Banco Master Daniel Vorcaro está internado no hospital DF Star, em Brasília, desde segunda-feira, após sentir dores abdominais. Segundo a defesa do empresário, ele passou a noite na unidade de saúde, onde passa por exames. Não há previsão de alta.\nVorcaro está preso preventivamente desde março, por ordem do ministro André Mendonça, do Supremo Tribunal Federal (STF), no âmbito da Operação Compliance Zero, da Polícia Federal. Desde junho, ele estava na sede do 19º Batalhão da Polícia Militar do Distrito Federal, conhecida como Papudinha, em Brasília.\nNa semana passada, a defesa de Vorcaro voltou a pedir ao STF a revogação da prisão preventiva. Os advogados argumentaram que as investigações estão em estágio avançado, que o patrimônio do empresário já foi bloqueado pela Justiça e que ele deixou de exercer atividades à frente do banco.\nComo alternativa à prisão, a defesa propôs a adoção de medidas cautelares, como o uso de tornozeleira eletrônica, o recolhimento domiciliar e a proibição de contato com outros investigados. Ainda não há decisão.\nProcurado, o hospital DF Star ainda não havia se manifestado até a publicação deste texto.",
+    "published": "2026-12-29T19:43:01+00:00",
+    "themes": [
+      "Politica",
+      "XP"
+    ],
+    "summary": "O ex-controlador do Banco Master Daniel Vorcaro está internado no hospital DF Star, em Brasília, desde segunda-feira, após sentir dores abdominais. Segundo a defesa do empresário, ele passou a noite na unidade de saúde, onde passa por exames. Não há previsão de alta.\nVorcaro está",
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Valor Econômico",
+        "link": "https://valor.globo.com/financas/noticia/2026/12/29/daniel-vorcaro-do-banco-master-e-levado-a-hospital-apos-sentir-dores-abdominais.ghtml"
+      },
+      {
+        "source": "Poder360",
+        "link": "https://www.poder360.com.br/poder-justica/vorcaro-e-internado-em-hospital-de-brasilia-apos-passar-mal/"
+      }
+    ]
+  },
+  {
+    "source": "Money Times",
+    "title": "Ouro fecha em queda de 1% com dólar forte e de olho na ata do Fed",
+    "link": "https://www.moneytimes.com.br/ouro-fecha-em-queda-com-dolar-forte-e-de-olho-na-ata-do-fed-davs/",
+    "description": "O ouro fechou novamente em queda nesta terça-feira (29), estendendo as perdas da véspera, em meio ao fortalecimento do dólar no exterior. O movimento ocorre enquanto investidores aguardam a divulgação da ata da reunião de dezembro do Federal Reserve (Fed, o banco central dos Estados Unidos), prevista para a quarta-feira (30). Na Comex, divisão de [&#8230;]",
+    "published": "2026-12-29T19:29:22+00:00",
+    "themes": [
+      "Economia",
+      "Mercado Financeiro"
+    ],
+    "summary": "O ouro fechou novamente em queda nesta terça-feira (29), estendendo as perdas da véspera, em meio ao fortalecimento do dólar no exterior. O movimento ocorre enquanto investidores aguardam a divulgação da ata da reunião de dezembro do Federal Reserve (Fed, o banco central dos Esta",
+    "relevance": 5
+  },
+  {
     "source": "Valor Econômico",
     "title": "BB confirma substituição de Tarciana Medeiros por Rossano Maranhão na presidência",
     "link": "https://valor.globo.com/financas/noticia/2026/12/29/bb-confirma-substituicao-de-tarciana-medeiros-por-rossano-maranhao-na-presidencia.ghtml",
@@ -3682,6 +3730,18 @@
     "relevance": 5
   },
   {
+    "source": "Folha",
+    "title": "Dívida bruta do Brasil subirá em todo Lula 4 e atingirá 92,1% do PIB em 2031, mesmo com medidas, prevê Tesouro",
+    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/divida-bruta-do-brasil-subira-em-todo-lula-4-e-atingira-921-do-pib-em-2031-mesmo-com-medidas-preve-tesouro.shtml",
+    "description": "A dívida bruta do Brasil deve subir em todo o quarto mandato do presidente Luiz Inácio Lula da Silva (PT) e alcançar o pico de 92,1% do PIB (Produto Interno Bruto) em 2031, mesmo com dois pacotes de medidas de ajuste aprovados após a reeleição do petista, prevê o Tesouro Nacional.\nLeia mais (12/28/2026 - 17h09)",
+    "published": "2026-12-28T20:09:00+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "A dívida bruta do Brasil deve subir em todo o quarto mandato do presidente Luiz Inácio Lula da Silva (PT) e alcançar o pico de 92,1% do PIB (Produto Interno Bruto) em 2031, mesmo com dois pacotes de medidas de ajuste aprovados após a reeleição do petista, prevê o Tesouro Nacional",
+    "relevance": 5
+  },
+  {
     "source": "Valor Econômico",
     "title": "Ex-pesquisadores da OpenAI e Anthropic detalham esforços para redução de padrões de segurança",
     "link": "https://valor.globo.com/inovacao/noticia/2026/12/28/ex-pesquisadores-da-openai-e-anthropic-detalham-esforcos-para-reducao-de-padroes-de-seguranca.ghtml",
@@ -3765,7 +3825,13 @@
       "Economia"
     ],
     "summary": "Endividamento só começará a recuar em 2032, mesmo com o cumprimento das metas fiscais; projeção do governo aumentou 4 pontos percentuais desde junho de 2026",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Estadão",
+        "link": "https://www.estadao.com.br/economia/tesouro-piora-projecao-e-aponta-pico-da-divida-publica-em-2031-chegando-a-921-do-pib/"
+      }
+    ]
   },
   {
     "source": "G1 - Economia",
@@ -3877,61 +3943,6 @@
       "XP"
     ],
     "summary": "O BTG retirou ativos do Banco Nacional de Investimentos (BNI), que está em processo de venda para a Seneca Evercore. O Banco Central autorizou uma cisão do patrimônio do BNI, com a parcela cindida sendo assumida pelo Banco Nacional, que também é do BTG. Assim, o capital social do",
-    "relevance": 5
-  },
-  {
-    "source": "Money Times",
-    "title": "Ouro fecha em queda de 1,19% com dólar forte e expectativas de alta de juros nos EUA",
-    "link": "https://www.moneytimes.com.br/ouro-fecha-em-queda-de-119-com-dolar-forte-e-expectativas-de-alta-de-juros-nos-eua-davs/",
-    "description": "O ouro fechou em queda na última segunda-feira (28) do ano, apesar da busca dos investidores por segurança após o ataque dos Estados Unidos contra Cuba. O metal foi pressionado pelo fortalecimento do dólar e pelas expectativas de novos aumentos de juros pelo Federal Reserve (Fed, o banco central norte-americano). Na Comex, divisão de metais [&#8230;]",
-    "published": "2026-12-28T19:12:05+00:00",
-    "themes": [
-      "Economia",
-      "Mercado Financeiro"
-    ],
-    "summary": "O ouro fechou em queda na última segunda-feira (28) do ano, apesar da busca dos investidores por segurança após o ataque dos Estados Unidos contra Cuba. O metal foi pressionado pelo fortalecimento do dólar e pelas expectativas de novos aumentos de juros pelo Federal Reserve (Fed,",
-    "relevance": 5,
-    "related": [
-      {
-        "source": "Valor Econômico",
-        "link": "https://valor.globo.com/financas/noticia/2026/12/28/ouro-cai-com-fortalecimento-do-dolar-e-expectativa-de-juros-mais-altos-nos-eua.ghtml"
-      }
-    ]
-  },
-  {
-    "source": "O Globo",
-    "title": "Banco Central atualiza regras sobre empréstimo no Pix e determina que bancos informem custo total da operação ao cliente",
-    "link": "https://oglobo.globo.com/economia/noticia/2026/12/28/banco-central-atualiza-regras-sobre-emprestimo-no-pix-e-determina-que-bancos-informem-custo-total-da-operacao-ao-cliente.ghtml",
-    "description": "O Banco Central atualizou o Manual do Pix com as novas regras para contratação de crédito, para cobranças híbridas e pagamentos recorrentes. Em relação ao crédito, o BC estabeleceu que as instituições financeiras precisam apresentar as ofertas de forma clara, para que o cliente reconheça que está contratando um empréstimo, e informar todas as condições da operação, como o valor das parcelas, o custo total da operação em reais e o Custo Efetivo Total (CET). \nO crédito via Pix permite que um cliente transfira recursos para outra pessoa ou empresa imediatamente, mas pague depois, à vista ou de forma parcelada. Em outubro, o BC anunciou requisitos mínimos para a modalidade, para assegurar que a conveniência “seja acompanhada de salvaguardas que preservem a autonomia do consumidor e favoreçam decisões de crédito conscientes e bem-informadas”. \nNo regulamento, o BC também determinou que o cliente terá que habilitar a opção do crédito via Pix antes de receber ofertas na finalização das transações. O órgão estabeleceu que as ofertas só podem ser feitas após 24 horas de habilitação e a opção pode ser desabilitada a qualquer momento. \nOutro comando é que a oferta de crédito não poderá ser apresentada de maneira a induzir a contratação do crédito ou privilegiá-la em relação ao pagamento com recursos disponíveis em conta. \nOs bancos também precisarão criar uma área padrão chamada “Empréstimo no Pix” com funcionalidades para simulação, consulta e acompanhamento das operações contratadas, além de orientações e alertas sobre os riscos do endividamento e as consequências do atraso no pagamento, como juros e mora.  \nAs mudanças registradas no Manual do Pix também estabelecem que a contratação do empréstimo não afasta os mecanismos de proteção aplicáveis às transações Pix, como o Mecanismo de Devolução Especial (MED). \n“Com essas medidas, o BC busca assegurar que a conveniência de contratar crédito durante uma transação Pix seja acompanhada de informações claras, mecanismos de controle e instrumentos de gestão financeira. A iniciativa integra a agenda de proteção do consumidor financeiro, voltada a promover decisões de crédito mais conscientes e a reduzir situações que possam favorecer o endividamento excessivo”, diz o BC.",
-    "published": "2026-12-28T19:10:20+00:00",
-    "themes": [
-      "Economia"
-    ],
-    "summary": "O Banco Central atualizou o Manual do Pix com as novas regras para contratação de crédito, para cobranças híbridas e pagamentos recorrentes. Em relação ao crédito, o BC estabeleceu que as instituições financeiras precisam apresentar as ofertas de forma clara, para que o cliente r",
-    "relevance": 5
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "Internacionalização entra no planejamento de empresas brasileiras",
-    "link": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/28/internacionalizacao-entra-no-planejamento-de-empresas-brasileiras-1.ghtml",
-    "description": "A busca por oportunidades fora do Brasil tem levado empresas de diferentes setores a avaliar alternativas para ampliar mercados, diversificar operações e reduzir a dependência de um único ambiente econômico. A internacionalização, nesse cenário, não se resume à abertura de uma filial no exterior; ela pode começar com a exportação de produtos, avançar por meio de parcerias comerciais ou envolver a instalação de uma unidade produtiva em outro país.\nA escolha do caminho depende do perfil da empresa, de seus objetivos e das características do mercado que pretende alcançar. Uma operação internacional exige conhecimento sobre legislação, tributação, logística, ambiente regulatório, hábitos de consumo e condições de concorrência. Sem esse diagnóstico, a expectativa de crescimento pode dar lugar a custos e riscos que não estavam previstos no planejamento.\n\"Você não precisa sair do Brasil para internacionalizar. Pode simplesmente exportar o produto\", afirma André Bianchi, CEO da Global Networking, empresa que organiza imersões de negócios no Brasil e no exterior. Para tocar os negócios, ao lado dele está sua esposa e diretora comercial, Joyce Bianchi.\nSegundo o CEO, outra possibilidade é o chamado soft landing, modelo em que a companhia utiliza a estrutura de terceiros em outro país para iniciar ou desenvolver atividades sem necessariamente constituir uma operação própria naquele mercado.\nOs caminhos também variam conforme o destino. Na avaliação de Bianchi, o Paraguai tem despertado o interesse de empresas brasileiras que estudam transferir ou instalar operações industriais, enquanto o Panamá pode funcionar como uma plataforma de acesso a outros mercados, por meio de sua estrutura de comércio internacional. A decisão, porém, depende de uma análise que considere não apenas eventuais incentivos, mas também as exigências legais e a viabilidade econômica de cada projeto.\nO interesse por outros mercados também envolve países com perfis distintos, como Estados Unidos, Canadá e China. \"Nesse caso, a internacionalização pode estar relacionada tanto à busca por compradores e parceiros quanto à identificação de tendências, tecnologias e mudanças que afetam os negócios\", afirma o CEO. Uma empresa interessada em exportar alimentos, por exemplo, enfrenta desafios diferentes daqueles de uma indústria que pretende instalar uma unidade produtiva no exterior ou de uma companhia que busca acompanhar o desenvolvimento de novas tecnologias.\nA experiência da Global Networking ilustra a variedade de interesses envolvidos nesse movimento. Criada em 2013, inicialmente com missões empresariais ao Vale do Silício, Miami, Orlando e NY, nos Estados Unidos, a empresa ampliou sua atuação para destinos como Israel, China, Panamá e Paraguai. De acordo com Bianchi, mais de 6 mil empresas já participaram de imersões de negócios promovidas pela organização ao longo desse período.\nPara o executivo, o principal cuidado é evitar decisões motivadas apenas pelo movimento de outros empresários ou pela percepção de que determinado país oferece vantagens imediatas. \"A análise deve partir das necessidades da companhia e considerar os aspectos favoráveis e desfavoráveis de cada destino. Um mercado pode ser adequado para a exportação, mas não oferecer as condições necessárias para a instalação de uma fábrica, por exemplo\", diz ele.\nEle complementa que a internacionalização não representa uma fórmula única de expansão. \"O processo pode envolver etapas graduais, desde a prospecção de clientes e parceiros até a estruturação de uma operação permanente. Em um ambiente de negócios cada vez mais conectado, conhecer as possibilidades em outros países passou a ser mandatório\", conclui Bianchi.",
-    "published": "2026-12-28T19:09:56+00:00",
-    "themes": [
-      "Economia"
-    ],
-    "summary": "A busca por oportunidades fora do Brasil tem levado empresas de diferentes setores a avaliar alternativas para ampliar mercados, diversificar operações e reduzir a dependência de um único ambiente econômico. A internacionalização, nesse cenário, não se resume à abertura de uma fi",
-    "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "Vídeo de esvaziamento da Fontana Di Trevi viraliza; afinal para onde vão as toneladas de moedas jogadas por turistas?",
-    "link": "https://oglobo.globo.com/mundo/epoca/noticia/2026/12/28/video-de-esvaziamento-da-fontana-di-trevi-viraliza-afinal-para-onde-vao-as-toneladas-de-moedas-jogadas-por-turistas.ghtml",
-    "description": "Um vídeo que mostra o esvaziamento da Fontana Di Trevi, um dos principais cartões-postais de Roma, viralizou nas redes sociais e chamou a atenção para a quantidade de moedas acumuladas no fundo do monumento. Nas imagens, uma turista é surpreendida ao chegar no local, chama um dos agentes que fazia a manutenção do monumento, que lhe dá uma das moedas. Retiradas periodicamente durante trabalhos de limpeza, as pequenas contribuições deixadas por turistas têm um destino que vai além da preservação da tradição: os milhões de euros arrecadados todos os anos são destinados a projetos de assistência social na capital italiana.\nConheça Shingo: Teoria de que Cristo fugiu para vila japonesa atrai turistas anualmente \nRetrospectiva 2026: os 10 destinos de viagem que mais bombaram nas buscas dos brasileiros; veja ranking\nO dinheiro é repassado à Cáritas de Roma, organização católica responsável por financiar iniciativas de combate à pobreza. O acordo entre a Prefeitura de Roma e a entidade garante que os recursos sejam integralmente reinvestidos em ações de apoio à população vulnerável.\nSegundo um balanço divulgado em junho de 2026, a arrecadação passou de aproximadamente 1,43 milhão de euros em 2022 para quase 1,97 milhão de euros em 2023. Em 2025, o montante chegou a 1,86 milhão de euros.\nInitial plugin text\nPara onde vai o dinheiro?\nUma das principais destinações dos recursos é o combate à pobreza alimentar. Entre as iniciativas financiadas estão as cantinas sociais Giovanni Paolo II, Don Luigi Di Liegro e Gabriele Castiglion, que oferecem refeições gratuitas a pessoas em situação de vulnerabilidade.\nNos últimos quatro anos, essas unidades atenderam, em média, 12,3 mil pessoas por ano e distribuíram aproximadamente 317 mil refeições anuais. Outra frente de atuação são os seis Empórios da Solidariedade, mercados sociais que oferecem produtos essenciais a cerca de 1,7 mil famílias, reunindo aproximadamente 6 mil pessoas.\nParte do dinheiro também é utilizada para combater a solidão e oferecer assistência a idosos, pessoas sem moradia e indivíduos com problemas de saúde. A rede de centros de acolhimento e escuta da Cáritas, por exemplo, cresceu de 185 unidades em 2022 para 247 em 2025.\nVídeo de agentes de limpeza esvaziando a Fontana Di Trevi viraliza nas redes\nReprodução / X\nOs recursos financiam ainda atendimentos médicos e odontológicos, distribuição de medicamentos, assistência domiciliar, abrigos e projetos de moradia social. Na área da saúde, os centros da organização realizam cerca de 21 mil procedimentos por ano, atendendo aproximadamente 3,5 mil pacientes.\nHá também iniciativas voltadas à educação e à inclusão de crianças e adolescentes, com atividades de reforço escolar, cursos de idiomas e formação profissional.\nComo as moedas são retiradas?\nA retirada das moedas é uma operação periódica realizada pela administração municipal. Uma ou duas vezes por mês, a fonte é completamente esvaziada para permitir a limpeza a seco e a manutenção da estrutura.\nOs trabalhadores utilizam equipamentos como pás, mangueiras, sistemas de sucção e empilhadeiras para recolher o dinheiro acumulado. Depois, as moedas passam por processos de lavagem, desinfecção, separação por valor e identificação das diferentes moedas estrangeiras antes de serem encaminhadas à Cáritas.\nO procedimento também é importante para preservar o monumento. A permanência prolongada de moedas na água pode favorecer processos de oxidação e provocar danos à delicada estrutura de pedra.\nInitial plugin text\nTradição atravessa gerações\nA Fontana di Trevi é conhecida mundialmente pela tradição de jogar moedas na água. Segundo a crença popular, quem lança uma moeda na fonte, de costas para ela, garante o retorno a Roma. Outras versões da tradição associam o gesto a pedidos de amor e casamento.\nO monumento barroco tem 26 metros de altura e 20 metros de largura. Sua construção foi encomendada pelo papa Clemente XII, que promoveu uma competição para escolher o projeto arquitetônico. O vencedor foi Nicola Salvi, e a obra foi concluída em 1762.\nTuristas se aglomeram em frente à Fontana di Trevi, em Roma: autoridades da capital italiana estudam cobrar ingresso para quem quiser chegar perto da atração\nEduardo Maia\nA fama internacional da fonte também foi impulsionada pelo cinema. Em 1960, o local serviu de cenário para uma das cenas mais conhecidas de \"A Doce Vida\" (\"La Dolce Vita\"), de Federico Fellini, na qual a atriz Anita Ekberg entra nas águas do monumento usando um vestido preto, ao lado do personagem interpretado por Marcello Mastroianni.\nDesde fevereiro de 2026, a Prefeitura de Roma também passou a cobrar uma tarifa de dois euros para quem deseja acessar a área mais próxima da fonte. A medida busca organizar o fluxo de visitantes diante da grande quantidade de turistas que passam diariamente pelo local.",
-    "published": "2026-12-28T19:09:11+00:00",
-    "themes": [
-      "Mercado Financeiro"
-    ],
-    "summary": "Um vídeo que mostra o esvaziamento da Fontana Di Trevi, um dos principais cartões-postais de Roma, viralizou nas redes sociais e chamou a atenção para a quantidade de moedas acumuladas no fundo do monumento. Nas imagens, uma turista é surpreendida ao chegar no local, chama um dos",
     "relevance": 5
   }
 ]
