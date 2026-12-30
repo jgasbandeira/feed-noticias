@@ -1,5 +1,29 @@
 [
   {
+    "source": "Valor Econômico",
+    "title": "GPA fecha acordo de R$ 10 bi com PGFN, com aval do Assaí e encerramento de arbitragem",
+    "link": "https://valor.globo.com/empresas/noticia/2026/12/30/gpa-fecha-acordo-de-r-10-bi-com-pgfn-com-aval-do-assai-e-encerramento-de-arbitragem.ghtml",
+    "description": "Credores pedem impugnação de plano do GPA\nDivulgação\nO GPA e o Assaí informaram a formalização de um acordo com a Procuradoria-Geral da Fazenda Nacional (PGFN) e a Receita Federal que envolve cerca de R$ 10,3 bilhões em débitos e contingências federais.\n\nA transação gerou uma redução média próxima de 76% para um saldo parcelado de R$ 2,47 bilhões, com o abatimento combinando descontos sobre multas, juros e encargos legais (R$ 6,2 bilhões) e o uso de prejuízo fiscal e base negativa da CSLL (R$ 1,5 bilhão).\n\nPelo acordo, o GPA fará o pagamento escalonado corrigido pela Selic em até 85 parcelas mensais para débitos tributários e 58 para previdenciários, pagando cerca de R$ 12,6 milhões por mês nos 12 primeiros meses e R$ 14,8 milhões mensais nos 12 seguintes.\n\nO Assaí participa do termo como garantidor exclusivamente em relação aos débitos anteriores à cisão realizada em 2020, montante de R$ 10 bilhões incluído na transação, com saldo garantido de R$ 2,42 bilhões.\n\nNão há vinculação de bens específicos de seu balanço e a companhia mantém o direito de assumir o acordo em caso de inadimplemento do GPA, além de preservar a tese de ausência de solidariedade para contingências fora do pacto.\n\nO conselho do Assaí avaliou que o acordo não deve gerar impactos contábeis, de caixa ou de resultado relevantes e viabiliza o encerramento da arbitragem movida contra GPA, Casino e Segisor, com possibilidade de reabertura em caso de descumprimento.\n\nSegundo os comunicados das empresas divulgados na tarde desta quarta-feira (30), o acordo também engloba R$ 203 milhões em débitos exclusivos do GPA, sem garantia do Assaí.\n\nComo contrapartida, o GPA fechou contrato de cessão fiduciária de recebíveis de cartões de lojas selecionadas, com fluxo mensal mínimo de R$ 200 milhões e reserva em conta vinculada de R$ 100 milhões, formada ao longo de 24 meses\n\nAlém disso, o acordo prevê a alienação fiduciária subordinada e condicionada da marca Pão de Açúcar, já dada em garantia prioritária às autoridades fiscais junto a seguros-garantia existentes e ao eventual proveito da arbitragem contra o Casino.",
+    "published": "2026-12-30T16:57:34+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "Credores pedem impugnação de plano do GPA\nDivulgação\nO GPA e o Assaí informaram a formalização de um acordo com a Procuradoria-Geral da Fazenda Nacional (PGFN) e a Receita Federal que envolve cerca de R$ 10,3 bilhões em débitos e contingências federais.\n\nA transação gerou uma red",
+    "relevance": 5
+  },
+  {
+    "source": "Brazil Journal",
+    "title": "GPA fecha acordo que reduz dívida tributária de R$ 10 bi",
+    "link": "https://braziljournal.com/gpa-fecha-acordo-que-reduz-divida-tributaria-de-r-10-bi",
+    "description": "O Pão de Açúcar fechou um acordo com a Procuradoria-Geral da Fazenda Nacional e a Receita Federal que reduz em 76% uma dívida tributária de R$ 10,2 bilhões — na terceira maior transação tributária do Brasil, atrás apenas da operação da Raízen e do Grupo João Santos. O acordo é um passo importante para tornar a empresa financeiramente modelável depois de anos de incertezas – o que pode ajudar a atrair investidores e dar alívio a um caixa pressionando.",
+    "published": "2026-12-30T16:35:00+00:00",
+    "themes": [
+      "Mercado Financeiro"
+    ],
+    "summary": "O Pão de Açúcar fechou um acordo com a Procuradoria-Geral da Fazenda Nacional e a Receita Federal que reduz em 76% uma dívida tributária de R$ 10,2 bilhões — na terceira maior transação tributária do Brasil, atrás apenas da operação da Raízen e do Grupo João Santos. O acordo é um",
+    "relevance": 5
+  },
+  {
     "source": "O Globo",
     "title": "Lula sanciona com vetos lei que reserva ao menos 10% do catálogo de plataformas de streaming a produções brasileiras",
     "link": "https://oglobo.globo.com/economia/noticia/2026/12/30/lula-sanciona-com-vetos-lei-que-reserva-ao-menos-10percent-do-catalogo-de-plataformas-de-streaming-a-producoes-brasileiras.ghtml",
@@ -935,7 +959,17 @@
       "Politica"
     ],
     "summary": "O Banco Central (BC) informou nesta quarta-feira (30) que as empresas estatais federais registraram um déficit de R$ 11,8 bilhões de janeiro a novembro deste ano.\n🔎O termo \"déficit\" significa que o gasto somado dessas estatais foi maior que a receita que elas conseguiram gerar no",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "O Globo",
+        "link": "https://oglobo.globo.com/economia/noticia/2026/12/30/estatais-federais-tem-deficit-primario-de-r-11823-bi-no-ano-ate-novembro-pior-resultado-para-periodo-da-historia.ghtml"
+      },
+      {
+        "source": "Valor Econômico",
+        "link": "https://valor.globo.com/brasil/noticia/2026/12/30/estatais-federais-tem-deficit-de-r-11823-bi-de-janeiro-a-novembro-diz-bc.ghtml"
+      }
+    ]
   },
   {
     "source": "InfoMoney",
@@ -1075,6 +1109,20 @@
       "Economia"
     ],
     "summary": "A inflação impulsionada pela demanda é algo que o Fed considera necessário abordar diretamente por meio de custos de empréstimos mais altos\nThe post Ata do Fed deve detalhar debate sobre inflação e mudanças econômicas de longo prazo appeared first on InfoMoney.",
+    "relevance": 5
+  },
+  {
+    "source": "Valor Econômico",
+    "title": "Com plano de longo prazo, SP quer ir além de agregados e mira minerais críticos",
+    "link": "https://valor.globo.com/empresas/noticia/2026/12/30/com-plano-de-longo-prazo-sp-quer-ir-alm-de-agregados-e-mira-minerais-crticos.ghtml",
+    "description": "Com um plano de longo prazo para a mineração em elaboração, o Estado de São Paulo quer expandir o potencial no segmento, onde hoje é conhecido principalmente pela produção de agregados e insumos básicos usados na construção civil, e mapear oportunidades, especialmente em minerais críticos.\n\nAtualmente, São Paulo é o quinto maior produtor mineral do país, com valor de produção de R$ 10,9 bilhões, influenciado pelo peso que tem nos agregados. O governo paulista estima que o Estado concentre 70% da produção brasileira de areia industrial, 50% da areia comum, 30% da brita e 16% da argila. São Paulo também lidera a produção de água mineral.\n\nO Plano Estadual de Mineração 2050, que o governo estadual elabora em parceria com a Universidade de São Paulo (USP), segue os moldes do Plano Estadual de Energia, aprovado em 2024. A consulta e a audiência pública do documento estão previstas  para 2027, segundo a Secretaria de Meio Ambiente, Infraestrutura e Logística (Semil), responsável pela área.\n\nA secretária da pasta, Natália Resende, que deixa a divisão no começo do ano para assumir a nova Secretaria de Planejamento, Orçamento e Investimentos, no segundo mandato de Tarcísio de Freitas (Republicanos-SP), disse ao Valor que um dos objetivos do plano coordenado por sua pasta é incentivar o fomento do setor mineral, inclusive na etapa de processamento — a Semil vai se transformar em janeiro na Secretaria de Meio Ambiente e Recursos Naturais e será chefiada por Thomaz Miazaki, atual presidente da Cetesb.\n\n“Queremos abrir consulta e audiência [pública] no primeiro trimestre de 2027 e, no meio do ano, fazer a conclusão, por volta de julho, que é o cronograma que estabelecemos desde o início”, disse Resende. “Temos como um dos objetivos fazer o fomento e, claro, o fomento olhando a especificidade de cada região do Estado.”\n\nSegundo a secretaria, a agenda mineral planejada quer potencializar a produção já existente enquanto mira outros segmentos com potencial identificado, etapa em que minerais críticos entram no radar. “É muito no sentido de pensar e avançar na redução de dependência de fornecedores externos e de como fortalecemos essa autonomia aqui em São Paulo e no país”, disse.\n\nA estratégia de expandir a atuação em agregados é importante para um Estado onde investimentos em infraestrutura tendem a seguir aquecidos nos próximos anos. Segundo a secretária, esses insumos abastecem obras de rodovias, trilhos e saneamento, setores em que a dependência do consumo desse tipo de mineral é crescente.\n\n“Se estamos falando do [programa] São Paulo para Toda a Obra, que vamos potencializar no segundo mandato do governador Tarcísio de Freitas e que prevê um portfólio de R$ 500 bilhões, certamente todo o insumo de que precisamos para fazer essas obras e conseguir desenvolver os projetos passa também por ter uma política [mineral] bem desenvolvida”, disse Resende.\n\nEm novas oportunidades, o Estado já estuda terras raras, em que o ponto de partida foi um mapa do Serviço Geológico do Brasil (SGB) que indicou, em escala regional, áreas paulistas com contexto geológico mais propício à ocorrência desses elementos. No Brasil, que tem a maior reserva desses metais depois da China, eles ainda são subexplorados.  \n\nMas a tarefa não é simples e o governo do Estado ainda tem de confirmar se existem reservas economicamente viáveis. Segundo a Semil, levantamentos mais específicos devem ser feitos nos próximos quatro anos em parceria com o SGB. Enquanto isso, a maior parte dos recursos medidos de terras raras no Brasil segue em Minas Gerais, Goiás, Amazonas, Bahia e Sergipe.\n\nNo ano passado, o Instituto de Pesquisas Tecnológicas (IPT), ligado ao governo do Estado, anunciou que recebeu os primeiros equipamentos da sua primeira planta de processamento de terras raras e minerais críticos. O órgão já opera plantas piloto para desenvolver ligas metálicas e produzir ímãs permanentes em escala laboratorial — o desafio é a escala industrial.  \n\n“Estamos estudando junto com o IPT, com os nossos parceiros, a relevância dos minérios críticos, estratégicos, incluindo terras raras, para transição energética, segurança das cadeias agroindustriais, desenvolvimento tecnológico industrial e como agregar valor e fortalecer as cadeias produtivas”, disse Resende.\n\nNo longo prazo, é o que poderia ajudar a reduzir a dependência de fornecedores externos, tarefa difícil no setor em que a China controla quase todo o refino de terras raras e em que o Brasil tem apenas uma mina em operação comercial, a da Serra Verde, vendida neste ano para a americana USA Rare Earth.\n\nResende não detalhou medidas práticas do Plano Estadual de Mineração, mas disse que ações concretas serão desdobradas depois, como aconteceu no setor de energia, que primeiro ganhou um plano até 2050 e, em seguida, um plano mais tático, até 2034.\n\nAtualmente, disse, o trabalho de ordenamento territorial que embasa o plano inclui mapear áreas que podem receber atividade mineral. “O que fazemos junto com as prefeituras é avançar nos ordenamentos [geomineiros] para dar essas diretrizes no curto, médio e longo prazo”, disse a secretária.\n\nA pasta disse que prepara, em paralelo, um projeto de lei para criar uma política estadual de aproveitamento de recursos minerais, que será enviado à Assembleia Legislativa. A proposta, atualmente sob análise na Casa Civil, quer estimular o processamento mineral no Estado.\n\nPara essa política, a pasta atua com a área de Desenvolvimento Econômico e usa como referência o programa estadual SP Produz, que mapeia cadeias produtivas ao redor de polos industriais. “Estamos olhando a oferta, qualidade, adequação econômica, o que é necessário para fazermos o processamento também. É a cadeia como um todo”, completa Resende.",
+    "published": "2026-12-30T11:38:08+00:00",
+    "themes": [
+      "Economia",
+      "Politica",
+      "Mercado Financeiro"
+    ],
+    "summary": "Com um plano de longo prazo para a mineração em elaboração, o Estado de São Paulo quer expandir o potencial no segmento, onde hoje é conhecido principalmente pela produção de agregados e insumos básicos usados na construção civil, e mapear oportunidades, especialmente em minerais",
     "relevance": 5
   },
   {
@@ -1252,6 +1300,18 @@
       "Mercado Financeiro"
     ],
     "summary": "As bolsas da Ásia fecharam em alta nesta quarta-feira, em sua maioria, embora os ganhos tenham sido contidos pela cautela no setor de tecnologia, uma vez que uma série de ataques cibernéticos ao redor do mundo aumentou as preocupações sobre a sustentabilidade do otimismo em torno",
+    "relevance": 5
+  },
+  {
+    "source": "Valor Econômico",
+    "title": "Aegea aprova cisão dos negócios de manejo de resíduos sólidos urbanos",
+    "link": "https://valor.globo.com/empresas/noticia/2026/12/30/aegea-aprova-ciso-dos-negcios-de-manejo-de-resduos-slidos-urbanos.ghtml",
+    "description": "A Aegea aprovou a cisão parcial de seus negócios de manejo de resíduos sólidos urbanos, que passam a se concentrar abaixo da Regenera Participações. Esta companhia deixa de ter a Aegea como acionista e passa a ser controlada exclusivamente pela Equipav, sócia controladora da operadora de saneamento básico. \nA operação envolveu a totalidade da participação societária detida pela companhia na Padova Participações, na Regenera Cariri SPE e na Regenera Participações, que passam a integrar a nova estrutura societária, que será independente. A Aegea tem como sócios, além da Equipav, a Itaúsa e o GIC. \nSegundo comunicado publicado pela Aegea, a cisão de dos negócios de resíduos reforça seu foco estratégico da nos ativos de água e esgoto e contribui para a redução da alavancagem e para a sustentabilidade financeira da empresa.\nAlívio na dívida\nO negócio de resíduos somava uma dívida líquida de R$ 1,811 bilhão até setembro de 2026, valor que sairá do balanço da Aegea, que registrou dívida líquida de R$ 33,458 bilhões no mesmo período. Se consideradas as operações no Rio de Janeiro e no Rio Grande do Sul, que não são consolidadas no balanço da Aegea, o endividamento líquido total sobe para R$ 51 bilhões. \nAs empresas de resíduos respondem por uma parcela pequena do grupo. No período de 12 meses até setembro de 2026, o Ebitda (lucro antes de juros, impostos, depreciação e amortização) do negócio somou R$ 74 milhões, o equivalente a 0,8% do total da companhia como um todo. \nNo entanto, o segmento era visto internamente como a grande avenida de crescimento da Aegea para o futuro. O serviço de resíduos sólidos é um dos pilares do setor de saneamento básico, mas, diferentemente dos segmentos de água e esgoto, não houve um avanço relevante na agenda de concessões nessa área nos últimos anos. \nA expectativa, porém, é que nas próximas décadas este seja um eixo de crescimento para as companhias privadas de saneamento, inclusive com possibilidade de sinergias em áreas onde as empresas já prestam os serviços de água e esgoto. \nNesse sentido, a Aegea vinha dando seus primeiros passos no setor com o objetivo de se capacitar e estar apta a crescer rapidamente uma vez que os leilões de resíduos fiquem maduros e passem a ser realizados com mais frequência. \nA saída da companhia do segmento se dá em um momento de forte pressão do mercado sobre a Aegea, que vive um momento de alavancagem financeira elevada. No terceiro trimestre, a empresa terminou com uma relação entre dívida líquida e Ebitda de 3,83 vezes, índice que aumenta para 4,34 vezes ao se considerar as operações no Rio de Janeiro e no Rio Grande do Sul.",
+    "published": "2026-12-30T10:19:56+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "A Aegea aprovou a cisão parcial de seus negócios de manejo de resíduos sólidos urbanos, que passam a se concentrar abaixo da Regenera Participações. Esta companhia deixa de ter a Aegea como acionista e passa a ser controlada exclusivamente pela Equipav, sócia controladora da oper",
     "relevance": 5
   },
   {
@@ -3030,6 +3090,10 @@
       {
         "source": "Folha",
         "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-ultimo-pregao-do-ano-em-queda-com-mercado-a-espera-de-ata-do-fed.shtml"
+      },
+      {
+        "source": "G1 - Economia",
+        "link": "https://g1.globo.com/economia/noticia/2026/12/30/dolar-ibovespa.ghtml"
       }
     ]
   },
@@ -3954,76 +4018,5 @@
     ],
     "summary": "A Simpar assinou um aditivo ao contrato de venda do CS Porto Aratu, em Candeias (BA), à ICTSI, operadora portuária de origem filipina, e, com isso, mudou as condições de pagamento do negócio. O valor total da operação foi mantido em R$ 1,8 bilhão, mas a fatia paga à vista caiu em",
     "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "Luciana Santos, do PCdoB, será ministra do Empreendedorismo no quarto mandato de Lula",
-    "link": "https://oglobo.globo.com/politica/noticia/2026/12/29/luciana-santos-do-pcdob-sera-ministra-do-empreendedorismo-no-quarto-mandato-de-lula.ghtml",
-    "description": "A presidente licenciada do PCdoB, Luciana Santos, será a ministra do Empreendedorismo no quarto mandato do presidente Luiz Inácio Lula da Silva. A legenda pleiteava o comando do Ministério do Meio Ambiente, mas não conseguiu emplacar um nome para a pasta, que ficará com Jorge Viana, do PT. Luciana comanda atualmente o Ministério da Ciência, Tecnologia e Inovação.\nA escolha encerra a última pendência da montagem da Esplanada para o próximo governo. No cenário que vinha sendo discutido por aliados, Lula precisava decidir apenas qual partido comandaria o Empreendedorismo: o PCdoB, considerado o favorito nas últimas conversas, ou o Podemos.\nO Podemos apoiou Flávio Bolsonaro (PL) no segundo turno da eleição presidencial. A legenda de centro-direita ampliou sua representação na Câmara dos Deputados nas eleições de 2026, elegendo 27 parlamentares, contra 12 em 2022. Com a adesão de deputados de siglas que não atingiram a cláusula de barreira, a bancada chegará a 34 representantes.\nJá o PCdoB, com a migração de deputados eleitos pelo PSOL para o PT, passará a ser a terceira maior força do campo da esquerda na Câmara, com 11 representantes, atrás do PT e do PSB.\nA definição de Luciana amplia a lista de ministros já escolhidos por Lula, mas ainda não anunciados. São 21 no total, incluindo a futura titular do Empreendedorismo.\nO PT ficará com sete ministérios: Marcelo Freixo nos Direitos Humanos, Rafael Fonteles na Educação, Paulo Pimenta na Previdência, Joenia Wapichana nos Povos Indígenas, Jorge Viana no Meio Ambiente, Marco Aurélio de Carvalho na Justiça, e Fernanda Machiaveli no Desenvolvimento Agrário.\nO MDB terá três: Isnaldo Bulhões nas Relações Institucionais, Renan Filho nos Transportes e Jader Filho nas Comunicações. Com dois cada, aparecem o União Brasil (Pedro Lucas na Integração Nacional e Moses Rodrigues no Turismo), o PP (Aguinaldo Ribeiro na Indústria e Comércio e Cláudio Cajado no Esporte) e o Republicanos (Anderson Pomini em Portos e Aeroportos e Murilo Galdino na Pesca). O PSD ficará com um (Domingos Neto na Agricultura), assim como o PSB (João Campos em Ciência e Tecnologia).\nPara o Gabinete de Segurança Institucional (GSI), deve ser indicado o atual comandante do Exército, Tomás Paiva. No Planejamento, vai permanecer o atual ministro, Bruno Moretti, que é ligado ao PT, mas não é filiado.",
-    "published": "2026-12-29T15:49:11+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "A presidente licenciada do PCdoB, Luciana Santos, será a ministra do Empreendedorismo no quarto mandato do presidente Luiz Inácio Lula da Silva. A legenda pleiteava o comando do Ministério do Meio Ambiente, mas não conseguiu emplacar um nome para a pasta, que ficará com Jorge Via",
-    "relevance": 5,
-    "related": [
-      {
-        "source": "G1 - Política",
-        "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/29/lula-convida-luciana-santos-atual-ministra-da-ciencia-e-tecnologia-para-assumir-ministerio-do-empreendedorismo.ghtml"
-      },
-      {
-        "source": "Valor Econômico",
-        "link": "https://valor.globo.com/politica/noticia/2026/12/29/lula-escolhe-luciana-santos-pcdob-para-o-ministrio-do-empreendedorismo-dizem-fontes.ghtml"
-      }
-    ]
-  },
-  {
-    "source": "O Globo",
-    "title": "O ministério do Lula 4 que ninguém quer",
-    "link": "https://oglobo.globo.com/politica/thomas-traumann/post/2026/12/o-ministerio-do-lula-4-que-ninguem-quer.ghtml",
-    "description": "A cada quatro anos os marqueteiros de esquerda se lembram da existência de evangélicos e microempreendedores. Formatam propagandas focadas, imaginam programas de governo e juram que dessa vez a atenção do PT aos dois segmentos será diferente. Passados dois meses da histórica virada no segundo turno, Lula não chamou um líder evangélico para conversar e faz do Ministério do Microempreendedor a moeda de troca mais desvalorizada da Esplanada. A pasta já foi oferecida ao Podemos e até ao PCdoB como prêmio de consolação, sem nenhuma promessa de destaque nas políticas públicas de Lula 4.\nNewsletter Thomas Traumann: O ritmo da reforma fiscal, os dilemas de Lula 4, a má fase de Tarcísio e mais\nPara ser justo, é igual na direita. A cada quatro anos os marqueteiros de direita recordam da existência de mulheres e pobres.\nEm 2030, vai tudo se repetir.\nEste texto é a versão on-line da newsletter de Thomas Traumann, enviada toda segunda-feira à noite, antes de chegar ao site do GLOBO. Quer receber a análise em primeira mão, diretamente no seu e-mail? Clique aqui e se inscreva.",
-    "published": "2026-12-29T15:45:34+00:00",
-    "themes": [
-      "Economia",
-      "Politica"
-    ],
-    "summary": "A cada quatro anos os marqueteiros de esquerda se lembram da existência de evangélicos e microempreendedores. Formatam propagandas focadas, imaginam programas de governo e juram que dessa vez a atenção do PT aos dois segmentos será diferente. Passados dois meses da histórica vira",
-    "relevance": 5,
-    "related": [
-      {
-        "source": "Valor Econômico",
-        "link": "https://valor.globo.com/politica/coluna/o-que-esperar-do-novo-ministerio-da-justica.ghtml"
-      }
-    ]
-  },
-  {
-    "source": "InfoMoney",
-    "title": "Setor de IA enfrenta investidores em busca de novas oportunidades em 2027",
-    "link": "https://www.infomoney.com.br/mercados/setor-de-ia-enfrenta-investidores-em-busca-de-novas-oportunidades-em-2027/",
-    "description": "Para especialistas, identificar os vencedores pode se mostrar mais difícil, à medida que o foco dos investidores muda gradualmente das empresas que dominaram o boom da IA para aquelas que têm mais a ganhar com a adoção da tecnologia\nThe post Setor de IA enfrenta investidores em busca de novas oportunidades em 2027 appeared first on InfoMoney.",
-    "published": "2026-12-29T15:32:16+00:00",
-    "themes": [
-      "Mercado Financeiro"
-    ],
-    "summary": "Para especialistas, identificar os vencedores pode se mostrar mais difícil, à medida que o foco dos investidores muda gradualmente das empresas que dominaram o boom da IA para aquelas que têm mais a ganhar com a adoção da tecnologia\nThe post Setor de IA enfrenta investidores em b",
-    "relevance": 5
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "Ações do BB avançam mais de 1% com mudança no comando do banco no foco",
-    "link": "https://valor.globo.com/financas/noticia/2026/12/29/aes-do-bb-avanam-mais-de-1-pontos-percentuais-com-notcia-sobre-mudana-no-comando-do-banco.ghtml",
-    "description": "Os papéis do Banco do Brasil apresentam alta expressiva nesta terça-feira, diante da notícia do jornal Folha de S.Paulo de que o presidente Luiz Inácio Lula da Silva (PT) teria comunicado à presidente do Banco do Brasil, Tarciana Medeiros, que Rossano Maranhão entrará em seu lugar. O nome do executivo já estava sendo ventilado há algumas semanas para o cargo. \n\nPor volta das 12h20, os papéis ON do Banco do Brasil subiam 1,31%, a R$ 14,74, sendo que chegaram a tocar os R$ 14,79 na máxima do dia. O nome de Maranhão é bem-visto por agentes financeiros. O executivo presidiu o banco no primeiro governo Lula, a partir de 2004. \n\nSegundo a Folha, Lula sinalizou a troca no comando em reunião feita ontem com Medeiros. No encontro, o mandatário do país também teria sinalizado que quer uma reorganização dos bancos públicos com uma maior atuação conjunta entre eles. \n\nDe acordo com o jornal, a escolha de Lula por Maranhão foi “operacional”, uma vez que  o presidente não quer vinculação do banco com indicações políticas.\nRossano Maranhão deve voltar ao comando do BB\nSergio Zacchi/Valor",
-    "published": "2026-12-29T15:30:53+00:00",
-    "themes": [
-      "Mercado Financeiro"
-    ],
-    "summary": "Os papéis do Banco do Brasil apresentam alta expressiva nesta terça-feira, diante da notícia do jornal Folha de S.Paulo de que o presidente Luiz Inácio Lula da Silva (PT) teria comunicado à presidente do Banco do Brasil, Tarciana Medeiros, que Rossano Maranhão entrará em seu luga",
-    "relevance": 5,
-    "related": [
-      {
-        "source": "G1 - Economia",
-        "link": "https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-banco-do-brasil-sobem-com-expectativa-de-mudanca-no-comando.ghtml"
-      }
-    ]
   }
 ]
