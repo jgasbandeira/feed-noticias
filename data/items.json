@@ -1,5 +1,17 @@
 [
   {
+    "source": "Bloomberg Línea",
+    "title": "Shoppings vendem acima do esperado no Natal, mas ticket médio encolhe em termos reais",
+    "link": "https://www.bloomberglinea.com.br/negocios/shoppings-vendem-acima-do-esperado-no-natal-mas-ticket-medio-encolhe-em-termos-reais/",
+    "description": "Os shoppings faturaram R$ 6,83 bilhões entre 18 e 24 de dezembro, acima do mínimo projetado pela Abrasce, mas o gasto médio de R$ 222,02 por compra subiu 0,5%, abaixo da inflação de 5,08% em 12 meses",
+    "published": "2026-12-30T19:00:13+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "Os shoppings faturaram R$ 6,83 bilhões entre 18 e 24 de dezembro, acima do mínimo projetado pela Abrasce, mas o gasto médio de R$ 222,02 por compra subiu 0,5%, abaixo da inflação de 5,08% em 12 meses",
+    "relevance": 5
+  },
+  {
     "source": "Valor Econômico",
     "title": "França e Itália vivem avalanche de ciberataques turbinados por agentes de IA",
     "link": "https://valor.globo.com/mundo/noticia/2026/12/30/franca-e-italia-vivem-avalanche-de-ciberataques-turbinados-por-agentes-de-ia.ghtml",
@@ -694,6 +706,18 @@
     "relevance": 5
   },
   {
+    "source": "O Globo",
+    "title": "Gestão financeira em 2027: IA passa a ter orçamento e dono",
+    "link": "https://oglobo.globo.com/patrocinado/dino/noticia/2026/12/30/gestao-financeira-em-2027-ia-passa-a-ter-orcamento-e-dono-1.ghtml",
+    "description": "Em 2026, a pergunta que dominou as áreas financeiras foi onde aplicar inteligência artificial. Em 2027, ela muda de natureza: quanto a tecnologia custa, quanto devolve e quem responde por ela. É o diagnóstico do e-book 10 tendências de gestão financeira para 2027, da ACG | PagCorp, que cruza pesquisas de Deloitte, Gartner, KPMG, EY e PwC com uma agenda própria das empresas brasileiras: a Reforma Tributária chega ao caixa, os juros seguem altos e as fraudes ficam mais sofisticadas com o uso da própria IA.\nA pesquisa Finance Trends 2027, da Deloitte, ouviu 1.434 líderes financeiros em 26 países: 95% aceitam fluxos com IA autônoma em ao menos parte das atividades, mas só 14% admitem autonomia total da máquina em decisões críticas. O desenho que emerge é o de uma \"autonomia governada\", com agentes executando onde o risco é baixo e pessoas decidindo onde importa.\nPara quem está na TI, o recado é direto: o financeiro deixa de ser apenas cliente dos projetos de tecnologia e passa a dividir a governança deles. \"O desafio já não é adotar tecnologia, e sim transformar dados financeiros e operacionais em escolhas: onde investir, o que cortar, que risco assumir\", afirma Luciana Manolio, CFO da ACG | PagCorp.\nA IA também precisa de orçamento e dono\nCobrada por uso, e não por licença, a IA gera uma fatura variável e difícil de prever. Segundo o Gartner, 35% dos CFOs citam a imprevisibilidade desses gastos como desafio de execução. E 74% dos CFOs ouvidos pela pesquisa CFO Signals, da Deloitte, levariam de dias a semanas para pausar um uso de IA que estourasse o orçamento. Na maioria das empresas, o gasto só aparece quando chega a fatura do fornecedor.\nA recomendação é tratar a IA como qualquer outra despesa: centro de custo, dono, teto por área e um \"botão de pausa\" que funcione em horas, a mesma lógica que os cartões corporativos com limite levaram às despesas de viagem e compras. Uma aplicação prática é concentrar assinaturas de software e IA em cartões virtuais por fornecedor, com limite próprio e bloqueio imediato.\nO cuidado vale também para os agentes de IA, que já conciliam extratos, classificam despesas e preparam o fechamento. O Gartner projeta que mais de 40% dos projetos de IA agêntica serão cancelados até o fim de 2027, por custo alto ou valor incerto. Para escapar dessa estatística, o caminho é começar por processos de alto volume e baixo risco, como a conciliação de despesas, e manter a aprovação humana nas decisões que envolvem capital.\nDados limpos e agentes com credencial\nAgentes que trabalham com dados sujos erram mais e custam mais. Por isso, padronizar plano de contas, centros de custo, cadastro de fornecedores e a nova classificação tributária vem antes de automatizar. A integração via API entre ERP, banco e cartão elimina a redigitação, principal fonte de erro, e uma compra feita com cartão corporativo já nasce estruturada, com valor, estabelecimento, categoria, portador e comprovante.\nHá ainda um tema de segurança que cai direto na mesa da TI. O Google Cloud alerta para a proliferação de agentes de IA sem controle, uma nova \"TI paralela\". Cada agente precisa de credenciais próprias e do acesso mínimo necessário, como qualquer usuário do sistema.\nA Reforma Tributária chega ao caixa\nEm 2027, a CBS passa a ser cobrada de fato e o PIS e a Cofins deixam de existir. O split payment, que separa o tributo no momento do pagamento, começa de forma gradual e opcional nas operações entre empresas, com obrigatoriedade prevista pela Receita Federal para 2028. Para os sistemas, isso significa vincular cada pagamento ao seu documento fiscal. Ainda assim, só 14% das empresas se dizem muito preparadas, segundo pesquisa da Grant Thornton com a Anefac.\n\"A transição sai da fase de testes e começa a mexer em preços, contratos, margens, fornecedores e capital de giro, com o imposto retido já no pagamento. Tratá-la só como agenda fiscal é o erro mais caro desse período\", alerta Luciana.\nUm ponto pouco discutido são as despesas descentralizadas. Pela estimativa da ACG | PagCorp, cartão corporativo, viagens, reembolsos e Pix de pequeno valor representam de 3% a 10% da despesa creditável de CBS e IBS de uma empresa média. É pouco em volume, mas é onde o risco se concentra, porque a decisão acontece na ponta, com o colaborador.\nDeepfake no contas a pagar\nA mesma tecnologia que acelera o financeiro acelera o golpe. Os ataques com deepfake cresceram 165% em um ano, segundo a Entrust, e o Brasil registrou 1,5 milhão de tentativas de fraude de identidade no primeiro trimestre de 2026, alta de 36,6%, de acordo com a Serasa Experian.\nNo chamado golpe do CEO 2.0, uma ligação com a voz clonada do diretor pede uma transferência urgente. A defesa não está em reconhecer a voz, mas em processos que nenhuma ordem urgente consegue pular: alçadas, dupla verificação por outro canal e limites fixos. Em 2027, segurança deixa de ser assunto só da TI e vira parte do processo de pagamento.\nCaixa vigiado e orçamento que se atualiza\nCom juros elevados, cada real parado vira custo. Adiantamentos de viagem e reembolsos imobilizam caixa, e o prazo entre a compra e o pagamento vira alavanca de capital de giro. O fechamento mensal dá lugar ao fechamento contínuo, com despesas chegando ao ERP já classificadas, e o orçamento anual fixo dá lugar a previsões revistas todo mês.\n\"Com a IA simulando hipóteses em minutos, o financeiro pode levar ao orçamento gatilhos já combinados com a liderança: se os juros subirem, se a demanda cair, se um crédito tributário atrasar, a empresa já sabe o que acelera, o que segura e o que corta\", explica Luciana. Para ela, a diferença entre as empresas não estará nas ferramentas. \"Tecnologia, o mercado inteiro vai ter. O diferencial estará nas pessoas que sabem fazer as perguntas certas e agir com rapidez.\"\nAs 10 tendências, com os números por trás de cada uma, recomendações práticas e a análise completa de Luciana Manolio, estão no e-book 10 tendências de gestão financeira para 2027. O material é da ACG | PagCorp, instituição de pagamento autorizada pelo Banco Central que há 16 anos atua com contas de pagamento e cartões corporativos e responde pelo PagCorp, plataforma de gestão de despesas corporativas. Baixe o e-book gratuitamente.",
+    "published": "2026-12-30T14:40:59+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "Em 2026, a pergunta que dominou as áreas financeiras foi onde aplicar inteligência artificial. Em 2027, ela muda de natureza: quanto a tecnologia custa, quanto devolve e quem responde por ela. É o diagnóstico do e-book 10 tendências de gestão financeira para 2027, da ACG | PagCor",
+    "relevance": 5
+  },
+  {
     "source": "Bloomberg Línea",
     "title": "Déficit primário do setor público supera estimativas em novembro e reforça desafio de Lula",
     "link": "https://www.bloomberglinea.com.br/brasil/deficit-primario-do-setor-publico-supera-estimativas-em-novembro-e-reforca-desafio-de-lula/",
@@ -778,7 +802,13 @@
       "Mercado Financeiro"
     ],
     "summary": "No primeiro semestre de 2026, 1.099 empresas entraram em processos de recuperação judicial no Brasil, segundo o indicador da Serasa Experian. O número é menor que o do mesmo período de 2025, de 1.247, mas vem depois de um ano em que o total chegou a 2.466 empresas, o maior da sér",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "O Globo",
+        "link": "https://oglobo.globo.com/patrocinado/dino/noticia/2026/12/30/ferramenta-reune-dados-publicos-de-emissores-de-renda-fixa-1.ghtml"
+      }
+    ]
   },
   {
     "source": "Valor Econômico",
@@ -1981,6 +2011,18 @@
       "Economia"
     ],
     "summary": "A busca por mais produtividade e eficiência está levando padarias, cafés e restaurantes a incorporar uma nova categoria de funcionários ao salão: robôs. Equipados para transportar pratos, bebidas e bandejas, eles assumem parte das tarefas operacionais, permitindo que garçons e au",
+    "relevance": 5
+  },
+  {
+    "source": "Valor Econômico",
+    "title": "'Guerra de liminares' no STF: a análise de especialistas sobre regras propostas por Fachin",
+    "link": "https://valor.globo.com/politica/noticia/2026/12/30/guerra-de-liminares-no-stf-a-analise-de-especialistas-sobre-regras-propostas-por-fachin.ghtml",
+    "description": "A proposta do presidente do Supremo Tribunal Federal (STF), Edson Fachin, para conter a chamada “guerra de liminares” entre ministros é considerada positiva por especialistas, mas sua eficácia dependerá da disposição dos magistrados de respeitar as novas regras. A avaliação é que o fortalecimento das decisões colegiadas pode reduzir a insegurança jurídica provocada por determinações individuais conflitantes.  Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+    "published": "2026-12-30T09:00:00+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "A proposta do presidente do Supremo Tribunal Federal (STF), Edson Fachin, para conter a chamada “guerra de liminares” entre ministros é considerada positiva por especialistas, mas sua eficácia dependerá da disposição dos magistrados de respeitar as novas regras. A avaliação é que",
     "relevance": 5
   },
   {
@@ -3956,44 +3998,6 @@
       "Politica"
     ],
     "summary": "O presidente Luiz Inácio Lula da Silva (PT) convidou a atual ministra de Ciência e Tecnologia, Luciana Santos, para ocupar o Ministério do Empreendedorismo no seu quarto mandato, que se inicia em 5 de janeiro de 2027. Ela representa o PCdoB na base de apoio do governo no Congress",
-    "relevance": 5
-  },
-  {
-    "source": "InfoMoney",
-    "title": "Sabesp (SBSP3) conclui emissão de R$ 5 bilhões em debêntures",
-    "link": "https://www.infomoney.com.br/mercados/sabesp-sbsp3-conclui-emissao-de-r-5-bilhoes-em-debentures/",
-    "description": "Com a nova captação, companhia soma mais de R$ 47 bilhões levantados nos mercados nacional e internacional desde a privatização, em julho de 2024\nThe post Sabesp (SBSP3) conclui emissão de R$ 5 bilhões em debêntures appeared first on InfoMoney.",
-    "published": "2026-12-29T17:54:27+00:00",
-    "themes": [
-      "Mercado Financeiro"
-    ],
-    "summary": "Com a nova captação, companhia soma mais de R$ 47 bilhões levantados nos mercados nacional e internacional desde a privatização, em julho de 2024\nThe post Sabesp (SBSP3) conclui emissão de R$ 5 bilhões em debêntures appeared first on InfoMoney.",
-    "relevance": 5
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "Número de investidores ativos no Tesouro Direto supera 4 milhões pela 1ª vez",
-    "link": "https://valor.globo.com/financas/noticia/2026/12/29/nmero-de-investidores-ativos-no-tesouro-direto-supera-4-milhes-pela-1-vez.ghtml",
-    "description": "O Tesouro Direto teve emissão líquida de R$ 4,852 bilhões em novembro, resultado de emissões que totalizaram R$ 11,105 bilhões e de resgates e vencimentos que somaram R$ 6,253 bilhões. O balanço foi divulgado nesta terça-feira (29) pela secretaria do Tesouro Nacional do Ministério da Fazenda. O número de investidores ativos superou 4 milhões pela primeira vez na história.\n\nOs títulos mais demandados pelos investidores em novembro foram os indexados à taxa Selic, que somaram R$ 4,75 bilhões das vendas (42,8% do total). Os títulos indexados à inflação totalizaram R$ 2,947 bilhões (26,5%), enquanto os títulos prefixados totalizaram R$ 3,409 bilhões das emissões (30,7%).\n\nQuanto ao prazo, a maior parcela de vendas se concentrou nos títulos com vencimento entre um e cinco anos, que alcançaram 42,7% do total das emissões. As aplicações em títulos com vencimento entre cinco e dez anos representaram 41,4%, enquanto os títulos com vencimento acima de dez anos corresponderam a 15,9% do total.\n\nAinda de acordo com dados do Tesouro, o estoque do programa em novembro chegou a R$ 292,4 bilhões, um aumento de 2,5% em relação ao mês anterior (R$ 285,2 bilhões) e de 42,3% sobre o valor de novembro de 2025 (R$ 205,4 bilhões).\n\nOs títulos indexados à inflação são os mais representativos do estoque, somando R$ 134,578 bilhões, ou 46% do total. Na sequência, vêm os títulos indexados à taxa Selic, totalizando R$ 114,096 bilhões (39%), e os papéis prefixados, que somaram R$ 43,693 bilhões (14,9%).\n\nJá a base de investidores ativos, ou seja, aqueles que atualmente estão com saldo em aplicações no programa, atingiu a marca de 4.002.831 pessoas, um aumento de 14.971 investidores no mês. Em 12 meses, aumentou 21,1%. \n\nO Tesouro Direto é o programa do governo que permite a investidores pessoas físicas comprar títulos de dívida do governo federal.",
-    "published": "2026-12-29T17:52:44+00:00",
-    "themes": [
-      "Economia",
-      "Politica",
-      "Mercado Financeiro"
-    ],
-    "summary": "O Tesouro Direto teve emissão líquida de R$ 4,852 bilhões em novembro, resultado de emissões que totalizaram R$ 11,105 bilhões e de resgates e vencimentos que somaram R$ 6,253 bilhões. O balanço foi divulgado nesta terça-feira (29) pela secretaria do Tesouro Nacional do Ministéri",
-    "relevance": 5
-  },
-  {
-    "source": "InfoMoney",
-    "title": "EUA dizem na ONU que não permitirão que Cuba se transforme nos ‘Houthis do Caribe’",
-    "link": "https://www.infomoney.com.br/mundo/eua-dizem-na-onu-que-nao-permitirao-que-cuba-se-transforme-nos-houthis-do-caribe/",
-    "description": "O representante americano também rebateu as críticas ao embargo econômico imposto a Cuba\nThe post EUA dizem na ONU que não permitirão que Cuba se transforme nos &#8216;Houthis do Caribe&#8217; appeared first on InfoMoney.",
-    "published": "2026-12-29T17:51:43+00:00",
-    "themes": [
-      "Economia"
-    ],
-    "summary": "O representante americano também rebateu as críticas ao embargo econômico imposto a Cuba\nThe post EUA dizem na ONU que não permitirão que Cuba se transforme nos &#8216;Houthis do Caribe&#8217; appeared first on InfoMoney.",
     "relevance": 5
   }
 ]
