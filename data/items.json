@@ -1,5 +1,29 @@
 [
   {
+    "source": "Estadão",
+    "title": "Guilherme Campos deve ser o número 2 do Ministério da Agricultura",
+    "link": "https://www.estadao.com.br/economia/agronegocios/guilherme-campos-deve-ser-o-numero-2-do-ministerio-da-agricultura/",
+    "description": "",
+    "published": "2026-12-31T20:05:58+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "Guilherme Campos deve ser o número 2 do Ministério da Agricultura",
+    "relevance": 5
+  },
+  {
+    "source": "Poder360",
+    "title": "Promoter ligado a Vorcaro está em país sem tratado de extradição",
+    "link": "https://www.poder360.com.br/poder-internacional/promoter-ligado-a-vorcaro-esta-em-pais-sem-tratado-de-extradicao/",
+    "description": "Diogo Batista publicou vídeos em Bali, na Indonésia; ele foi citado em investigação da PF sobre festas com modelos",
+    "published": "2026-12-31T20:01:35+00:00",
+    "themes": [
+      "XP"
+    ],
+    "summary": "Diogo Batista publicou vídeos em Bali, na Indonésia; ele foi citado em investigação da PF sobre festas com modelos",
+    "relevance": 5
+  },
+  {
     "source": "G1 - Política",
     "title": "Por que alguns pacientes precisam de quimioterapia mesmo após retirar o tumor do intestino, como Gleisi Hoffmann",
     "link": "https://g1.globo.com/saude/noticia/2026/12/31/por-que-alguns-pacientes-precisam-de-quimioterapia-mesmo-apos-retirar-o-tumor-do-intestino-como-gleisi-hoffmann.ghtml",
@@ -114,7 +138,13 @@
       "Politica"
     ],
     "summary": "A deputada e futura ministra do governo Lula 4, Gleisi Hoffmann (PT) foi às redes nesta quinta-feira anunciar o fim de um tratamento para retirada de um tumor no intestino.\n(matéria em atualização",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "Valor Econômico",
+        "link": "https://valor.globo.com/politica/noticia/2026/12/31/gleisi-revela-retirada-de-tumor-no-intestino-e-diz-estar-de-volta-ativa.ghtml"
+      }
+    ]
   },
   {
     "source": "O Globo",
@@ -4035,32 +4065,6 @@
       "Mercado Financeiro"
     ],
     "summary": "As bolsas de Nova York operam mistas nesta quarta-feira (29), o último pregão do ano. O destaque do dia fica por conta da divulgação da ata da reunião de dezembro do Federal Reserve (Fed, banco central dos EUA), quando dirigentes optaram por subir os juros em 0,25 ponto percentua",
-    "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "CSN antecipa R$ 6,7 bilhões antes de concluir venda da operação de cimento à chinesa Huaxin",
-    "link": "https://oglobo.globo.com/economia/negocios/noticia/2026/12/30/csn-antecipa-r-67-bilhoes-antes-de-concluir-venda-da-operacao-de-cimento-a-chinesa-huaxin.ghtml",
-    "description": "A Companhia Siderúrgica Nacional (CSN) garantiu R$ 6,7 bilhões por meio de operações vinculadas à venda de seu negócio de cimento, aliviando a pressão financeira sobre o conglomerado, que enfrenta um elevado nível de endividamento.\nA CSN acertou a venda de ações de sua unidade de cimento a um fundo de private equity gerido pela Geribá Investimentos por R$ 5,53 bilhões, enquanto a chinesa Huaxin Building Materials concordou em antecipar R$ 1,13 bilhão do valor de aquisição do negócio, segundo comunicado divulgado nesta quarta-feira. A CSN deverá receber os R$ 2,38 bilhões restantes quando a venda for concluída.\nA operação com o fundo, estruturada com a anuência da Huaxin, permite que a CSN mantenha o controle de suas operações de cimento e prevê uma opção de recompra das ações para posterior transferência à companhia chinesa.\nA siderúrgica brasileira poderá receber outros R$ 200 milhões em janeiro. Os recursos da operação serão utilizados para quitar 80% de um empréstimo-ponte de US$ 1,2 bilhão contratado pela companhia em março junto a um grupo de bancos, o equivalente a US$ 960 milhões, acrescidos dos juros acumulados.\nA CSN tem sido pressionada pelo elevado custo de financiamento, em meio a um cenário de juros de dois dígitos no Brasil. A companhia vem buscando vender ativos para fortalecer seu balanço. Em novembro, anunciou a venda de suas operações de cimento à Huaxin, em um passo importante para reduzir seu endividamento. A empresa também assinou um acordo para vender sua siderúrgica alemã SWT por 550 milhões de euros.\nO CEO Fabio Schvartsman, que assumiu o comando da CSN em setembro, comprometeu-se, em sua primeira teleconferência de resultados, a fazer o que fosse necessário para reequilibrar a situação financeira da companhia. O executivo afirmou que, após concluir as vendas de ativos em andamento, passaria a negociar com os bancos a redução das taxas de juros e o alongamento dos prazos de vencimento das dívidas.",
-    "published": "2026-12-30T15:16:21+00:00",
-    "themes": [
-      "Economia",
-      "Mercado Financeiro",
-      "Asset"
-    ],
-    "summary": "A Companhia Siderúrgica Nacional (CSN) garantiu R$ 6,7 bilhões por meio de operações vinculadas à venda de seu negócio de cimento, aliviando a pressão financeira sobre o conglomerado, que enfrenta um elevado nível de endividamento.\nA CSN acertou a venda de ações de sua unidade de",
-    "relevance": 5
-  },
-  {
-    "source": "G1 - Política",
-    "title": "PT vai avaliar abertura de processo disciplinar contra deputado acusado de transfobia após defesa de J.K. Rowling",
-    "link": "https://g1.globo.com/pr/parana/noticia/2026/12/30/pt-parana-thiago-foltran-jk-rowling.ghtml",
-    "description": "Deputado estadual eleito Thiago Foltran (PT-PR)\nReprodução/Redes sociais\nO PT do Paraná vai avaliar a abertura de um processo disciplinar contra o deputado estadual eleito Thiago Foltran (PT-PR) após declarações em defesa da escritora britânica J.K. Rowling, autora da série de livros \"Harry Potter\", e críticas a quem a acusa de transfobia.\nAo g1, nesta quarta-feira (30), o presidente estadual do PT, deputado Arilson Chiorato, confirmou que recebeu um pedido de parlamentares da própria legenda para que o caso seja analisado pela Comissão de Ética do partido.\n\"Recebemos um pedido de comissão de ética por parte de alguns parlamentares. Agora, assim que voltar do recesso (20 de janeiro), vou reunir a Executiva pra tratar do assunto\", afirmou Chiorato.\nAgora no g1\nNas redes sociais, Foltran respondeu a uma publicação que classificava Rowling como transfóbica. A escritora é alvo de críticas há anos por seus posicionamentos sobre pessoas trans.\n\"Esse pessoal é a burrice ideológica que quer afundar toda a esquerda junto. Não tem propostas, apenas crenças\", escreveu o deputado eleito.\nFoltran afirmou ainda que a escritora \"defende os direitos das mulheres e segue sendo atacada por defender esses direitos\".\nEm outra publicação, em 25 de dezembro, escreveu:\n\"Defender a biologia e a ciência não é ser fóbico. Não podemos aceitar negacionistas.\"\nNesta quarta-feira (30), o deputado publicou um vídeo nas redes sociais após a repercussão das declarações.\n\"Eu vi a JK Rowling defendendo os seus pontos e sendo cancelada. Ela não tem que ser cancelada, ela tem que ser contra-argumentada\", afirmou.\nReação dentro do PT\nA vereadora de Curitiba Giorgia Prates (PT) questionou o uso de argumentos científicos no debate sobre identidade de gênero e cobrou providências da direção estadual da legenda. Para ela, notas de repúdio e pedidos de desculpas já não seriam suficientes diante da repetição das manifestações.\nJá a vereadora de Porto Alegre e deputada estadual eleita pelo Rio Grande do Sul Natasha Ferreira (PT) anunciou nas redes sociais que pediu a abertura de um processo disciplinar diretamente ao presidente nacional da sigla, Edinho Silva.\n\"A transfobia não pode ser tolerada em nenhum espaço\", escreveu.\nEm novembro, Foltran já havia sido advertido pelo partido após atribuir à deputada federal Erika Hilton e às pautas do movimento trans o avanço eleitoral da extrema direita.\nNa ocasião, afirmou que Lucas Pavanato (PL) e Eduarda Campopiano (PL) \"jamais seriam eleitos se não existisse Erika Hilton, se não existissem as pautas do transativismo, as pautas identitárias\". \nEm nota de repúdio, o PT do Paraná exigiu uma retratação pública e informou que o deputado eleito seria acompanhado pela direção da legenda.\n\"Thiago Foltran encontra-se sob rigorosa avaliação de conduta nas instâncias internas do PT, conforme previsto em nosso Estatuto\", afirmou o partido.\nEm 28 de novembro, Foltran publicou um vídeo em que afirmou que pretendia criticar a postura de parlamentares na votação de medidas de ajuste fiscal do governo Lula, mas reconheceu ter errado ao generalizar as críticas aos movimentos identitários.\n\"Quero pedir desculpas à deputada Erika Hilton, à comunidade LGBTQIA+ e a todos aqueles que magoei com minhas palavras\", disse. \nO que acontece agora?\nAo g1, Chiorato explicou que a Executiva estadual do PT decidirá por maioria simples se encaminha o caso à Comissão de Ética e Disciplina. Serão necessários 11 votos favoráveis se todos os 21 integrantes votarem, sem abstenções.\nSegundo o estatuto do partido, qualquer filiado pode apresentar uma representação contra outro integrante da legenda, independentemente do cargo que ocupe.\nO procedimento prevê as seguintes etapas:\nAnálise do pedido: a Executiva tem até 30 dias para avaliar se encaminha a representação à Comissão de Ética ou propõe o arquivamento ao Diretório.\nInvestigação: caso o processo seja aberto, Foltran terá dez dias para apresentar sua defesa. A comissão poderá ouvir testemunhas e solicitar documentos.\nJulgamento: a comissão apresentará um parecer com eventuais recomendações de punição. Caberá ao Diretório Estadual decidir se acata ou não as sugestões.\nAs possíveis penalidades incluem advertência, censura pública, suspensão das atividades partidárias e expulsão da legenda. Em caso de punição, cabe recurso à instância superior do partido em até dez dias.",
-    "published": "2026-12-30T15:15:10+00:00",
-    "themes": [
-      "Economia"
-    ],
-    "summary": "Deputado estadual eleito Thiago Foltran (PT-PR)\nReprodução/Redes sociais\nO PT do Paraná vai avaliar a abertura de um processo disciplinar contra o deputado estadual eleito Thiago Foltran (PT-PR) após declarações em defesa da escritora britânica J.K. Rowling, autora da série de li",
     "relevance": 5
   }
 ]
