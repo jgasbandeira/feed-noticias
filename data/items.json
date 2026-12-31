@@ -1,5 +1,31 @@
 [
   {
+    "source": "Poder360",
+    "title": "Marinho chama de “bobagem” atribuir demissões ao fim da 6 X 1",
+    "link": "https://www.poder360.com.br/poder-economia/marinho-chama-de-bobagem-atribuir-demissoes-ao-fim-da-6-x-1/",
+    "description": "Ministro atribui saldo negativo de 12.751 empregos formais em novembro à desaceleração da economia e aos juros elevados",
+    "published": "2026-12-31T00:58:32+00:00",
+    "themes": [
+      "Economia",
+      "Politica"
+    ],
+    "summary": "Ministro atribui saldo negativo de 12.751 empregos formais em novembro à desaceleração da economia e aos juros elevados",
+    "relevance": 5
+  },
+  {
+    "source": "O Globo",
+    "title": "Governo define regras de socorro às aéreas e vai liberar até R$ 972 milhões por empresa",
+    "link": "https://oglobo.globo.com/economia/noticia/2026/12/30/governo-define-regras-de-socorro-as-aereas-e-vai-liberar-ate-r-972-milhoes-por-empresa.ghtml",
+    "description": "O governo definiu as regras para as companhias aéreas acessarem o socorro de até R$ 3 bilhões previsto para 2027. Empresas ou grupos com mais de 5% do mercado doméstico poderão tomar até R$ 972 milhões cada. A resolução foi aprovada nesta quarta-feira pelo Conselho Monetário Nacional (CMN), em reunião extraordinária.\nPelo critério de participação, o limite maior se aplica a Latam, Gol e Azul, que concentram praticamente todos os voos domésticos do país, segundo dados da Agência Nacional de Aviação Civil (Anac). As demais companhias dividirão até R$ 84 milhões, com limites calculados a partir do faturamento de 2026 ou da previsão de caixa de cada uma. \nO dinheiro servirá para capital de giro, ou seja, para bancar despesas do dia a dia. O governo justifica a ajuda pela alta de custos do setor, sobretudo do combustível de aviação, que subiu ao longo de 2026 com o conflito no Oriente Médio.\nOs empréstimos terão juros equivalentes à taxa média do CDI e precisarão ser pagos integralmente até 17 de dezembro de 2027. A operação ficará a cargo do Banco do Brasil, mas o risco será da União. Na prática, um eventual calote recairá sobre o governo federal.\nQuem recorreu ao crédito emergencial de 2026 terá de quitar essa dívida antes de contratar a nova linha. Empresas em processo de certificação na Anac poderão fazer o pedido, mas só receberão os recursos depois de certificadas.\nO que não for solicitado até 29 de março poderá ser redistribuído entre as outras companhias, por decisão do CMN, a partir de proposta do Ministério de Portos e Aeroportos.\nA linha foi criada por medida provisória publicada em 4 de dezembro. As regras passam a valer com a publicação da resolução. congressonacional",
+    "published": "2026-12-31T00:51:51+00:00",
+    "themes": [
+      "Economia",
+      "Politica"
+    ],
+    "summary": "O governo definiu as regras para as companhias aéreas acessarem o socorro de até R$ 3 bilhões previsto para 2027. Empresas ou grupos com mais de 5% do mercado doméstico poderão tomar até R$ 972 milhões cada. A resolução foi aprovada nesta quarta-feira pelo Conselho Monetário Naci",
+    "relevance": 5
+  },
+  {
     "source": "G1 - Economia",
     "title": "Grupo Pão de Açúcar fecha acordo com a União e reduz dívida de R$ 10,3 bilhões para R$ 2,47 bilhões",
     "link": "https://g1.globo.com/economia/noticia/2026/12/30/gpa-acordo-uniao.ghtml",
@@ -214,7 +240,13 @@
       "Economia"
     ],
     "summary": "O presidente do CNJ (Conselho Nacional de Justiça), Edson Fachin, aceitou pedido da União para suspender o pagamento de R$ 1,2 bilhão em precatórios da Funai (Fundação Nacional dos Povos Indígenas) com base em mecanismo criado pela emenda constitucional de ajuste fiscal aprovada ",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "O Globo",
+        "link": "https://oglobo.globo.com/economia/noticia/2026/12/30/fachin-suspende-pagamento-de-r-12-bilhao-em-precatorios-a-pedido-do-governo.ghtml"
+      }
+    ]
   },
   {
     "source": "O Globo",
@@ -2856,6 +2888,10 @@
       {
         "source": "Money Times",
         "link": "https://www.moneytimes.com.br/divida-bruta-brasileira-sobe-a-836-do-pib-em-novembro-maior-nivel-desde-marco-de-2021-jcav/"
+      },
+      {
+        "source": "Poder360",
+        "link": "https://www.poder360.com.br/poder-economia/divida-bruta-do-brasil-atinge-836-do-pib-maior-nivel-desde-2021/"
       }
     ]
   },
@@ -4091,31 +4127,6 @@
       "Mercado Financeiro"
     ],
     "summary": "As bolsas de Nova York encerraram o pregão de ontem em queda, pressionadas pela alta dos rendimentos dos títulos do Tesouro americano e pelas preocupações com o setor de tecnologia. O dólar avançou no exterior, enquanto o petróleo caiu, apesar dos novos ataques a petroleiros no O",
-    "relevance": 5
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "Bioparque planeja aumentar área em 46% e abrigar mais animais",
-    "link": "https://valor.globo.com/empresas/noticia/2026/12/30/bioparque-planeja-aumentar-area-em-46-e-abrigar-mais-animais.ghtml",
-    "description": "Bruno Marques: parque será organizado por biomas e visitantes serão informados sobre pressões vividas pela fauna\nLeo Pinheiro/Valor\nO Bioparque, antigo zoológico do Rio, localizado na Quinta da Boa Vista, zona norte da cidade, inicia 2027 em nova fase de investimentos e de expansão. Estão previstos recursos entre R$ 2 milhões e R$ 4 milhões até meados do próximo ano e “dezenas de milhões” de reais no longo prazo, disse ao Valor  Bruno Marques, controlador da Bioparque Gestão S.A. A empresa é a nova concessionária do empreendimento, desde agosto de 2026. A meta é elevar a área que pode ser visitada dos atuais 65 mil metros quadrados para 95 mil m2, um aumento de 46%.\nA origem dos investimentos é uma combinação de recursos próprios, alavancagem e captação no mercado com investidores, disse Marques. A ideia por trás dos planos de expansão envolve não somente aumentar a área aos visitantes, mas também requalificar espaços, para elevar o bem-estar dos animais, segundo o executivo.\nAtualmente, o parque conta com 800 animais de 200 espécies. A meta é aumentar até mil animais no ano que vem. O local pode abrigar até o dobro do volume atual de animais. Porém, não é quantidade que a nova gestão procura, mas trazer atrações que ajudem a elevar a consciência ambiental, em prol de preservação de espécies, observou Marques.\nEstá em estudo trazer animais que ainda não vivem no parque como girafas, elefantes e rinocerontes. Em dezembro chegaram duas zebras. “Não havia zebras desde 2015”, afirmou.\nA nova concessionária planeja, ainda, aumentar os pontos de venda dentro para fortalecer o faturamento. Atualmente são 20, entre lojas, estandes de alimentos e bebidas e de venda de fotos. “Cerca de 60% de receita é originada de ingressos, mas 40% é de outros negócios”, disse Marques.\nO parque recebeu 520 mil visitantes no ano passado, com faturamento de R$ 35 milhões só com ingressos. Neste ano, segundo Marques, o número de visitantes deve terminar “um pouco acima” do de 2025. Caso confirmada a previsão, será a primeira vez em cinco anos em que o empreendimento não terminará com queda na visitação.\nA Bioparque Gestão S.A. já contratou uma empresa para elaborar o projeto de expansão, que deve ficar pronto em 2027. A proposta será entregue à prefeitura, cuja análise deve levar alguns meses. Assim, obras de maior porte podem iniciar ao término de 2027, com duração de dois a três anos.\nAs obras permitirão que o parque abarque um modelo organizado por setores temáticos, reunindo espécies do mesmo bioma. Aos visitantes será explicada, de forma detalhada, a situação de cada espécie na natureza. Assim, notou Marques, além da diversão que o parque proporciona, o público também tomaria conhecimento de pressões enfrentadas pela fauna.\nA intenção, segundo o executivo, é que a nova estrutura forneça mais informação à sociedade sobre proteção à fauna. E, com mais informação, ponderou, a sociedade pode ajudar a influenciar governos na formulação de mais políticas públicas em prol da conservação ambiental.\nOutro ponto contemplado na expansão é o “biobanco”, base de dados com tecidos coletados de animais atendidos pelo centro veterinário. O projeto prevê ampliar o atendimento a pesquisadores, com auxílio desse biobanco, a outros parques da Região Sudeste e ao centro de criação do Instituto Estadual do Ambiente (Inea).\nA reforma também deve incluir medidas de resiliência climática, em proteção aos visitantes e aos animais, como cobertura vegetal nos recintos, proteção contra o calor para passantes, reúso de água e uso de energia renovável.\nInvestimentos já alocados permitirão inaugurar um “parque molhado” em janeiro. O local - espaço com brinquedos e fontes que esguicham água sobre piso drenante e antiderrapante - terá dois mil metros quadrados.\nO parque era uma concessão pública da Fundação RioZoo até 2016. Naquele ano, a Prefeitura do Rio abriu licitação para concessão privada. A disputa foi vencida pelo Grupo Cataratas, empresa de gestão e operação de parques, que ficou com o contrato de exploração por 35 anos, até 2051. Após acordo entre o grupo e a Bioparque Gestão S.A, que envolveu assumir dívidas, troca de recursos e compromisso de novos investimentos, a empresa de Marques seguirá o tempo de contrato restante. A mudança foi acompanhada pela Companhia Carioca de Parcerias e Investimentos (CCPar), empresa municipal responsável por concessões e parcerias público-privadas.\nProcurado, o Grupo Cataratas disse, em nota, ter realizado “operação estratégica e planejada de reorganização de seu portfólio de negócios”. “A transação representou oportunidade de mercado e esteve alinhada à estratégia da companhia de gestão de seus ativos e direcionamento de investimentos”, informou. Também procurada, a CCPar disse, em nota, que a alteração da concessionária “preserva diretrizes contratuais da concessão e dá sequência ao plano de desenvolvimento do BioParque.”\nEstudo do Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio), autarquia do Ministério do Meio Ambiente (MME), mapeou faturamento de R$ 40,7 bilhões no setor de parques nacionais no país em 2025.\nA história dos zoológicos brasileiros começou em 1888, com criação do Jardim Zoológico de Vila Isabel, na zona norte do Rio, que funcionou até 1939. Posteriormente, em 1945, foi inaugurado um novo jardim zoológico, atual Bioparque. Entre 1985 e 2016, a administração foi da Fundação RioZoo.",
-    "published": "2026-12-30T08:00:00+00:00",
-    "themes": [
-      "Politica",
-      "Mercado Financeiro"
-    ],
-    "summary": "Bruno Marques: parque será organizado por biomas e visitantes serão informados sobre pressões vividas pela fauna\nLeo Pinheiro/Valor\nO Bioparque, antigo zoológico do Rio, localizado na Quinta da Boa Vista, zona norte da cidade, inicia 2027 em nova fase de investimentos e de expans",
-    "relevance": 5
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "O que fazer num mundo de juros estruturalmente mais altos?",
-    "link": "https://valor.globo.com/brasil/coluna/o-que-fazer-num-mundo-de-juros-estruturalmente-mais-altos.ghtml",
-    "description": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-    "published": "2026-12-30T08:00:00+00:00",
-    "themes": [
-      "Economia"
-    ],
-    "summary": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
     "relevance": 5
   }
 ]
