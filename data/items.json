@@ -1,5 +1,41 @@
 [
   {
+    "source": "Bloomberg Línea",
+    "title": "De BB a WEG: Jefferies recomenda 20 ações para investir na América Latina em 2027",
+    "link": "https://www.bloomberglinea.com.br/mercados/de-bb-a-weg-jefferies-recomenda-20-acoes-para-investir-na-america-latina-em-2027/",
+    "description": "As recomendações do banco incluem empresas financeiras, de mineração, industriais e de bens de consumo, com preços-alvo e perspectivas de lucro para o próximo ano",
+    "published": "2026-12-31T01:36:12+00:00",
+    "themes": [
+      "Mercado Financeiro"
+    ],
+    "summary": "As recomendações do banco incluem empresas financeiras, de mineração, industriais e de bens de consumo, com preços-alvo e perspectivas de lucro para o próximo ano",
+    "relevance": 5
+  },
+  {
+    "source": "O Globo",
+    "title": "Marina rebate Lula e diz que não está 'cansada' de lutar pela causa ambiental",
+    "link": "https://oglobo.globo.com/politica/noticia/2026/12/30/marina-rebate-lula-e-diz-que-nao-esta-cansada-de-lutar-pela-causa-ambiental.ghtml",
+    "description": "A ex-ministra do Meio Ambiente Marina Silva afirmou que não concorda com o presidente Luiz Inácio Lula da Silva de que está \"cansada\" para a função que ocupou nos governos do petista.  \n\"Não posso concordar com a explicação do presidente Lula de que estou cansada. Concordar com a ideia de que estou cansada de me dedicar a causa pela qual lutei e luto da minha vida inteira equivaleria a concordar com a ideia de que cansei de viver\", disse em publicação nas redes sociais logo após a confirmação de que ficará fora do primeiro escalão do quarto mandato de Lula.\nEm live nesta quarta-feira, Lula anunciou Jorge Viana como ministro do Meio Ambiente e disse que a ambientalista \"deve estar cansada de ser ministra\".\n— Toda vez que eu fui presidente eu convidei a Marina. Acho que ela está cansada de ser ministra também porque apanha muito — afirmou o presidente.\nEssa é a primeira vez que Lula assume o governo sem ter Marina Silva entre seus ministros. O petista elogiou a trajetória da ambientalista e disse que quer discutir uma função para a Marina Silva, seja autoridade climática ou uma posição em organismos internacionais:\n— Acho que a Marina é uma das pessoas mais respeitadas no mundo na questão ambiental — disse — Depois da minha posse, eu quero discutir essa questão da autoridade climática, que é uma sugestão da companheira Marina. Eu vou chamá-la para discutir, ver o que é possível a gente fazer. E também estou querendo ter uma inserção a nível internacional nessa questão ambiental, porque é importante dizer aqui que toda vez que eu fui presidente eu convidava a Marina para ser ministra. \nA escolha de Viana é vista como uma solução intermediária entre as alternativas que Lula vinha considerando para o Meio Ambiente: manter o atual ministro, João Paulo Capobianco, ou deslocar a ministra de Ciência e Tecnologia, Luciana Santos, para o posto. O ex-governador do Acre começou sua militância política no estado ao lado de Marina e do líder seringueiro Chico Mendes, no PT. Quando a ambientalista deixou o partido, em 2009, Viana não a acompanhou. Os dois, porém, mantiveram a amizade e a proximidade política.\nNa sua manifestação pública após a fala de Lula na live, Marina Silva afirmou também que Jorge Viana encontrará no Ministério do Meio Ambiente políticas socioambientais que foram retomadas, ampliadas e instituídas durante a atual gestão, em um processo que classificou como um esforço de reconstrução. Segundo a ex-ministra, as iniciativas receberam reconhecimento da sociedade, da academia e de atores internacionais.\nA ex-ministra afirmou esperar que o novo titular dê continuidade ao trabalho e avance em relação ao que foi realizado até agora. Ao apontar o principal desafio da próxima gestão, fez uma cobrança ao próprio governo: \"O desafio maior para a política ambiental do quarto mandato do presidente Lula é o governo ganhar de si mesmo e não perder de si mesmo.\"\n\"Será preciso seguir vigilante para que, nas decisões sobre os rumos do desenvolvimento do Brasil, sejam preservadas as conquistas que nos permitiram, nesses últimos quatro anos, reduzir significativamente as desigualdades sociais, ao mesmo tempo em que foram implementadas políticas públicas ambientais confiáveis, que contribuíram decisivamente para a abertura de centenas de novos mercados para os produtos brasileiros\", afirmou.\nMarina desejou sucesso a Viana e defendeu que sua gestão considere as contribuições de diferentes setores da sociedade, diante de um cenário interno e geopolítico que classificou como desafiador. Marina ressaltou ainda a relação com Lula e agradeceu o apoio recebido nas três ocasiões em que integrou seus governos à frente da pasta ambiental.\n\"O presidente Lula, durante as três vezes que integrou sua equipe como titular da pasta, sempre deu apoio decisivo às políticas ambientais. Sou imensamente grata e sei o quanto, juntos, pudemos realizar em favor da sociedade brasileira\", disse.",
+    "published": "2026-12-31T01:36:03+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "A ex-ministra do Meio Ambiente Marina Silva afirmou que não concorda com o presidente Luiz Inácio Lula da Silva de que está \"cansada\" para a função que ocupou nos governos do petista.  \n\"Não posso concordar com a explicação do presidente Lula de que estou cansada. Concordar com a",
+    "relevance": 5
+  },
+  {
+    "source": "Estadão",
+    "title": "Missão na Agricultura é construir pontes e ser voz que defende produtor, diz novo ministro da pasta",
+    "link": "https://www.estadao.com.br/economia/agronegocios/missao-na-agricultura-e-construir-pontes-e-ser-voz-que-defende-produtor-diz-novo-ministro-da-pasta/",
+    "description": "",
+    "published": "2026-12-31T01:32:26+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "Missão na Agricultura é construir pontes e ser voz que defende produtor, diz novo ministro da pasta",
+    "relevance": 5
+  },
+  {
     "source": "O Globo",
     "title": "Governo adia para abril checagem de desmatamento no crédito rural de grandes propriedades",
     "link": "https://oglobo.globo.com/economia/noticia/2026/12/30/governo-adia-para-abril-checagem-de-desmatamento-no-credito-rural-de-grandes-propriedades.ghtml",
@@ -257,6 +293,10 @@
       {
         "source": "O Globo",
         "link": "https://oglobo.globo.com/economia/noticia/2026/12/30/fachin-suspende-pagamento-de-r-12-bilhao-em-precatorios-a-pedido-do-governo.ghtml"
+      },
+      {
+        "source": "Valor Econômico",
+        "link": "https://valor.globo.com/politica/noticia/2026/12/30/fachin-suspende-r-12-bi-em-precatrios-com-base-em-previso-do-pacote-do-ajuste-fiscal.ghtml"
       }
     ]
   },
@@ -3171,6 +3211,10 @@
       {
         "source": "Folha",
         "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/estatais-federais-tem-rombo-recorde-de-r-118-bi-no-ano-ate-novembro-aponta-bc.shtml"
+      },
+      {
+        "source": "Poder360",
+        "link": "https://www.poder360.com.br/poder-economia/estatais-acumulam-rombo-de-r-142-bilhoes-ate-novembro/"
       }
     ]
   },
@@ -4090,42 +4134,6 @@
       "Mercado Financeiro"
     ],
     "summary": "Com a Bolsa descontada e o CDI pagando juro real perto de 8%, especialistas sugerem de 10% a 35% em ações e cobram seletividade de cada aposta\nThe post Como montar uma carteira arrojada em 2027: até 35% em ações e um pé no exterior appeared first on InfoMoney.",
-    "relevance": 5
-  },
-  {
-    "source": "InfoMoney",
-    "title": "Crédito para empresas deve crescer menos que o previsto em 2027 e seguir caro",
-    "link": "https://www.infomoney.com.br/business/credito-para-empresas-deve-crescer-menos-em-2027-e-permanecer-caro/",
-    "description": "Banco Central ainda vê alta no volume de empréstimos, mas cortou a projeção de 7,7% para 5,7%\nThe post Crédito para empresas deve crescer menos que o previsto em 2027 e seguir caro appeared first on InfoMoney.",
-    "published": "2026-12-30T08:00:00+00:00",
-    "themes": [
-      "Economia"
-    ],
-    "summary": "Banco Central ainda vê alta no volume de empréstimos, mas cortou a projeção de 7,7% para 5,7%\nThe post Crédito para empresas deve crescer menos que o previsto em 2027 e seguir caro appeared first on InfoMoney.",
-    "relevance": 5
-  },
-  {
-    "source": "InfoMoney",
-    "title": "Arcabouço fiscal chega a 2027 sem conter dívida e com Orçamento pressionado",
-    "link": "https://www.infomoney.com.br/economia/arcabouco-fiscal-divida-publica-orcamento-2027/",
-    "description": "Juros altos elevam a dívida, enquanto gastos obrigatórios e exceções aprovadas no Congresso esvaziam a regra fiscal, dizem especialistas\nThe post Arcabouço fiscal chega a 2027 sem conter dívida e com Orçamento pressionado appeared first on InfoMoney.",
-    "published": "2026-12-30T08:00:00+00:00",
-    "themes": [
-      "Economia"
-    ],
-    "summary": "Juros altos elevam a dívida, enquanto gastos obrigatórios e exceções aprovadas no Congresso esvaziam a regra fiscal, dizem especialistas\nThe post Arcabouço fiscal chega a 2027 sem conter dívida e com Orçamento pressionado appeared first on InfoMoney.",
-    "relevance": 5
-  },
-  {
-    "source": "G1 - Economia",
-    "title": "LISTA: veja 10 carros de até R$ 150 mil com os maiores porta-malas",
-    "link": "https://g1.globo.com/carros/noticia/2026/12/30/lista-veja-10-carros-de-ate-r-150-mil-com-os-maiores-porta-malas.ghtml",
-    "description": "Carros de até R$ 150 mil e que têm o maior porta-malas\nArte/g1\nCom a chegada das férias, o espaço no porta-malas vira até motivo de briga: quem vai poder levar mais bagagem na viagem? Em alguns carros, cabe pouco mais que uma mochila. Em outros, dá até para deitar e dormir.\nO g1 reuniu os 10 carros de até R$ 150 mil com os maiores porta-malas. O ranking considera veículos de passeio elétricos, híbridos e movidos apenas a combustão. As picapes ficaram de fora porque a caçamba nem sempre protege a bagagem da chuva, mesmo com capota marítima.\n✅ Clique aqui para seguir o canal do g1 Carros no WhatsApp\n10. Nissan Versa\nNissan Versa 2027\nDivulgação/Nissan\nNa 10ª posição está o Nissan Versa. Um dos poucos sedãs da lista, ele divide o enxuto catálogo da marca japonesa no Brasil com o Kait e o Kicks.\nMotor: 1.6 flex aspirado;\nCâmbio: automático de seis marchas;\nPorta-malas: 482 litros;\nPreço: a partir de R$ 119.990.\nAgora no g1\n9. Citroën Basalt\nCitroën Basalt\nDivulgação/Stellantis\nO Basalt, SUV de entrada da Citroën, é um dos dois modelos da marca presentes no ranking. Ambos reforçam a reputação dos carros vendidos atualmente pela fabricante: oferecer bom espaço para os passageiros e suas bagagens.\nMotor: 1.0 flex aspirado ou turbo;\nCâmbio: manual ou automático de sete marchas;\nPorta-malas: 490 litros;\nPreço: a partir de R$ 104.990.\n8. Citroën Aircross\nCitroën Aircross\nDivulgação/Citroën\nO segundo modelo da Citroën no ranking é o Aircross, que supera o Basalt por apenas três litros na capacidade do porta-malas. Mas há uma ressalva: na versão de sete lugares, esse espaço só está disponível com a terceira fileira de bancos rebatida.\nMotor: 1.0 flex turbo;\nCâmbio: automático de sete marchas;\nPorta-malas: 493 litros;\nPreço: a partir de R$ 131.990.\n7. Fiat Fastback\nFiat Fastback\nDivulgação/Fiat\nO Fastback tem um porta-malas menor que o do Cronos, que ocupa uma posição mais alta no ranking. Os dois modelos da Fiat compartilham a mesma base, mas o Fastback tem um visual mais agressivo. Assim como o Basalt, ele é um SUV com traseira alongada.\nMotor: 1.0 turbo flex (pode ser híbrido leve) ou 1.3 turbo flex;\nCâmbio: automático de seis ou sete marchas;\nPorta-malas: 516 litros;\nPreço: a partir de R$ 119.990.\n6. Honda City Sedã\nHonda City 2027\nDivulgação/Honda\nEntre os carros da Honda de até R$ 150 mil, o City sedã é o que se destaca pela capacidade do porta-malas. O modelo oferece praticamente as mesmas características da versão hatch, mas com muito mais espaço para bagagens.\nMotor: 1.5 flex aspirado;\nCâmbio: automático de sete marchas;\nPorta-malas: 519 litros;\nPreço: a partir de R$ 117.700.\n5. Volkswagen Virtus\nVolkswagen Virtus\nDivulgação/Volkswagen\nQuinto colocado no ranking, o sedã da Volkswagen acomoda bem mais bagagem que o Nivus, que já oferece um porta-malas espaçoso. A vantagem está na traseira mais longa, que faz diferença para quem viaja com todos os assentos ocupados.\nMotor: 1.0 turbo flex;\nCâmbio: manual de cinco marchas ou automático de seis marchas;\nPorta-malas: 521 litros;\nPreço: a partir de R$ 116.690.\n4.Caoa Changan CS55\nCaoa Changan CS55\nDivulgação/Caoa Changan\nO Caoa Changan CS55 é o primeiro modelo chinês a aparecer no ranking e fica a uma posição do pódio. É também um dos carros mais completos e mais caros da lista, com preço próximo ao teto de R$ 150 mil.\nMotor: 1.5 turbo flex;\nCâmbio: automatizado de sete marchas;\nPorta-malas: 525 litros;\nPreço: a partir de R$ 141.990.\n3. Fiat Cronos\nFiat Cronos\nDivulgação/Fiat\nO Fiat Cronos é o único sedã do pódio. Entre os três carros com os maiores porta-malas do ranking, é o mais simples, o mais barato e o que tem o motor menos potente.\nMotor: 1.0 ou 1.3 turbo flex;\nCâmbio: manual ou automático de sete marchas;\nPorta-malas: 525 litros;\nPreço: a partir de R$ 109.990.\n2. Caoa Chery Tiggo 7 Sport\nCaoa Chery Tiggo 7 Sport\nDivulgação/Caoa Chery\nO Caoa Chery Tiggo 7 Sport ocupa o segundo lugar do ranking, com um porta-malas de 565 litros. Apesar da diferença na capacidade do bagageiro, o modelo tem semelhanças com o Changan CS55: os dois SUVs têm preços próximos, dimensões parecidas e acabamento interno mais discreto.\nMotor: 1.5 turbo flex;\nCâmbio: automático de nove marchas;\nPorta-malas: 565 litros;\nPreço: a partir de R$ 141.990.\n1. Chevrolet Spin\nChevrolet Spin\nDivulgação/GM\nO Chevrolet Spin tem o maior porta-malas entre os carros de até R$ 150 mil, com capacidade de 756 litros na configuração de cinco lugares. Quando os sete assentos estão em uso, porém, o espaço para bagagem cai para 162 litros, abaixo dos 200 litros do Fiat Mobi.\nMotor: 1.5 turbo flex;\nCâmbio: automático de nove marchas;\nPorta-malas: 756 litros (5 lugares) ou 162 litros (7 lugares);\nPreço: a partir de R$ 119.990.",
-    "published": "2026-12-30T08:00:00+00:00",
-    "themes": [
-      "Economia"
-    ],
-    "summary": "Carros de até R$ 150 mil e que têm o maior porta-malas\nArte/g1\nCom a chegada das férias, o espaço no porta-malas vira até motivo de briga: quem vai poder levar mais bagagem na viagem? Em alguns carros, cabe pouco mais que uma mochila. Em outros, dá até para deitar e dormir.\nO g1 ",
     "relevance": 5
   }
 ]
