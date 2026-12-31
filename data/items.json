@@ -1,5 +1,54 @@
 [
   {
+    "source": "Valor Econômico",
+    "title": "Dependência de máquinas e suporte estrangeiros expõe vulnerabilidade de chips chineses a novas regras dos EUA",
+    "link": "https://valor.globo.com/empresas/noticia/2026/12/31/dependncia-de-mquinas-e-suporte-estrangeiros-expe-vulnerabilidade-de-chips-chineses-a-novas-regras-dos-eua.ghtml",
+    "description": "Fabricantes chineses de chips dependem fortemente de maquinário e conhecimento técnico estrangeiros, mostram registros corporativos, expondo uma vulnerabilidade na campanha de autossuficiência em semicondutores de Pequim no momento em que novas e amplas restrições de exportação dos Estados Unidos se aproximam.\nUma revisão feita pela agência Reuters em mais de 50 documentos chineses antes não divulgados detalha essa dependência, incluindo encomendas recentes de equipamentos japoneses, a disparada no custo de reposição de máquinas holandesas importadas e esforços de empresas chinesas de manutenção para reaproveitar peças sobressalentes escassas de equipamentos usados.\nAs conclusões revelam as dificuldades da China não apenas para substituir máquinas estrangeiras por alternativas domésticas, mas também para manter em operação equipamentos avaliados em bilhões de dólares já instalados em suas fábricas.\nA Lei de Modernização de Controles de Exportação dos EUA, que deve virar lei em 1º de janeiro, inclui dispositivos conhecidos como MATCH Act, voltados tanto para embarques de equipamentos avançados de fabricação de chips à China quanto para a revenda e a manutenção de máquinas já instaladas no país.\nA legislação dá a Washington 150 dias, sujeitos a possível prorrogação, para emitir restrições de equipamentos e avaliar se aliados dos EUA adotaram controles comparáveis.\nRestrições ao suporte técnico podem reduzir o número de chips aproveitáveis produzidos por fábricas chinesas, interromper operações e adiar planos de expansão, freando Pequim na corrida de IA contra os EUA, disseram fontes do setor e analistas. “É uma situação em que todos perdem”, afirmou Brady Wang, diretor associado da Counterpoint Research, acrescentando que a China seria mais atingida do que fabricantes ocidentais e japoneses de equipamentos pelas novas restrições americanas, o que poderia, no fim das contas, desacelerar seu avanço em IA.\nO Ministério do Comércio da China não respondeu a pedido de comentário. Na semana passada, a pasta disse se opor firmemente à nova legislação dos EUA, alertando que sua implementação desorganizaria gravemente as cadeias globais de suprimentos industriais e obrigaria Pequim a adotar contramedidas.\n\nDependência de equipamentos estrangeiros\nUm estudo de setembro do Center for Technology & Statecraft, sediado em Washington, estimou que fábricas de chips controladas por chineses importaram cerca de 343 máquinas de litografia por imersão da ASML entre 2012 e o início de 2026. Máquinas de litografia imprimem padrões complexos de circuitos em pastilhas de silício e estão entre os equipamentos mais críticos de uma fábrica de chips.\nA série 1980 da empresa holandesa, que responde pela maior parte da frota chinesa de litografia por imersão, pode apoiar a produção dos chips de IA Ascend da Huawei, processadores de smartphones e chips avançados de memória, segundo a consultoria SemiAnalysis.\nAs novas restrições dos EUA miram explicitamente equipamentos de litografia por imersão, mas alguns aliados de Washington já haviam endurecido regras de exportação. Desde setembro de 2024, a Holanda exige licenças de exportação para as máquinas das séries 1970 e 1980 da ASML e autorização para certas peças sobressalentes e atualizações de software relacionadas.\nEnquanto a ASML domina a litografia avançada, a japonesa Tokyo Electron respondeu em 2025 por 91% do mercado global de máquinas que revestem pastilhas de silício com produtos químicos fotossensíveis e revelam padrões de circuitos, segundo dados da própria empresa baseados em pesquisas do Gartner.\nEm 27 de novembro, semanas antes de o Congresso dos EUA aprovar a legislação, a Shanghai Jita Semiconductor adjudicou à Tokyo Electron um contrato para cinco dessas máquinas, incluindo uma projetada para operar em conjunto com equipamentos de litografia por imersão.\nO edital exigia que os licitantes tivessem engenheiros experientes de manutenção e suporte técnico baseados na China, exigência que a nova lei americana pode impedir a Tokyo Electron de cumprir. Jita e Tokyo Electron não responderam a pedidos de comentário.\nManutenção das fábricas em operação\nA Semiconductor Manufacturing International Corp (SMIC), maior fabricante de chips sob encomenda da China, ilustra o custo e a dificuldade de substituir máquinas importadas. Segundo um documento arquivado pela SMIC em fevereiro, uma máquina de litografia por imersão da ASML na subsidiária de Pequim, que entrou em operação em 2021, tinha custo contábil original de 516 milhões de yuans.\nAvaliadores estimaram seu custo de reposição em 821 milhões de yuans (US$ 123 milhões) em agosto de 2025, alta de quase 60%. Restrições tecnológicas ocidentais impediram os avaliadores de obter cotações diretamente com fabricantes de equipamentos, relataram, segundo a SMIC.\nOs avaliadores disseram que instalar e colocar a máquina em funcionamento exigiu a ajuda da ASML, a companhia holandesa confirmou à Reuters que sua expertise era necessária para instalar equipamentos tão complexos. A SMIC não respondeu a pedido de comentário.\nUma pessoa familiarizada com a manutenção de equipamentos da ASML afirmou que a incapacidade de reparar ou substituir componentes pode reduzir o desempenho das máquinas, derrubar o rendimento de produção ou paralisá-las por completo. Alguns componentes exigem troca a cada um ou dois meses, disse a fonte, sob condição de anonimato.\nA Jiangsu Shenzhou Semiconductor Technology alertou, em prospecto de IPO de novembro, que a retirada gradual de equipes de suporte técnico de fornecedores americanos e japoneses de sistemas especializados de energia usados em máquinas de fabricação de chips deixou as fábricas chinesas vulneráveis a interrupções de serviço.\nProblemas desse tipo impulsionaram o surgimento de um mercado doméstico para manter maquinário estrangeiro. A Jiangsu Domo Semiconductor, cujos clientes de manutenção incluem SMIC e Jita, obtém peças sobressalentes escassas desmontando máquinas usadas e emprega ex-funcionários de fornecedores estrangeiros como KLA, Hitachi e Applied Materials, mostram divulgações corporativas.\nA ASML advertiu na semana passada que restrições à sua capacidade de atender clientes chineses podem colocar sua propriedade intelectual e seu conhecimento técnico em risco e acelerar o desenvolvimento de alternativas chinesas.\nAinda assim, a China deve produzir apenas cinco máquinas domésticas de litografia por imersão neste ano em meio à escassez de componentes, com equipamentos ainda atrás das capacidades da ASML, afirmou a SemiAnalysis na semana passada.\n\nFlorence Lo/Reuters",
+    "published": "2026-12-31T14:51:41+00:00",
+    "themes": [
+      "Politica",
+      "Mercado Financeiro"
+    ],
+    "summary": "Fabricantes chineses de chips dependem fortemente de maquinário e conhecimento técnico estrangeiros, mostram registros corporativos, expondo uma vulnerabilidade na campanha de autossuficiência em semicondutores de Pequim no momento em que novas e amplas restrições de exportação d",
+    "relevance": 5
+  },
+  {
+    "source": "G1 - Política",
+    "title": "Fachin diz que confiança do povo no Judiciário 'depende da conduta' de magistrados, defende ética e regras claras de remuneração",
+    "link": "https://g1.globo.com/politica/noticia/2026/12/31/em-mensagem-de-fim-de-ano-fachin-diz-que-confianca-da-sociedade-no-judiciario-depende-da-conduta-de-juizes.ghtml",
+    "description": "O presidente do Supremo Tribunal Federal (STF) e do Conselho Nacional de Justiça (CNJ), ministro Edson Fachin, afirmou na mensagem de fim de ano do Poder Judiciário brasileiro que a confiança da sociedade na instituição \"depende da conduta de seus integrantes\" e da \"integridade na administração de recursos públicos\".\nNo texto, divulgado no encerramento de 2026, o magistrado coloca a ética no centro da agenda do Judiciário e defende a aprovação de uma lei federal para padronizar os salários da categoria, além de reforçar a necessidade de contenção e respeito aos limites constitucionais de cada Poder.\nSegundo Fachin, a independência da magistratura não pode ser separada de deveres como integridade, transparência e prestação de contas. \nPara enfrentar os questionamentos sobre remunerações, o presidente do STF propôs a construção, em diálogo com os demais Poderes, de uma legislação federal com regras uniformes.\nPresidente do Supremo Tribunal Federal (STF), ministro Edson Fachin.\nAntonio Augusto/STF",
+    "published": "2026-12-31T14:45:45+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "O presidente do Supremo Tribunal Federal (STF) e do Conselho Nacional de Justiça (CNJ), ministro Edson Fachin, afirmou na mensagem de fim de ano do Poder Judiciário brasileiro que a confiança da sociedade na instituição \"depende da conduta de seus integrantes\" e da \"integridade n",
+    "relevance": 5
+  },
+  {
+    "source": "Valor Econômico",
+    "title": "Vinci Compass vai vender Banco Ribeirão Preto",
+    "link": "https://valor.globo.com/financas/noticia/2026/12/31/vinci-compass-vai-vender-banco-ribeiro-preto.ghtml",
+    "description": "A gestora Vinci Compass, que havia comprado o Banco Ribeirão Preto (BRP) em 2012, está vendendo a instituição. A compradora é a SL Holding, formada por Leonardo Lopes Rocha Leite e Marcelo Benchimol Saad, segundo pedido de autorização para transferência de controle divulgado pelo Banco Central.\n\nLeite comanda o grupo BPS Capital e Saad é sócio da Laplace Finanças. O BRP foi criado em 1995, ligado ao grupo Adriano Coselli. Nelson Rocha Augusto, presidente e sócio do BRP, já comandou a BB DTVM e tinha sido acionista da Vinci em 2010.\n\nDe acordo com dados do sistema IFData, do BC, em setembro o BRP tinha R$ 1,743 bilhão em ativos. A maior parte da sua carteira de crédito está em pessoa jurídica (R$ 602 milhões). Atua com produtos como capital de giro, crédito rural e repasses de linhas do BNDES e do Funcafé.\n\nProcuradas, Vinci, BPS e Laplace ainda não se manifestaram.",
+    "published": "2026-12-31T14:42:17+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "A gestora Vinci Compass, que havia comprado o Banco Ribeirão Preto (BRP) em 2012, está vendendo a instituição. A compradora é a SL Holding, formada por Leonardo Lopes Rocha Leite e Marcelo Benchimol Saad, segundo pedido de autorização para transferência de controle divulgado pelo",
+    "relevance": 5
+  },
+  {
+    "source": "O Globo",
+    "title": "O pior erro na montagem do governo Lula 4",
+    "link": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/o-pior-erro-na-montagem-do-governo-lula-4.ghtml",
+    "description": "O governo Lula anunciou o seu enorme ministério, e ele fez muitas escolhas boas, mas fez outras por obrigação.  Ele precisa construir a governabilidade, que virá dessa composição com partidos que até votaram e apoiaram Flávio Bolsonaro. É assim mesmo o presidencialismo de coalizão no Brasil.  Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+    "published": "2026-12-31T14:28:25+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "O governo Lula anunciou o seu enorme ministério, e ele fez muitas escolhas boas, mas fez outras por obrigação.  Ele precisa construir a governabilidade, que virá dessa composição com partidos que até votaram e apoiaram Flávio Bolsonaro. É assim mesmo o presidencialismo de coalizã",
+    "relevance": 5
+  },
+  {
     "source": "O Globo",
     "title": "Escolhido para o MEC, Fonteles justifica saída do Piauí e diz que seguirá liderando gestão com o vice",
     "link": "https://oglobo.globo.com/politica/noticia/2026/12/31/escolhido-para-o-mec-fonteles-justifica-saida-do-piaui-e-diz-que-seguira-liderando-gestao-com-o-vice.ghtml",
@@ -146,7 +195,13 @@
       "Economia"
     ],
     "summary": "Bancos holandeses estão enfrentando um \"aumento expressivo\" de incidentes cibernéticos, que parecem ser facilitados pelo uso de inteligência artificial (IA), informou o banco central holandês nesta quinta-feira (31), após uma série de instituições financeiras limitarem seus servi",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "InfoMoney",
+        "link": "https://www.infomoney.com.br/mundo/bancos-holandeses-enfrentam-forte-aumento-de-incidentes-ciberneticos/"
+      }
+    ]
   },
   {
     "source": "Valor Econômico",
@@ -3999,71 +4054,6 @@
       "Fundos Imobiliarios"
     ],
     "summary": "Novo pagamento fica abaixo da faixa projetada pela gestão para dezembro; fundo afirma que não usou a reserva de lucros e promete divulgar medidas em resposta às demandas dos cotistas\nThe post FII TRXF11 corta dividendos em 35% e promete mudanças para os cotistas appeared first on",
-    "relevance": 5
-  },
-  {
-    "source": "InfoMoney",
-    "title": "Taxas do Tesouro caem em bloco no último pregão do ano, à espera da ata do Fed",
-    "link": "https://www.infomoney.com.br/onde-investir/tesouro-direto-abertura-fechamento-30122026/",
-    "description": "Déficit do setor público soma R$ 12,4 bilhões em novembro, acima do esperado, e dívida bruta chega a 83,6% do PIB\nThe post Taxas do Tesouro caem em bloco no último pregão do ano, à espera da ata do Fed appeared first on InfoMoney.",
-    "published": "2026-12-30T13:48:29+00:00",
-    "themes": [
-      "Economia"
-    ],
-    "summary": "Déficit do setor público soma R$ 12,4 bilhões em novembro, acima do esperado, e dívida bruta chega a 83,6% do PIB\nThe post Taxas do Tesouro caem em bloco no último pregão do ano, à espera da ata do Fed appeared first on InfoMoney.",
-    "relevance": 5,
-    "related": [
-      {
-        "source": "Valor Econômico",
-        "link": "https://valor.globo.com/financas/noticia/2026/12/30/bolsas-de-ny-sobem-com-recuperacao-de-acoes-de-tecnologia-e-a-espera-da-ata-do-fed.ghtml"
-      },
-      {
-        "source": "Valor Econômico",
-        "link": "https://valor.globo.com/financas/noticia/2026/12/31/bolsas-da-asia-tem-sinal-misto-no-ultimo-pregao-do-ano-com-cautela-em-relacao-a-ia.ghtml"
-      }
-    ]
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "Controladores da Kering mantêm confiança no diretor-presidente após vazamento sobre clientes",
-    "link": "https://valor.globo.com/empresas/noticia/2026/12/30/controladores-da-kering-mantm-confiana-no-diretor-presidente-aps-vazamento-sobre-clientes.ghtml",
-    "description": "A família Pinault, que controla o grupo de luxo Kering, mantém a confiança no diretor-presidente da companhia, Luca De Meo, após o vazamento de comentários nos quais ele se referiu aos principais clientes como “malucos” que poderiam ser “ordenhados” como vacas, disse um porta-voz da família nesta quarta-feira (30).\n\nAs declarações vieram à tona em um vídeo vazado de uma reunião interna da Gucci realizada em dezembro, divulgado nas redes sociais na terça-feira (29) por Carmine Rotondaro, ex-executivo da Kering que trava uma disputa judicial contra o grupo.\n\nNo trecho gravado, De Meo, que assumiu o comando da Kering em setembro de 2025, vindo da Renault, comenta sobre os clientes mais fiéis e de alto poder aquisitivo da marca, afirmando que eles seriam “malucos” capazes de gastar de 20 mil a 100 mil euros por ano e que a empresa os “ordenhava como vacas até a exaustão”.\n\nSegundo relatos da reunião, o executivo também teria atribuído parte das dificuldades recentes à equipe “deprimida” da grife. A Kering afirmou que os comentários, “tomados isoladamente, não refletem a substância nem o espírito da discussão”.\n\nO episódio ampliou a crise de imagem e de confiança em torno da companhia francesa, dona também de Saint Laurent, Bottega Veneta e Balenciaga, entre outras marcas, em um momento de forte pressão sobre a virada operacional do grupo.\n\nHá pouco, as ações da Kering caíam 2,66% na Bolsa de Paris.",
-    "published": "2026-12-30T13:46:15+00:00",
-    "themes": [
-      "Mercado Financeiro"
-    ],
-    "summary": "A família Pinault, que controla o grupo de luxo Kering, mantém a confiança no diretor-presidente da companhia, Luca De Meo, após o vazamento de comentários nos quais ele se referiu aos principais clientes como “malucos” que poderiam ser “ordenhados” como vacas, disse um porta-voz",
-    "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "Brasil fecha 12.751 vagas com carteira assinada em novembro, pior resultado da série histórica",
-    "link": "https://oglobo.globo.com/economia/noticia/2026/12/30/brasil-fecha-12751-vagas-com-carteira-assinada-em-novembro-pior-resultado-da-serie-historica.ghtml",
-    "description": "O Brasil fechou 12.751 vagas com carteira assinada em novembro deste ano, segundo dados do Cadastro Geral de Empregados e Desempregados (Caged) divulgados nesta quarta-feira pelo Ministério do Trabalho e Emprego (MTE). O resultado é fruto de 1.909.758 contratações e 1.922.509 demissões no período.\nO número ficou bem abaixo das expectativas do mercado, que projetava a abertura de cerca de 25 mil postos de trabalho. Este é o primeiro resultado negativo para o mês desde o início da série histórica do Novo Caged, em 2020. \nO último saldo mensal com corte de vagas foi em dezembro de 2025, mas, no último mês do ano, é tradicional o fechamento de postos de emprego devido ao fim dos contratos temporários. \nAlém do saldo negativo de novembro, houve ainda revisão para baixo do número de outubro, de criação de 3.271 vagas para 711. No acumulado de janeiro a novembro, o país abriu 1,248 milhão de postos de trabalho formais.\nCom o resultado do mês passado, o Brasil chegou a 48,36 milhões de vínculos de emprego com carteira assinada, ligeiramente abaixo do estoque de outubro, de 48,37 milhões, uma queda de 0,03%. \nDos cinco grandes setores da economia acompanhados pelo ministério, apenas dois registraram mais contratações do que demissões em outubro. O setor de comércio liderou a geração de empregos, com a abertura de 55.969 vagas, seguido pelos serviços, com  29.232 novos postos de trabalho.\nNa outra ponta, a construção civil registrou o maior fechamento de vagas, com saldo negativo de 41.933 postos de trabalho. A indústria perdeu 36.691 vagas, enquanto a agropecuária encerrou 19.323 postos.\nNa análise por estados, 13 das 27 unidades da federação tiveram saldo positivo de empregos formais.Distrito Federal liderou a geração de vagas, com 3.682 novos postos, seguido por Paraíba (2.485) e Roraima (592). Na outra ponta, Minas Gerais (-12.987), Goiás (-10.264) e Mato Grosso (-8.662) registraram os piores resultados.\nO salário médio real dos trabalhadores contratados em outubro ficou em R$ 2.414,72, uma queda de 0,65% em relação a outubro e de 0,37% na comparação com o mesmo mês do ano passado (R$ 2.423,74).",
-    "published": "2026-12-30T13:41:11+00:00",
-    "themes": [
-      "Economia",
-      "Politica"
-    ],
-    "summary": "O Brasil fechou 12.751 vagas com carteira assinada em novembro deste ano, segundo dados do Cadastro Geral de Empregados e Desempregados (Caged) divulgados nesta quarta-feira pelo Ministério do Trabalho e Emprego (MTE). O resultado é fruto de 1.909.758 contratações e 1.922.509 dem",
-    "relevance": 5,
-    "related": [
-      {
-        "source": "Folha",
-        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/brasil-elimina-127-mil-vagas-com-carteira-assinada-em-novembro-aponta-caged.shtml"
-      }
-    ]
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "Eloizo Gomes Afonso Durães e o impacto da alfabetização sobre o capital humano",
-    "link": "https://valor.globo.com/patrocinado/pulse-brand/noticia/2026/12/30/eloizo-gomes-afonso-duraes-e-o-impacto-da-alfabetizacao-sobre-o-capital-humano-1.ghtml",
-    "description": "O debate sobre produtividade envolve investimentos em infraestrutura, inovação e tecnologia. Existe, entretanto, um componente anterior ao uso dessas ferramentas: a capacidade das pessoas de compreender informações e desenvolver conhecimentos ao longo da vida. A experiência de Eloizo Gomes Afonso Durães em iniciativas educacionais permite colocar em perspectiva o papel da alfabetização na formação do capital humano.\nO conceito abrange competências e experiências que contribuem para a participação dos indivíduos na atividade econômica e na sociedade. A leitura e a escrita são centrais nesse processo, pois estão presentes no preenchimento de formulários, na interpretação de instruções e na busca por trabalho.\nAs transformações tecnológicas acrescentaram novas exigências a esse repertório. O acesso a aparelhos eletrônicos, por si só, não assegura a capacidade de utilizar os serviços disponíveis. Interpretar orientações exibidas em uma tela, identificar a finalidade de um documento ou selecionar informações relevantes são atividades que dependem de habilidades desenvolvidas desde os primeiros anos da educação.\nEssa relação apareceu na origem da Fundação Gentil Afonso Durães, idealizada por Eloizo Gomes Afonso Duraes em 2003. O projeto, iniciado no Jaguaré, bairro da zona oeste de São Paulo, oferecia aulas de informática a crianças e adolescentes. Ao identificar dificuldades de leitura e escrita entre os participantes, a iniciativa passou a incorporar o reforço escolar, ampliando sua contribuição para a aprendizagem.\nO movimento ilustra a diferença entre disponibilizar uma ferramenta e criar condições para que ela seja utilizada de forma efetiva. No ambiente corporativo, a adoção de sistemas digitais exige que profissionais compreendam processos e saibam interpretar as informações geradas. No campo educacional, o contato com a tecnologia precisa estar associado à construção de competências que permitam explorar seus recursos.\nA discussão ganhou relevância com a digitalização de atividades cotidianas. Serviços financeiros, inscrições em processos seletivos e comunicações institucionais passaram a utilizar canais eletrônicos. Quem enfrenta dificuldades para compreender mensagens ou instruções pode depender de terceiros para realizar tarefas que deveriam ser acessíveis de forma autônoma.\nEssa dependência não se resolve apenas com a aquisição de equipamentos: é preciso considerar as oportunidades disponíveis em cada etapa da formação. A experiência social de Eloizo Duraes apresenta um exemplo de como projetos complementares à escola podem atuar sobre essa dimensão.\nA trajetória do empresário no setor alimentício também permite estabelecer um diálogo com as necessidades do mercado de trabalho. A circulação de mercadorias, a interpretação de pedidos, o controle de produtos e a comunicação entre diferentes áreas exigem competências que combinam conhecimento técnico e capacidade de compreender informações. A aprendizagem básica estabelece parte das condições para o futuro desenvolvimento dessas habilidades.\nDesde 2005, a fundação ampliou sua presença para o Nordeste, com iniciativas em São Luís, João Pessoa e Recife. A expansão situa o debate sobre capital humano em realidades distintas, nas quais variam as oportunidades de formação e de inserção produtiva.\nA dimensão econômica dessas iniciativas não deve ser confundida com uma estimativa imediata de retorno financeiro. O desenvolvimento de competências é cumulativo: a oportunidade de compreender melhor um texto durante a infância pode ter relevância na aprendizagem de outras disciplinas, na educação profissional e na capacidade de acessar informações na vida adulta.\nO trabalho associado a Eloizo Durães permite refletir ainda sobre a contribuição do investimento social privado para a formação de pessoas. Projetos comunitários não substituem as políticas públicas de educação, mas podem complementar oportunidades de aprendizagem, especialmente quando identificam necessidades que interferem no aproveitamento das atividades oferecidas.\nAo aproximar o tema da alfabetização do debate econômico, a trajetória da fundação evidencia uma questão que merece atenção de empresas e instituições: os avanços tecnológicos encontram maior espaço de aplicação quando as pessoas possuem condições de compreendê-los. O fortalecimento do capital humano começa antes da entrada no mercado de trabalho, a partir de conhecimentos que ampliam as alternativas de desenvolvimento individual e coletivo.",
-    "published": "2026-12-30T13:39:35+00:00",
-    "themes": [
-      "Economia"
-    ],
-    "summary": "O debate sobre produtividade envolve investimentos em infraestrutura, inovação e tecnologia. Existe, entretanto, um componente anterior ao uso dessas ferramentas: a capacidade das pessoas de compreender informações e desenvolver conhecimentos ao longo da vida. A experiência de El",
     "relevance": 5
   }
 ]
