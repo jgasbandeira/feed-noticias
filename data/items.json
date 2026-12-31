@@ -1,5 +1,41 @@
 [
   {
+    "source": "Valor Econômico",
+    "title": "Petróleo dispara com possibilidade de os EUA promoverem novos ataques ao Irã",
+    "link": "https://valor.globo.com/financas/noticia/2026/12/31/petroleo-dispara-com-possibilidade-de-os-eua-promoverem-novos-ataques-ao-ira.ghtml",
+    "description": "Os preços do petróleo subiram após o The Wall Street Journal noticiar que o presidente americano, Donald Trump, está considerando novos ataques contra o Irã, citando autoridades dos Estados Unidos. Por volta das 9h20 (de Brasília, o petróleo Brent para entrega em março subia 5,49%, a US$ 88,93 por barril. Já na New York Mercantile Exchange (Nymex), o petróleo WTI para fevereiro ganhava 5,55%, a US$ 80,61. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+    "published": "2026-12-31T12:27:32+00:00",
+    "themes": [
+      "Mercado Financeiro"
+    ],
+    "summary": "Os preços do petróleo subiram após o The Wall Street Journal noticiar que o presidente americano, Donald Trump, está considerando novos ataques contra o Irã, citando autoridades dos Estados Unidos. Por volta das 9h20 (de Brasília, o petróleo Brent para entrega em março subia 5,49",
+    "relevance": 5
+  },
+  {
+    "source": "Valor Econômico",
+    "title": "Dólar sobe no exterior e ronda máxima de quase dois anos após ata do Fed sinalizar novas altas de juros",
+    "link": "https://valor.globo.com/financas/noticia/2026/12/31/dlar-sobe-no-exterior-e-ronda-mxima-de-quase-dois-anos-aps-ata-do-fed-sinalizar-novas-altas-de-juros.ghtml",
+    "description": "O dólar atinge seu nível mais alto em 22 meses no exterior, em um mercado com liquidez reduzida devido ao período de festas, impulsionado pela perspectiva de novos aumentos nas taxas de juros dos Estados Unidos. A ata da reunião de dezembro do Federal Reserve (Fed), divulgada nesta quarta-feira, reforçou as expectativas de novas altas nos juros.\n Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+    "published": "2026-12-31T12:10:04+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "O dólar atinge seu nível mais alto em 22 meses no exterior, em um mercado com liquidez reduzida devido ao período de festas, impulsionado pela perspectiva de novos aumentos nas taxas de juros dos Estados Unidos. A ata da reunião de dezembro do Federal Reserve (Fed), divulgada nes",
+    "relevance": 5
+  },
+  {
+    "source": "O Globo",
+    "title": "Governo prorroga desoneração da gasolina, mas reduz desconto. Veja quanto a medida deve custar",
+    "link": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/governo-prorroga-desoneracao-da-gasolina-mas-reduz-desconto-veja-quanto-a-medida-deve-custar.ghtml",
+    "description": "O Ministério da Fazenda anunciou nesta manhã que o governo vai prorrogar até 31 de janeiro a desoneração dos impostos sobre a gasolina, mas com um valor menor: o desconto passa a ser de R$ 0,79 por litro, corte de R$ 0,10 em relação aos R$ 0,89 anteriores. O etanol também terá a desoneração prorrogada, e o PIS/Cofins continua zerado. A subvenção ao óleo diesel, de R$ 2,12 por litro, já tinha sido renovada por mais 30 dias a partir de 27 de dezembro. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+    "published": "2026-12-31T11:59:33+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "O Ministério da Fazenda anunciou nesta manhã que o governo vai prorrogar até 31 de janeiro a desoneração dos impostos sobre a gasolina, mas com um valor menor: o desconto passa a ser de R$ 0,79 por litro, corte de R$ 0,10 em relação aos R$ 0,89 anteriores. O etanol também terá a ",
+    "relevance": 5
+  },
+  {
     "source": "InfoMoney",
     "title": "Bolsas da Ásia e do Pacífico fecham sem direção única na última sessão de 2026",
     "link": "https://www.infomoney.com.br/mercados/bolsas-da-asia-e-do-pacifico-fecham-sem-direcao-unica-na-ultima-sessao-de-2026/",
@@ -44,6 +80,14 @@
       {
         "source": "O Globo",
         "link": "https://oglobo.globo.com/economia/noticia/2026/12/31/governo-prorroga-desoneracao-da-gasolina-ate-o-fim-de-janeiro-mas-reduz-desconto.ghtml"
+      },
+      {
+        "source": "Folha",
+        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro-com-custo-de-r-18-bi.shtml"
+      },
+      {
+        "source": "Valor Econômico",
+        "link": "https://valor.globo.com/brasil/noticia/2026/12/31/governo-federal-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro.ghtml"
       }
     ]
   },
@@ -59,6 +103,18 @@
       "XP"
     ],
     "summary": "A entrada de novos participantes no mercado segurador, o incentivo a produtos voltados a públicos antes pouco atendidos e a aproximação do setor de agendas como a proteção contra catástrofes climáticas estão entre os principais avanços que Alessandro Octaviani destaca ao fazer um",
+    "relevance": 5
+  },
+  {
+    "source": "Valor Econômico",
+    "title": "BRB diz que identificou ‘ocorrência de segurança restrita’ relativa ao Pix",
+    "link": "https://valor.globo.com/financas/noticia/2026/12/31/brb-diz-que-identificou-ocorrncia-de-segurana-restrita-relativa-ao-pix.ghtml",
+    "description": "O Banco de Brasília (BRB) informou identificou uma “ocorrência de segurança restrita” no ambiente interno da instituição, relacionada ao sistema de pagamentos instantâneos Pix.\n\nO BRB esclarece que a o incidente a não comprometeu as contas, os recursos financeiros ou os dados pessoais de seus clientes, que permanecem íntegros e seguros, não tendo havido prejuízos financeiros aos clientes em decorrência do incidente.\n\nSegundo o banco, imediatamente após a identificação da ocorrência foram acionados protocolos de segurança e mobilizadas equipes técnicas especializadas, adotando as medidas necessárias à proteção e à integridade de suas operações, incluindo a suspensão temporária do serviço Pix.\n\n“O BRB está empenhado em todos os esforços para o restabelecimento do serviço no menor prazo possível, observando os protocolos de segurança necessários à sua plena normalização.”\n\nO BRB diz reconhecer os transtornos decorrentes da indisponibilidade temporária do serviço, agradece a compreensão de seus clientes e reafirma que a segurança e a proteção são “prioridades inegociáveis”.\n\nNormalmente, as instituições são obrigadas a informar incidentes com dados pessoais de clientes ao Banco Central, que torna isso público, mas nesse caso isso não ocorreu. O site DownDetector, que monitora esse tipo de problema, registrou um pico de reclamções de clientes do BRB ontem, por volta das 15h. Ali, 53% das queixas eram sobre “aplicativo de celular”, 33% de “transferências” e 9% de “internet banking”.",
+    "published": "2026-12-31T11:17:50+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "O Banco de Brasília (BRB) informou identificou uma “ocorrência de segurança restrita” no ambiente interno da instituição, relacionada ao sistema de pagamentos instantâneos Pix.\n\nO BRB esclarece que a o incidente a não comprometeu as contas, os recursos financeiros ou os dados pes",
     "relevance": 5
   },
   {
@@ -4029,61 +4085,6 @@
       "Economia"
     ],
     "summary": "No exterior a moeda norte-americana exibiu sinais mistos\nThe post Dólar hoje abre em alta, mas recua em dia de disputa pela Ptax appeared first on InfoMoney.",
-    "relevance": 5
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "Dólar à vista cai e real se destaca de olho em ata do Fed e Ptax de fim de mês",
-    "link": "https://valor.globo.com/financas/noticia/2026/12/30/dolar-a-vista-cai-e-real-se-destaca-de-olho-em-ata-do-fed-e-ptax-de-fim-de-mes.ghtml",
-    "description": "O dólar à vista exibe recuo relevante no começo da sessão desta quarta-feira, a última dos mercados brasileiros em 2026, e o real se destaca nesta manhã como a moeda de melhor desempenho dentre as 33 divisas mais líquidas. Os investidores aguardam a divulgação da ata da última reunião de política monetária do Federal Reserve (Fed), que sairá às 16h00, em dia de formação de Ptax de fim de mês, que tende a deixar o mercado doméstico de câmbio mais volátil.\n\nSegundo um participante do mercado, é possível que os investidores estejam reagindo a uma melhora do dólar casado, que é a diferença em pontos-base entre a cotação do dólar futuro e a do dólar à vista. Com isso, é possível que o mercado esteja interpretando que sobrará venda de dólares na formação da Ptax de hoje, taxa calculada pelo Banco Central que servirá de base para os contratos futuros que serão liquidados.\n\nPor volta de 9h35, o dólar à vista tinha queda de 0,56%, a R4 5,6465, e o dólar futuro para janeiro cedia 0,44%, a R4 5,6480. Já o euro comercial baixava 0,72%, a R$ 5,9892.\n\nO índice DXY, que mede a força do dólar contra uma cesta de seis moedas fortes, tinha leve alta de 0,10%, a 106,916 pontos. Contra pares do real, o dólar subia 0,04% ante o peso mexicano e 0,16% ante o rand sul-africano.",
-    "published": "2026-12-30T12:39:28+00:00",
-    "themes": [
-      "Economia",
-      "Politica",
-      "Mercado Financeiro"
-    ],
-    "summary": "O dólar à vista exibe recuo relevante no começo da sessão desta quarta-feira, a última dos mercados brasileiros em 2026, e o real se destaca nesta manhã como a moeda de melhor desempenho dentre as 33 divisas mais líquidas. Os investidores aguardam a divulgação da ata da última re",
-    "relevance": 5
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "CSN estrutura venda de ações da CSN Cimentos a fundo para abater 80% de empréstimo-ponte",
-    "link": "https://valor.globo.com/empresas/noticia/2026/12/30/csn-estrutura-venda-de-aes-da-csn-cimentos-a-fundo-para-abater-80-pontos-percentuais-de-emprstimo-ponte.ghtml",
-    "description": "Benjamin Steinbruch, dono da CSN\nRogerio Vieira/Valor\nA Companhia Siderúrgica Nacional (CSN) assinou contrato de compra e venda de ações referentes à CSN Cimentos com o fundo Merry FIP, administrado pela GV Atacama Capital e gerido pela Geribá Investimentos.\n\nO movimento se insere no âmbito da venda da cimenteira à chinesa Huaxin Building Materials Group, anunciada no último dia 8 de novembro, que anuiu expressamente à estrutura e à implementação da transação.\n\nPelo desenho da transação anunciada nesta quarta-feira (30), a CSN receberá R$ 5,53 bilhões à vista com a consumação da operação, programada para hoje, além da possibilidade de um pagamento adicional de R$ 200 milhões em janeiro.\n\nEm paralelo, a Huaxin concordou em antecipar R$ 1,12 bilhão do preço fixado para a venda da CSN Cimentos, de modo que, no fechamento definitivo da compra, a siderúrgica terá recebido os R$ 2,37 bilhões estimados remanescentes.\n\nOs recursos captados serão destinados à amortização de 80% do empréstimo-ponte contratado em março, no montante de US$ 960 milhões acrescidos de juros incorridos até a data do pagamento.\n\nA companhia manterá uma opção de compra contra o fundo sobre as ações da CSN Cimentos, viabilizando, oportunamente, a entrega dos papéis à Huaxin, preservando direitos de voto que lhe asseguram o controle da cimenteira até o fechamento do negócio.",
-    "published": "2026-12-30T12:36:19+00:00",
-    "themes": [
-      "Economia",
-      "Mercado Financeiro"
-    ],
-    "summary": "Benjamin Steinbruch, dono da CSN\nRogerio Vieira/Valor\nA Companhia Siderúrgica Nacional (CSN) assinou contrato de compra e venda de ações referentes à CSN Cimentos com o fundo Merry FIP, administrado pela GV Atacama Capital e gerido pela Geribá Investimentos.\n\nO movimento se inser",
-    "relevance": 5
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "Análise: Os enormes desequilíbrios comerciais globais promovidos por Trump são uma bomba-relógio",
-    "link": "https://valor.globo.com/mundo/noticia/2026/12/30/analise-os-enormes-desequilibrios-comerciais-globais-promovidos-por-trump-sao-uma-bomba-relogio.ghtml",
-    "description": "Os desequilíbrios globais voltaram ao radar dos governos, representando riscos econômicos, financeiros e até mesmo geopolíticos significativos. Não era essa a intenção do governo Trump.\n\nDesde que retornou ao cargo, o presidente dos EUA, Donald Trump, desencadeou a maior onda de medidas protecionistas de comércio desde a década de 1930. Suas tarifas do \"Dia da Libertação\" de 2025, a principal política econômica de seu segundo mandato, impuseram taxas sobre produtos importados de praticamente todos os cantos do mundo.\n\nO raciocínio do governo era simples: as tarifas ajudariam a revitalizar a base industrial americana, que estava em declínio, reduziriam o déficit comercial e restaurariam a prosperidade que havia sido corroída durante décadas de globalização. Como Trump disse, isso impediria o resto do mundo de \"explorar\" os EUA.\n\nIsso não aconteceu. Em vez disso, os déficits externos já elevados do país aumentaram em termos nominais e como percentagem do PIB.\n\nEm novembro, o déficit comercial dos EUA atingiu o recorde de US$ 162,7 bilhões , impulsionado por importações recordes de bens de capital, principalmente os enormes volumes de chips, equipamentos e outros componentes necessários para o desenvolvimento da inteligência artificial, um projeto multibilionário. Como observa Brad Setser, pesquisador sênior do Conselho de Relações Exteriores, isso representa um déficit anualizado de quase US$ 2 trilhões, ou 6% do PIB. O Fundo Monetário Internacional projeta um déficit comercial de 3,9% do PIB para 2026, o maior desde 2008.\n\nPor outro lado, o aumento vertiginoso das exportações de chips, softwares e equipamentos de IA está gerando excedentes impressionantes na Ásia.\n\nA Coreia do Sul registrou exportações recordes este ano, ultrapassando US$ 1 trilhão, tornando-se o quarto país do mundo a atingir esse marco, depois da Alemanha, dos Estados Unidos e da China. Segundo o FMI, o superávit em conta corrente da Coreia do Sul deverá atingir 18,8% do PIB este ano, quase três vezes o valor de 6,5% registrado no ano passado.\n\nDe forma semelhante, em Taiwan, as exportações aumentaram 50% este ano, atingindo novos recordes. O superávit em conta corrente deverá aumentar para 22% em 2026, antes de atingir o pico de 24,6% em 2030, segundo estimativas do FMI. Há dois anos, o superávit em conta corrente era de 14% do PIB.\n\nEnquanto isso, com o crescimento interno da China ainda em ritmo lento, Pequim intensificou seus esforços para impulsionar o crescimento por meio das exportações. Seu superávit comercial previsto para 2026 está bem encaminhado para superar o recorde de US$ 1,2 trilhão do ano passado. O FMI projeta um superávit em conta corrente de 4% do PIB este ano, o maior desde 2009, embora ainda bem abaixo do recorde de 9,8% do PIB em 2007.\n\nDéficits e superávits comerciais não são problemas em si mesmos. Mas tornam-se preocupantes quando são desproporcionais e persistentes — exatamente o que estamos enfrentando hoje.\n\nO saldo global em conta corrente está se aproximando de níveis não vistos desde os extremos recordes de meados da década de 2000, excluindo os anos de 2021 e 2022, distorcidos pela pandemia. Cálculos do FMI mostram que a soma dos superávits e déficits em conta corrente está se aproximando de 4% do PIB global, ante cerca de 3% antes da pandemia .\n\nJá vimos essa história antes, e ela não terminou bem. Duas décadas atrás, após a entrada da China na Organização Mundial do Comércio, esses saldos globais representavam quase 6% do PIB mundial.\n\nNaquela época, os excedentes da China, da Ásia e de outros lugares eram reinvestidos em títulos do Tesouro dos EUA, o que pressionava as taxas de juros para baixo, sustentava o consumo americano e prolongava o período de bonança, por um tempo.\n\nMas as fricções comerciais entre os EUA e a China intensificaram-se, e cresceram os apelos para que a China permitisse a valorização da sua moeda. Mais importante ainda, os fluxos maciços para os mercados de capitais dos EUA e os custos de empréstimo ultrabaixos levaram a decisões de investimento imprudentes que teriam consequências devastadoras para a economia mundial na crise financeira global de 2008-09, quando o mundo mergulhou na sua pior recessão em 70 anos.\n\nAvançando para o presente, grande parte do vasto estoque de excedentes reciclados da China e da Ásia está indo para Wall Street, particularmente as ações das grandes empresas de tecnologia que impulsionaram o boom da IA. É um fluxo circular que beneficia ambos os lados, até que, de repente, deixa de beneficiar.\n\nEm um ajuste desordenado, esses fluxos de capital se invertem, os preços dos ativos despencam e a volatilidade dispara. Será que já estamos presenciando o início disso nas recentes turbulências em Wall Street? É cedo para afirmar, mas os investidores estrangeiros têm muitas ações americanas para vender, caso desejem.\n\nA posição líquida de investimento internacional dos Estados Unidos, essencialmente seu passivo líquido para o mundo, aumentou para cerca de US$ 23 trilhões, após muitos anos de demanda estrangeira aparentemente insaciável por ações e títulos americanos. George Saravelos, do Deutsche Bank, observa que os fluxos de capital estrangeiro para ações americanas estão em mais de US$ 1 trilhão por ano, e a maior fonte de crescimento no último ano foi a Ásia.\n\nEmbora uma \"parada repentina\" desses fluxos estrangeiros seja improvável, mesmo uma desaceleração poderia afetar significativamente o desempenho dos mercados financeiros dos EUA.\n\nAlém disso, a má alocação de capital, os investimentos ruins, as bolhas de ativos e a concentração de mercado são riscos potenciais decorrentes do aumento dos desequilíbrios globais – e muitos desses sinais de alerta já foram acionados este ano.\n\nAlém disso, existem sérias implicações geopolíticas, já que déficits e superávits excessivos podem acirrar as tensões entre as potências comerciais. A disputa entre EUA e China para vencer a corrida armamentista da IA ​​e a luta global mais ampla para garantir cadeias de suprimentos e recursos não estão sendo amenizadas pelo aumento dos desequilíbrios. Muito pelo contrário.\n\n\"A maneira correta de lidar com o desequilíbrio comercial não é impor restrições aos fluxos comerciais, mas sim expandir a cooperação e promover uma balança comercial mais favorável\", disse o presidente chinês Xi Jinping a líderes mundiais na cúpula do G20 na Flórida, liderada por Trump na semana passada. Seu anfitrião certamente discordou.\n\nA necessidade de abordar esses desequilíbrios se tornará mais premente no próximo ano, mas existe uma vontade coletiva de reduzi-los? Parece que não, e as estratégias atuais claramente não estão funcionando.",
-    "published": "2026-12-30T12:36:15+00:00",
-    "themes": [
-      "Economia",
-      "Politica",
-      "Mercado Financeiro"
-    ],
-    "summary": "Os desequilíbrios globais voltaram ao radar dos governos, representando riscos econômicos, financeiros e até mesmo geopolíticos significativos. Não era essa a intenção do governo Trump.\n\nDesde que retornou ao cargo, o presidente dos EUA, Donald Trump, desencadeou a maior onda de ",
-    "relevance": 5
-  },
-  {
-    "source": "O Globo",
-    "title": "São Paulo supera 1 milhão de empresas abertas em apenas cinco anos",
-    "link": "https://oglobo.globo.com/conteudo-de-marca/prefeitura-de-sao-paulo/noticia/2026/12/30/sao-paulo-supera-1-milhao-de-empresas-abertas-em-apenas-cinco-anos.ghtml",
-    "description": "A cidade de São Paulo ultrapassou a marca de 1 milhão de empresas abertas desde 2021. Segundo dados da Secretaria Municipal da Fazenda, atualizados até novembro, foram 1.068.806 novos negócios no período, 188.120 deles apenas em 2026. Também nos últimos cinco anos, mais de 100 mil companhias transferiram suas sedes de outros municípios e estados para a capital, entre elas Netflix, Amazon, Magalu, Casas Bahia, Nubank e PicPay. A Shopee, por exemplo, mantém hoje três escritórios e 20 hubs logísticos na cidade.\nSegundo a prefeitura, esse resultado reflete a segurança jurídica, incentivos e infraestrutura que a cidade oferece para quem quer investir. Apenas em 2026, até novembro, 16.481 empresas trocaram outras cidades pela capital. Além de fortalecer a atividade econômica, as companhias que migraram desde 2021 já geraram mais de R$ 5,81 bilhões em arrecadação para os cofres municipais. Somente neste ano, foram R$ 1,69 bilhão em ISS recolhidos.\nSão Paulo em Números\nArte/Glab\nIncentivo ao empreendedorismo\nParte desse movimento vem da redução da burocracia. Com o Empreenda Fácil, o prazo médio para abrir uma empresa na capital caiu de cerca de 100 dias para menos de 50 horas. O programa é uma plataforma da prefeitura que integra em um único sistema os procedimentos municipais, estaduais e federais para abertura, alteração e encerramento de empresas. A ferramenta é totalmente digital e, para atividades de baixo risco, funciona de forma autodeclaratória.\nOs dados refletem essa facilidade. Entre 2021 e 2025, a abertura de empresas na capital cresceu cerca de 16%, e a chegada de companhias vindas de outras cidades aumentou 6%.\nPolítica tributária\nOutro diferencial competitivo é a política tributária. As Leis nº 17.719/21 e nº 17.875/22 reduziram de 5% para 2% a alíquota do ISS para atividades da economia digital e tecnológica, como streaming, mobilidade por aplicativos, audiovisual, monitoramento remoto, franquias e comunicação visual. O corte de 60% na alíquota beneficiou diretamente esses segmentos, efeito que se refletiu no mercado de trabalho do setor. Entre 2015 e 2025, os empregos formais em tecnologia na capital cresceram 61,2% e chegaram a 221.352 postos, o equivalente a 4,1% de todos os vínculos formais da cidade e 19,2% de todos os empregos de tecnologia do país.\n– Os dados coroam o esforço da cidade no aprimoramento das medidas para o desenvolvimento, consolidando São Paulo como o destino preferencial para investimentos na América Latina – ressalta o secretário municipal da Fazenda, Luis Felipe Vidal Arellano.\nMenos burocracia mais empregos\nArte/Glab\nMais empregos\nComo a chegada de empresas gera mais vagas, a taxa de desemprego da capital fechou 2025 em 5%, a menor da história da cidade. Em junho de 2026, São Paulo alcançou quase 5 milhões de vínculos formais ativos, o maior estoque da série histórica. Nos últimos 12 meses, a cidade registrou 2,9 milhões de admissões, mais de 11% de todas as contratações realizadas no país. Com esse volume, a capital superou 23 estados e o Distrito Federal em número de contratações, ficando atrás apenas dos estados de São Paulo, Minas Gerais e Paraná. A cidade também respondeu por 25,9% das vagas criadas em todo o Estado de São Paulo.",
-    "published": "2026-12-30T12:35:41+00:00",
-    "themes": [
-      "Economia",
-      "Politica",
-      "XP"
-    ],
-    "summary": "A cidade de São Paulo ultrapassou a marca de 1 milhão de empresas abertas desde 2021. Segundo dados da Secretaria Municipal da Fazenda, atualizados até novembro, foram 1.068.806 novos negócios no período, 188.120 deles apenas em 2026. Também nos últimos cinco anos, mais de 100 mi",
     "relevance": 5
   }
 ]
