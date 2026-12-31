@@ -55,6 +55,18 @@
     "relevance": 5
   },
   {
+    "source": "Financial Times",
+    "title": "Canada faces looming Trump tariff deadline",
+    "link": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
+    "description": "New levies on the country’s auto industry are due to go into effect as the new year is rung in",
+    "published": "2026-12-31T18:05:18+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "New levies on the country’s auto industry are due to go into effect as the new year is rung in",
+    "relevance": 5
+  },
+  {
     "source": "Valor Econômico",
     "title": "Irã diz estar pronto para nova guerra enquanto Trump avalia retomar ataques",
     "link": "https://valor.globo.com/mundo/noticia/2026/12/31/ir-diz-estar-pronto-para-nova-guerra-enquanto-trump-avalia-retomar-ataques.ghtml",
@@ -780,6 +792,18 @@
         "link": "https://valor.globo.com/brasil/noticia/2026/12/31/na-contagem-regressiva-para-2027-mais-de-26-mil-imoveis-ainda-estao-sem-luz-no-rio-de-janeiro.ghtml"
       }
     ]
+  },
+  {
+    "source": "Financial Times",
+    "title": "Missing the cut: how Wall Street’s bid to revive LIV Golf unravelled",
+    "link": "https://www.ft.com/content/e127fbc7-1ce8-4d12-86cf-592f4e77b16e?syn-25a6b1a6=1",
+    "description": "BC Partners saw opportunity in Saudi Arabia’s $5bn misadventure but could not overcome the sport’s cauldron of rivalries",
+    "published": "2026-12-31T11:00:07+00:00",
+    "themes": [
+      "Mercado Financeiro"
+    ],
+    "summary": "BC Partners saw opportunity in Saudi Arabia’s $5bn misadventure but could not overcome the sport’s cauldron of rivalries",
+    "relevance": 5
   },
   {
     "source": "InfoMoney",
@@ -4038,30 +4062,6 @@
       "Politica"
     ],
     "summary": "O ministro do Trabalho e Emprego, Luiz Marinho, afirmou nesta quarta-feira (30) que o fim da escala de trabalho 6x1 não teve influência sobre o fechamento líquido de 12.751 vagas com carteira assinada em novembro, resultado bem abaixo das expectativas do mercado. Segundo o minist",
-    "relevance": 5
-  },
-  {
-    "source": "Estadão",
-    "title": "PIB do agronegócio caminha para retração em 2027, após três anos de alta",
-    "link": "https://www.estadao.com.br/economia/agronegocios/pib-agronegocio-retracao-2027/",
-    "description": "",
-    "published": "2026-12-30T15:00:00+00:00",
-    "themes": [
-      "Economia"
-    ],
-    "summary": "PIB do agronegócio caminha para retração em 2027, após três anos de alta",
-    "relevance": 5
-  },
-  {
-    "source": "NeoFeed",
-    "title": "Canuma vende prédio ao Insper por R$ 126 milhões para moradia estudantil",
-    "link": "https://neofeed.com.br/negocios/canuma-vende-predio-ao-insper-por-r-126-milhoes-para-moradia-estudantil/",
-    "description": "O Insper está ampliando sua atuação no segmento de moradia estudantil com a aquisição de um empreendimento residencial de 243 apartamentos na Vila Olímpia, em São Paulo, por R$ 126 milhões. Batizado de Kasa Vila Olímpia, o imóvel pertencia ao fundo imobiliário Canuma Capital Multiestratégia (CCME11), gerido pela Canuma Capital, que concluiu a venda na [&#8230;]\nO post Canuma vende prédio ao Insper por R$ 126 milhões para moradia estudantil apareceu primeiro em NeoFeed.",
-    "published": "2026-12-30T14:57:52+00:00",
-    "themes": [
-      "Fundos Imobiliarios"
-    ],
-    "summary": "O Insper está ampliando sua atuação no segmento de moradia estudantil com a aquisição de um empreendimento residencial de 243 apartamentos na Vila Olímpia, em São Paulo, por R$ 126 milhões. Batizado de Kasa Vila Olímpia, o imóvel pertencia ao fundo imobiliário Canuma Capital Mult",
     "relevance": 5
   }
 ]
