@@ -1,5 +1,17 @@
 [
   {
+    "source": "Estadão",
+    "title": "Grandes bancos perdem valor de mercado na B3 em 2026, mas Itaú destoa",
+    "link": "https://www.estadao.com.br/economia/coluna-da-broad/grandes-bancos-perdem-valor-de-mercado-na-b3-em-2026-mas-itau-destoa/",
+    "description": "",
+    "published": "2027-01-01T01:00:00+00:00",
+    "themes": [
+      "Mercado Financeiro"
+    ],
+    "summary": "Grandes bancos perdem valor de mercado na B3 em 2026, mas Itaú destoa",
+    "relevance": 5
+  },
+  {
     "source": "O Globo",
     "title": "EUA elevam tarifa sobre automóveis canadenses, de 25% para 35%",
     "link": "https://oglobo.globo.com/economia/noticia/2026/12/31/eua-elevam-tarifa-sobre-automoveis-canadenses-de-25percent-para-35percent.ghtml",
@@ -470,7 +482,13 @@
       "Politica"
     ],
     "summary": "Os condomínios brasileiros começam 2027 diante de um ano imprevisível, com pressão sobre as duas pontas do orçamento. Do lado das despesas, a nova jornada de trabalho e o salário-mínimo maior encarecem a folha, e a reforma tributária muda a tributação dos serviços. Do lado das re",
-    "relevance": 5
+    "relevance": 5,
+    "related": [
+      {
+        "source": "O Globo",
+        "link": "https://oglobo.globo.com/patrocinado/dino/noticia/2026/12/31/o-que-vai-pesar-no-caixa-dos-condominios-em-2027-1.ghtml"
+      }
+    ]
   },
   {
     "source": "Valor Econômico",
@@ -4046,18 +4064,6 @@
       "Economia"
     ],
     "summary": "O presidente cubano, Miguel Díaz-Canel, afirmou nesta quarta-feira (30) que o país não se “ajoelhará perante o império”, num gesto desafiador que indica que o governo comunista não cederá às exigências dos EUA após o ataque de Washington à ilha, segundo o jornal britânico Financi",
-    "relevance": 5
-  },
-  {
-    "source": "InfoMoney",
-    "title": "Trump viola Constituição ao antecipar post na Truth Social a Wall Street, diz juiz",
-    "link": "https://www.infomoney.com.br/mundo/trump-viola-constituicao-ao-antecipar-post-na-truth-social-a-wall-street-diz-juiz/",
-    "description": "Juiz comparou o serviço exclusivo oferecido por Trump ao monopólio sobre a disseminação de informações públicas\nThe post Trump viola Constituição ao antecipar post na Truth Social a Wall Street, diz juiz appeared first on InfoMoney.",
-    "published": "2026-12-30T17:34:12+00:00",
-    "themes": [
-      "Mercado Financeiro"
-    ],
-    "summary": "Juiz comparou o serviço exclusivo oferecido por Trump ao monopólio sobre a disseminação de informações públicas\nThe post Trump viola Constituição ao antecipar post na Truth Social a Wall Street, diz juiz appeared first on InfoMoney.",
     "relevance": 5
   }
 ]
