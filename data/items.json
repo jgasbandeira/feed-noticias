@@ -1,5 +1,29 @@
 [
   {
+    "source": "Bloomberg Línea",
+    "title": "Os maiores e menores salários mínimos da América Latina em dólar no início de 2027",
+    "link": "https://www.bloomberglinea.com.br/internacional/os-maiores-e-menores-salarios-minimos-da-america-latina-em-dolar-no-inicio-de-2027/",
+    "description": "Costa Rica, Panamá e Uruguai lideram o ranking, e Venezuela e Cuba ficam na lanterna; com reajuste de 7,5%, para R$ 1.743, acima da inflação, o mínimo brasileiro equivale a US$ 306, entre os menores da região em dólar",
+    "published": "2027-01-01T19:53:58+00:00",
+    "themes": [
+      "Economia"
+    ],
+    "summary": "Costa Rica, Panamá e Uruguai lideram o ranking, e Venezuela e Cuba ficam na lanterna; com reajuste de 7,5%, para R$ 1.743, acima da inflação, o mínimo brasileiro equivale a US$ 306, entre os menores da região em dólar",
+    "relevance": 5
+  },
+  {
+    "source": "Poder360",
+    "title": "Leia a íntegra da proposta de Fux para mudar o Regimento do STF",
+    "link": "https://www.poder360.com.br/poder-justica/leia-a-integra-da-proposta-de-fux-para-mudar-o-regimento-do-stf/",
+    "description": "Ministro sugere extinguir as Turmas, limitar decisões individuais e estabelecer novos critérios para a distribuição de processos",
+    "published": "2027-01-01T19:33:42+00:00",
+    "themes": [
+      "Politica"
+    ],
+    "summary": "Ministro sugere extinguir as Turmas, limitar decisões individuais e estabelecer novos critérios para a distribuição de processos",
+    "relevance": 5
+  },
+  {
     "source": "Poder360",
     "title": "Trump aumenta para 35% tarifa sobre carros do Canadá",
     "link": "https://www.poder360.com.br/poder-internacional/trump-aumenta-para-35-tarifa-sobre-carros-do-canada/",
@@ -254,6 +278,10 @@
       {
         "source": "Valor Econômico",
         "link": "https://valor.globo.com/politica/noticia/2027/01/01/lula-veta-regra-do-oramento-que-pouparia-congresso-e-judicirio-de-cortes-para-cumprir-meta-fiscal.ghtml"
+      },
+      {
+        "source": "O Globo",
+        "link": "https://oglobo.globo.com/economia/noticia/2027/01/01/lula-veta-regra-aprovada-por-parlamentares-que-poupava-congresso-e-judiciario-de-cortes-para-cumprir-meta-fiscal.ghtml"
       }
     ]
   },
@@ -3973,31 +4001,6 @@
       "Mercado Financeiro"
     ],
     "summary": "As bolsas de Nova York fecharam em queda nesta quarta-feira (30), recuando pela terceira sessão consecutiva, após a ata do Federal Reserve (Fed, banco central norte-americano) manter as expectativas de novas altas nas taxas de juros dos Estados Unidos. Além disso, as ações ligada",
-    "relevance": 5
-  },
-  {
-    "source": "Poder360",
-    "title": "Marinho chama de “erro” fim da taxa das blusinhas",
-    "link": "https://www.poder360.com.br/poder-economia/marinho-chama-de-erro-fim-da-taxa-das-blusinhas/",
-    "description": "Ministro do Trabalho defende que nova equipe econômica reavalie medida e cita efeitos sobre indústria e comércio",
-    "published": "2026-12-30T21:59:50+00:00",
-    "themes": [
-      "Politica"
-    ],
-    "summary": "Ministro do Trabalho defende que nova equipe econômica reavalie medida e cita efeitos sobre indústria e comércio",
-    "relevance": 5
-  },
-  {
-    "source": "Valor Econômico",
-    "title": "CMN regulamenta limite para financiamentos à inovação e à digitalização com recursos do FAT até 2030",
-    "link": "https://valor.globo.com/brasil/noticia/2026/12/30/cmn-regulamenta-limite-para-financiamentos-inovao-e-digitalizao-com-recursos-do-fat-at-2030.ghtml",
-    "description": "O Conselho Monetário Nacional (CMN) regulamentou o limite anual das operações de financiamento à inovação e à digitalização com recursos do Fundo de Amparo ao Trabalhador (FAT) repassados ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES) e remunerados pela Taxa Referencial (TR). A decisão se deu em reunião extraordinária ocorrida nesta quarta-feira (30). \n\nSegundo o Ministério da Fazenda, a resolução altera a Resolução CMN nº 5.097, de 24 de agosto de 2023 e segue a Lei nº 15.617, de 29 de dezembro de 2026, que estendeu até 2030 a possibilidade de uso da TR nessas operações.  \n\n\"Em cada exercício, as aprovações poderão alcançar até 2,5% do saldo dos recursos do FAT repassados ao BNDES, percentual que pode ser ampliado pelo CMN\", diz nota divulgada pela pasta. \n\nAinda segundo a Fazenda, o limite será calculado sobre o saldo apurado em 31 de dezembro do ano anterior. Caso o CMN modifique o percentual, o limite poderá ser atualizado durante o ano. \n\nA pasta informou ainda que o CMN vinha autorizando em caráter excepcional a ampliação do limite dessas operações desde 2024.  \n\n\"Com o percentual de 2,5% previsto em lei, diminui a necessidade de novas autorizações a cada exercício e ganha continuidade a política de apoio à inovação e à digitalização\", comenta.  \n\nA iniciativa, segundo a Fazenda, contribui para reduzir o custo do crédito. \n\nLeo Pinheiro/Valor",
-    "published": "2026-12-30T21:59:15+00:00",
-    "themes": [
-      "Economia",
-      "Politica"
-    ],
-    "summary": "O Conselho Monetário Nacional (CMN) regulamentou o limite anual das operações de financiamento à inovação e à digitalização com recursos do Fundo de Amparo ao Trabalhador (FAT) repassados ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES) e remunerados pela Taxa Refe",
     "relevance": 5
   }
 ]
